@@ -27,7 +27,6 @@ features:
   - Shadow mode measures live requests without rewriting them.
   - Savings are estimates, not measured bills; task quality is not yet verified.
 install: |
-  git clone https://github.com/yuseferi/token-defrag
-  cd token-defrag
-  make build
+  brew install --cask yuseferi/tap/tokendefrag
+  # or: go install github.com/yuseferi/token-defrag/cmd/tokendefrag@latest
 ---
