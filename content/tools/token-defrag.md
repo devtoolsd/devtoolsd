@@ -23,6 +23,7 @@ languages:
 language: go
 features:
   - Opt-in live mode shortens bulky tool output before the model reads it in Claude Code and OpenCode, and condenses old Claude Code turns.
+  - On the author's own 30-day history, estimated savings were 26% on sessions of 200+ calls and 9.9% overall.
   - In a hosted OpenCode test on a noisy failed build, live mode sent 28.4% fewer prompt tokens and the task still passed (one task, one pair of runs).
   - A paired mock eval for Claude Code sent 37.3% fewer prompt tokens with every task still passing.
   - Estimate potential savings offline from local session history.
