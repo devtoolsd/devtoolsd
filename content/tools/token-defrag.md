@@ -2,7 +2,7 @@
 name: TokenDefrag
 slug: token-defrag
 website: https://github.com/yuseferi/token-defrag
-description: Shorten bulky tool output and old turns in long Claude Code and OpenCode sessions with an opt-in live mode, and estimate potential savings offline.
+description: Cut prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output and old turns, with an opt-in live mode and offline savings estimates.
 tool_type: cli
 pricing: free
 open_source: true
@@ -22,10 +22,11 @@ languages:
   - go
 language: go
 features:
-  - Opt-in live mode shortens bulky tool output before the model reads it in Claude Code (beta) and OpenCode (experimental), and condenses old Claude Code turns.
+  - Opt-in live mode shortens bulky tool output before the model reads it in Claude Code and OpenCode, and condenses old Claude Code turns.
+  - A paired mock eval sent 37.3% fewer prompt tokens with every task still passing.
   - Estimate potential savings offline from local session history.
   - Shadow mode measures live requests without rewriting them.
-  - Savings are estimates, not measured bills; task quality is not yet verified.
+  - Savings on real sessions are estimates, not measured bills.
 install: |
   brew install --cask yuseferi/tap/tokendefrag
   # or: go install github.com/yuseferi/token-defrag/cmd/tokendefrag@latest
