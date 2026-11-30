@@ -23,7 +23,8 @@ languages:
 language: go
 features:
   - Opt-in live mode shortens bulky tool output before the model reads it in Claude Code and OpenCode, and condenses old Claude Code turns.
-  - A paired mock eval sent 37.3% fewer prompt tokens with every task still passing.
+  - In a hosted OpenCode test on a noisy failed build, live mode sent 28.4% fewer prompt tokens and the task still passed (one task, one pair of runs).
+  - A paired mock eval for Claude Code sent 37.3% fewer prompt tokens with every task still passing.
   - Estimate potential savings offline from local session history.
   - Shadow mode measures live requests without rewriting them.
   - Savings on real sessions are estimates, not measured bills.
