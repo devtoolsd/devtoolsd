@@ -13,10 +13,178 @@
 			<atom:link href="https://devtools.directory/courses/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
+				<link>https://devtools.directory/courses/anthropic-courses/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/anthropic-courses/</guid>
+				<description>&lt;p&gt;This repository gathers Anthropic&amp;rsquo;s educational material: an API fundamentals course, an interactive prompt engineering tutorial, a real-world prompting walkthrough, a prompt evaluations course, and one on tool use. Each is a set of Jupyter notebooks you run with your own API key.&lt;/p&gt;&#xA;&lt;p&gt;The prompt engineering tutorial is a clear, example-driven introduction that also transfers to other models.&lt;/p&gt;&#xA;&lt;p&gt;The content reflects Claude&amp;rsquo;s behavior at the time it was written, so check the current documentation for new features. For learning how to structure prompts, test them, and wire up tools, it is a solid free resource.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/cmu-15445/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/cmu-15445/</guid>
+				<description>&lt;p&gt;Andy Pavlo&amp;rsquo;s course covers how a database is built: storage and buffer pools, indexes, query processing and optimization, concurrency control, and recovery. The projects have you implement pieces of a system in C++, using the BusTub teaching database.&lt;/p&gt;&#xA;&lt;p&gt;Lectures are public on YouTube, and the notes and slides are posted.&lt;/p&gt;&#xA;&lt;p&gt;It is a great complement to Designing Data-Intensive Applications and Database Internals. The projects need C++ skills and patience, but understanding what happens inside Postgres and similar systems pays off every time you tune a query.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/cs50-ai/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/cs50-ai/</guid>
+				<description>&lt;p&gt;CS50 AI teaches the ideas behind modern artificial intelligence by having you implement them. You code search algorithms, logical inference, probabilistic models, optimization, classifiers, neural networks, and basic language processing, including a project involving attention.&lt;/p&gt;&#xA;&lt;p&gt;It is more foundational than a course about calling LLM APIs, and gives a sense of how classic and modern methods relate.&lt;/p&gt;&#xA;&lt;p&gt;You need some Python experience and comfort with basic math. After it, a practical course such as fast.ai or the Hugging Face LLM course will connect these ideas to today&amp;rsquo;s models.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
 				<link>https://devtools.directory/courses/cs50/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/courses/cs50/</guid>
-				<description></description>
+				<description>&lt;p&gt;CS50x is Harvard&amp;rsquo;s introduction to computer science and the art of programming, open to everyone. It is meant for both people who have never written code and those with some experience, and it has become one of the most popular programming courses in the world.&lt;/p&gt;&#xA;&lt;p&gt;Taught by David J. Malan, it begins in C and then moves to Python, SQL, and web development, with weekly problem sets and a final project. The lectures are entertaining and the course community is huge. It is free to audit, with a paid certificate available through edX, and it can be a gentle but rigorous starting point.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/cs50p/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/cs50p/</guid>
+				<description>&lt;p&gt;CS50P introduces Python through functions, conditionals, loops, exceptions, libraries, unit tests, file I/O, and regular expressions. Malan&amp;rsquo;s lectures are lively and the problem sets build from small scripts to a final project of your choosing.&lt;/p&gt;&#xA;&lt;p&gt;The course is free to take, with lectures on YouTube and a verified certificate available for a fee through edX. Submission tooling checks your solutions against tests.&lt;/p&gt;&#xA;&lt;p&gt;It assumes no prior programming experience, so it is a good first course if CS50x feels too broad. Finish it, then move to projects, or on to the web programming and AI courses in the same series.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/cs50w/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/cs50w/</guid>
+				<description>&lt;p&gt;This course takes you through how the web works and how to build for it: HTML and CSS, Git, then Python and Django for the server, SQL and models, JavaScript for the browser, testing and CI, and scalability and security. Projects include a Wikipedia-style site, an auction app, and a social network.&lt;/p&gt;&#xA;&lt;p&gt;It assumes you have written some code, so CS50x or CS50P is a good prerequisite. All lectures and notes are free online.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/cs61a/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/cs61a/</guid>
+				<description>&lt;p&gt;CS 61A teaches programming abstractions through Python, then builds an interpreter for a Scheme-like language and explores declarative programming with SQL. Topics include recursion, higher-order functions, object-oriented design, and data structures.&lt;/p&gt;&#xA;&lt;p&gt;The course website keeps lectures, notes, and past assignments public, and the free online textbook Composing Programs covers the content.&lt;/p&gt;&#xA;&lt;p&gt;It is rigorous, and the projects, such as the Ants game and a Scheme interpreter, are excellent. Doing them without the staff support is harder, so use online communities for help. It is a good second course after basic programming.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/deeplearning-ai-short-courses/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/deeplearning-ai-short-courses/</guid>
+				<description>&lt;p&gt;These bite-sized courses cover practical topics such as prompt engineering, retrieval-augmented generation, function calling, agent workflows, and evaluation. Each is taught with a partner such as a model provider or tool maker, and includes runnable notebooks.&lt;/p&gt;&#xA;&lt;p&gt;They are free, quick, and a handy way to get hands-on with a new tool in an hour.&lt;/p&gt;&#xA;&lt;p&gt;Because partners teach their own products, expect some bias toward their approach. The courses can age quickly in a field that moves this fast. Use them to get started on a topic, then read official docs for the current details.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/exercism/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/exercism/</guid>
+				<description>&lt;p&gt;Exercism gives you small programming exercises in a track for each language, from Python and JavaScript to Elixir, Rust, and Zig. You solve them locally with the command-line tool or in the browser, and your solution runs against tests.&lt;/p&gt;&#xA;&lt;p&gt;Community mentors can review your approach and suggest idioms, which turns practice into feedback. It is free and nonprofit.&lt;/p&gt;&#xA;&lt;p&gt;It is better for learning a language&amp;rsquo;s idioms than for building complete projects. Use it alongside a project-based course. Doing a few exercises in a new language before starting a real project is a great way to warm up.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/fast-ai/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/fast-ai/</guid>
+				<description>&lt;p&gt;fast.ai flips the usual order. Lesson one has you train an image classifier, and later lessons peel back the layers to cover how the models work, culminating in building a neural network from scratch. The course uses the fastai library on top of PyTorch and includes material on diffusion models and language models.&lt;/p&gt;&#xA;&lt;p&gt;It is free, with videos and notebooks, and a friendly forum.&lt;/p&gt;&#xA;&lt;p&gt;Practicality is the point, so expect to run notebooks and experiment. If you prefer theory first, Andrew Ng&amp;rsquo;s courses fit better. Many practitioners credit this course for getting them started.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/freecodecamp/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/freecodecamp/</guid>
+				<description>&lt;p&gt;freeCodeCamp offers a browser-based curriculum with exercises you solve in the editor, from responsive web design to JavaScript, Python, data analysis, and machine learning. Each certification includes projects, and the nonprofit adds long video courses on YouTube and a large library of articles.&lt;/p&gt;&#xA;&lt;p&gt;It is entirely free, funded by donations, and has taught a very large number of people.&lt;/p&gt;&#xA;&lt;p&gt;The interactive format is great for starting out, but the real learning comes from building your own projects afterward. Supplement it with a course that includes review of your code, or contribute to open source.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/frontend-masters/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/frontend-masters/</guid>
+				<description>&lt;p&gt;The platform, formerly called Frontend Masters and now branded Master.dev, records full-day workshops with respected teachers such as Kyle Simpson, Scott Moss, and Kent C. Dodds. Topics range from deep JavaScript and TypeScript to performance, accessibility, testing, and full-stack frameworks, and the pace is slower and deeper than most video courses.&lt;/p&gt;&#xA;&lt;p&gt;Courses come with notes and exercise repositories, and the library includes learning paths and AI-related workshops.&lt;/p&gt;&#xA;&lt;p&gt;It is a paid subscription, though some courses and events are free. It suits developers who already work professionally and want to deepen skills. For absolute beginners, free paths such as freeCodeCamp or The Odin Project are a better start.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/full-stack-open/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/full-stack-open/</guid>
+				<description>&lt;p&gt;Full Stack Open covers a real modern stack across several parts: React on the front end, Node and Express on the server, MongoDB or PostgreSQL, testing, CI/CD, GraphQL, TypeScript, and containers. Each part includes exercises that build an application step by step, and you can submit them for academic credit.&lt;/p&gt;&#xA;&lt;p&gt;The text is clear and practical, and it assumes basic programming knowledge.&lt;/p&gt;&#xA;&lt;p&gt;It is one of the best free resources for learning how the pieces of a web app fit together. The pace is serious, so allow several months. It prepares you to work with the same patterns used in jobs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/go-tour/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/go-tour/</guid>
+				<description>&lt;p&gt;The tour walks through Go in short lessons, each with an editable code snippet you can run in the browser. It covers basics, flow control, structs, slices, maps, methods, interfaces, generics, and goroutines and channels.&lt;/p&gt;&#xA;&lt;p&gt;It takes a few hours and is the official starting point for the language.&lt;/p&gt;&#xA;&lt;p&gt;It does not teach program design or the standard library in depth. Follow it with Effective Go, the standard library docs, and a small project, such as a command-line tool or HTTP server, to turn syntax knowledge into skill.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/hf-agents-course/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/hf-agents-course/</guid>
+				<description>&lt;p&gt;The course starts with what an agent is, a model that can use tools in a loop, and then builds agents with three frameworks, smolagents, LlamaIndex, and LangGraph. You work with tool calling, retrieval, and planning, and finish with a project and a benchmark challenge.&lt;/p&gt;&#xA;&lt;p&gt;The framework comparison is useful, as you see the same ideas expressed in different styles.&lt;/p&gt;&#xA;&lt;p&gt;Agent tooling changes quickly, so some code may need updating. Treat it as a way to learn concepts, then try a harness like Claude Code or OpenCode to see the same ideas in practice.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/hf-llm-course/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/hf-llm-course/</guid>
+				<description>&lt;p&gt;This course teaches you to use the Hugging Face libraries: Transformers, Datasets, Tokenizers, and Accelerate. Chapters cover pretrained models, fine-tuning, sharing models on the Hub, and building custom pipelines, with notebooks you can run in Colab.&lt;/p&gt;&#xA;&lt;p&gt;It is organized around hands-on exercises and has an active community forum.&lt;/p&gt;&#xA;&lt;p&gt;It assumes basic Python and some understanding of neural networks. After it, you will be able to read model code on the Hub and adapt it, which is a core skill for working with open models.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/learn-git-branching/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/learn-git-branching/</guid>
+				<description>&lt;p&gt;Learn Git Branching shows a graph of commits as you type Git commands, so you see exactly what a rebase or cherry-pick does. Levels start with commits and branches and progress to interactive rebase, detached HEAD, and remote workflows, and each ends with a challenge.&lt;/p&gt;&#xA;&lt;p&gt;It runs in the browser and requires no installation.&lt;/p&gt;&#xA;&lt;p&gt;Because it visualizes the effect of commands, it clears up confusion that text explanations leave behind. It uses a simulated repository, so you still need real practice, and Pro Git for depth. It is a favorite for onboarding new teammates.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/machine-learning-specialization/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/machine-learning-specialization/</guid>
+				<description>&lt;p&gt;The specialization updates Ng&amp;rsquo;s famous original course with Python, NumPy, and scikit-learn in place of Octave. It covers linear and logistic regression, neural networks, decision trees, clustering, anomaly detection, and recommender systems, along with practical advice on diagnosing models.&lt;/p&gt;&#xA;&lt;p&gt;Ng&amp;rsquo;s explanations are clear and intuitive, which is why the original became a rite of passage.&lt;/p&gt;&#xA;&lt;p&gt;It is on Coursera, where you can audit lectures and pay for graded work and a certificate. It is a good entry before deeper deep learning material, and a great foundation for understanding what the libraries do.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/missing-semester/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/missing-semester/</guid>
+				<description>&lt;p&gt;Most computer science programs teach theory and leave tools to chance. The Missing Semester fills that gap with lectures on the shell and scripting, editors, data wrangling, command-line environments, version control, debugging and profiling, metaprogramming, security, and more.&lt;/p&gt;&#xA;&lt;p&gt;The material is free, with recorded lectures and notes, and it is aimed at working through exercises at your own computer.&lt;/p&gt;&#xA;&lt;p&gt;Even experienced developers find several techniques that save time, such as shell tricks, &lt;code&gt;git bisect&lt;/code&gt;, and profilers. If you are new to development, it is the best single hour-per-week investment you can make before building larger projects.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/mit-6s081/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/mit-6s081/</guid>
+				<description>&lt;p&gt;Students read and extend xv6, a compact Unix-like kernel for RISC-V. Labs cover system calls, page tables, traps, interrupts, locking, file systems, and networking, so you write real kernel code that boots in an emulator.&lt;/p&gt;&#xA;&lt;p&gt;Lectures, readings, and labs are free online, with video recordings and a clear schedule.&lt;/p&gt;&#xA;&lt;p&gt;It requires solid C and willingness to debug with GDB. Few courses teach more about how computers work. Companion textbooks, the xv6 book, make it self-contained, and it pairs well with Nand to Tetris below it and CS:APP above it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/nand2tetris/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/nand2tetris/</guid>
+				<description>&lt;p&gt;This course walks you from a single NAND gate to a complete, working computer. Over twelve projects you build the CPU and memory in a hardware simulator, write an assembler, a virtual machine, and a compiler for a small Java-like language, and finally a basic operating system, then run Tetris on your creation.&lt;/p&gt;&#xA;&lt;p&gt;Everything is free, including the software tools, the book, and a Coursera version split into two parts.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/odin-project/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/odin-project/</guid>
+				<description>&lt;p&gt;The Odin Project is a curriculum that points you to the best free resources and wraps them with projects. The foundations section covers the command line, Git, HTML, CSS, and JavaScript, and then you choose a full stack path with either JavaScript and Node or Ruby on Rails.&lt;/p&gt;&#xA;&lt;p&gt;It is open source and community-driven, with an active Discord where learners help each other. The emphasis is on building real things, such as a portfolio site and a full application.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/python-for-everybody/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/python-for-everybody/</guid>
+				<description>&lt;p&gt;Dr. Chuck&amp;rsquo;s course teaches programming to people with no background. It starts with variables and loops, then moves to strings, files, lists and dictionaries, networking and web scraping, and databases with SQLite and simple visualizations.&lt;/p&gt;&#xA;&lt;p&gt;The book, lectures, and exercises are free, and a Coursera specialization offers certificates.&lt;/p&gt;&#xA;&lt;p&gt;It is friendly and slower-paced than CS50P, which some learners need. Its emphasis on working with real data makes it a good fit for those heading toward data analysis rather than software engineering.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/stanford-cs336/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/stanford-cs336/</guid>
+				<description>&lt;p&gt;CS336 has students implement major pieces of a language model themselves, including a tokenizer, a transformer, an optimizer, and training and inference code optimized with GPU kernels. Lectures cover data, scaling laws, parallelism, and post-training.&lt;/p&gt;&#xA;&lt;p&gt;Lecture videos and assignments are published, so you can follow along.&lt;/p&gt;&#xA;&lt;p&gt;It is graduate-level, demanding strong programming and ML background plus access to GPUs for some assignments. For those with the prerequisites, it offers one of the most complete public views of how modern models are built.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/courses/zero-to-hero/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/courses/zero-to-hero/</guid>
+				<description>&lt;p&gt;Karpathy begins with a tiny autograd engine, micrograd, then builds language models of increasing sophistication: bigram models, MLPs, and finally a transformer in the style of GPT. He codes everything live and explains every step, including common pitfalls in initialization and optimization.&lt;/p&gt;&#xA;&lt;p&gt;Later videos cover tokenization and reproducing GPT-2, and the code is open source.&lt;/p&gt;&#xA;&lt;p&gt;The videos are long and meant to be followed with an editor open. They require comfort with Python and some calculus. For understanding how large language models work at a mechanical level, it is among the best free resources.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

@@ -27,13 +27,13 @@
 
 
 <title>Docker — Developer Tool — devtools/</title>
-<meta name="description" content="Platform for developing, shipping, and running applications in containers.">
+<meta name="description" content="Platform for building, shipping, and running applications in containers, with images, Compose, and a large registry.">
 <link rel="canonical" href="https://devtools.directory/tools/docker/">
 <meta name="author" content="devtools.directory contributors">
 
 
 <meta property="og:title"       content="Docker — Developer Tool — devtools/">
-<meta property="og:description" content="Platform for developing, shipping, and running applications in containers.">
+<meta property="og:description" content="Platform for building, shipping, and running applications in containers, with images, Compose, and a large registry.">
 <meta property="og:url"         content="https://devtools.directory/tools/docker/">
 <meta property="og:site_name"   content="devtools/">
 <meta property="og:locale"      content="en_US">
@@ -46,7 +46,7 @@
 
 <meta name="twitter:card"        content="summary_large_image">
 <meta name="twitter:title"       content="Docker — Developer Tool — devtools/">
-<meta name="twitter:description" content="Platform for developing, shipping, and running applications in containers.">
+<meta name="twitter:description" content="Platform for building, shipping, and running applications in containers, with images, Compose, and a large registry.">
 <meta name="twitter:image"       content="https://devtools.directory/img/og-default.png">
 <meta name="twitter:image:alt"   content="Docker — devtools/">
 
@@ -63,7 +63,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Docker",
-  "description": "Platform for developing, shipping, and running applications in containers.",
+  "description": "Platform for building, shipping, and running applications in containers, with images, Compose, and a large registry.",
   "url": "https:\/\/devtools.directory\/tools\/docker\/",
   "sameAs": "https:\/\/docker.com",
   
@@ -212,7 +212,7 @@
       
       <div>
         <h1 class="detail-hero__name">Docker</h1>
-        <p class="detail-hero__tagline">Platform for developing, shipping, and running applications in containers.</p>
+        <p class="detail-hero__tagline">Platform for building, shipping, and running applications in containers, with images, Compose, and a large registry.</p>
         <div class="detail-hero__badges">
           <span class="badge badge-freemium">freemium</span>
           <span class="badge badge-open">Open Source</span>
@@ -231,24 +231,35 @@
   <div class="detail-layout">
     <div class="detail-body">
       
-        
-      
+        <p>Docker made containers practical. An image bundles an application with its dependencies, and anyone can run it the same way on a laptop, a CI server, or a cloud host. That consistency ended a whole category of &ldquo;works on my machine&rdquo; problems and became the basis of modern deployment, from Kubernetes clusters to serverless container platforms.</p>
+<p>Day to day, you write a Dockerfile, build an image, and use Compose to start your app with a database and cache alongside it. Dev containers extend the idea to the development environment itself, so a new teammate can open a repository and get a working setup.</p>
+<p>The engine is open source, while Docker Desktop requires a paid subscription for larger companies, which pushed some teams toward Podman, Colima, or OrbStack. Keep images small, run as a non-root user, and scan them with a tool like Trivy. Containers also give coding agents a safer place to run commands.</p>
 
       
 
+      
+      <h2>// features</h2>
+      <ul><li>Dockerfiles describe reproducible images</li><li>Docker Compose runs multi-container applications locally</li><li>Docker Hub and other registries for sharing images</li><li>BuildKit for fast, cached builds and multi-platform images</li><li>Docker Desktop for macOS and Windows</li></ul>
+      
+
+      
+      <h2>// install</h2>
+      <pre><code>brew install --cask docker
+# on Linux, follow the Docker Engine instructions at docs.docker.com
+</code></pre>
       
 
       
       <h2>// categories</h2>
       <div class="tag-cloud">
-        <span class="badge badge-tag" style="font-size:0.8rem;padding:0.3em 0.7em">devops</span><span class="badge badge-tag" style="font-size:0.8rem;padding:0.3em 0.7em">containerization</span>
+        <span class="badge badge-tag" style="font-size:0.8rem;padding:0.3em 0.7em">containers</span><span class="badge badge-tag" style="font-size:0.8rem;padding:0.3em 0.7em">ci-cd</span>
       </div>
       
 
       
       <h2>// tags</h2>
       <div class="tag-cloud">
-        <span class="badge badge-tag">containers</span><span class="badge badge-tag">devops</span><span class="badge badge-tag">deployment</span>
+        <span class="badge badge-tag">containers</span><span class="badge badge-tag">devops</span><span class="badge badge-tag">deployment</span><span class="badge badge-tag">images</span><span class="badge badge-tag">compose</span>
       </div>
       
 
@@ -265,26 +276,6 @@
         
           
         
-      
-        
-          
-        
-          
-        
-          
-        
-      
-        
-          
-        
-          
-        
-          
-        
-      
-        
-          
-        
           
         
           
@@ -305,6 +296,68 @@
         
           
         
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
       
         
           
@@ -325,7 +378,436 @@
         
           
         
+          
+        
+          
+        
       
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+            
+          
+        
+      
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+            
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+            
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+            
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+            
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+      
+      <h2>// part of these stacks</h2>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+        
+        <a href="/stacks/django/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#092E20;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Django Stack</span>
+        </a>
+        
+        <a href="/stacks/fastapi/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#56b6c2;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">FastAPI Stack</span>
+        </a>
+        
+        <a href="/stacks/spring-boot/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#98c379;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Spring Boot Stack</span>
+        </a>
+        
+        <a href="/stacks/rails/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#e06c75;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Ruby on Rails Stack</span>
+        </a>
+        
+        <a href="/stacks/dotnet-web/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#c678dd;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">.NET Web Stack</span>
+        </a>
+        
+        <a href="/stacks/go-microservices/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#56b6c2;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Go Microservices</span>
+        </a>
+        
+        <a href="/stacks/rust-axum/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#d19a66;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Rust Web Stack</span>
+        </a>
+        
+        <a href="/stacks/lemp/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#c678dd;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">LEMP Stack</span>
+        </a>
+        
+      </div>
       
 
       <div class="star-banner" style="margin-top:2.5rem">
@@ -411,16 +893,16 @@
 
       <div class="footer-tree">
         <div class="footer-tree__root">content/</div>
-        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">9</span></a>
-        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">100</span></a>
-        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">70</span></a>
-        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">20</span></a>
-        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">7</span></a>
-        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">1</span></a>
-        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">1</span></a>
-        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">1</span></a>
-        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">11</span></a>
-        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">1</span></a>
+        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">601</span></a>
+        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">110</span></a>
+        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">285</span></a>
+        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">164</span></a>
+        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">31</span></a>
+        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">13</span></a>
+        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">40</span></a>
+        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">25</span></a>
+        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">25</span></a>
+        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">44</span></a>
       </div>
     </div>
 
@@ -526,7 +1008,7 @@
     var map = {
       tools: 'tool', languages: 'lang', frameworks: 'fwk',
       books: 'book', courses: 'course', resources: 'res',
-      stacks: 'stack', paths: 'path'
+      stacks: 'stack', paths: 'path', libraries: 'lib', newsletters: 'news'
     };
     return map[section] || section;
   }
@@ -562,7 +1044,7 @@
       else continue;
       scored.push({ item: item, score: score });
     }
-    scored.sort(function(a, b) { return b.score - a.score; });
+    scored.sort(function(a, b) { return (b.score - a.score) || ((b.item.rank || 0) - (a.item.rank || 0)); });
     var top = scored.slice(0, 8);
 
     if (!top.length) {

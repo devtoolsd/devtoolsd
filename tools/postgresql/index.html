@@ -27,13 +27,13 @@
 
 
 <title>PostgreSQL — Developer Tool — devtools/</title>
-<meta name="description" content="Advanced open-source relational database with extensive features and ACID compliance.">
+<meta name="description" content="Advanced open-source relational database known for correctness, extensibility, and a long record of reliability.">
 <link rel="canonical" href="https://devtools.directory/tools/postgresql/">
 <meta name="author" content="devtools.directory contributors">
 
 
 <meta property="og:title"       content="PostgreSQL — Developer Tool — devtools/">
-<meta property="og:description" content="Advanced open-source relational database with extensive features and ACID compliance.">
+<meta property="og:description" content="Advanced open-source relational database known for correctness, extensibility, and a long record of reliability.">
 <meta property="og:url"         content="https://devtools.directory/tools/postgresql/">
 <meta property="og:site_name"   content="devtools/">
 <meta property="og:locale"      content="en_US">
@@ -46,7 +46,7 @@
 
 <meta name="twitter:card"        content="summary_large_image">
 <meta name="twitter:title"       content="PostgreSQL — Developer Tool — devtools/">
-<meta name="twitter:description" content="Advanced open-source relational database with extensive features and ACID compliance.">
+<meta name="twitter:description" content="Advanced open-source relational database known for correctness, extensibility, and a long record of reliability.">
 <meta name="twitter:image"       content="https://devtools.directory/img/og-default.png">
 <meta name="twitter:image:alt"   content="PostgreSQL — devtools/">
 
@@ -63,7 +63,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "PostgreSQL",
-  "description": "Advanced open-source relational database with extensive features and ACID compliance.",
+  "description": "Advanced open-source relational database known for correctness, extensibility, and a long record of reliability.",
   "url": "https:\/\/devtools.directory\/tools\/postgresql\/",
   "sameAs": "https:\/\/postgresql.org",
   
@@ -212,7 +212,7 @@
       
       <div>
         <h1 class="detail-hero__name">PostgreSQL</h1>
-        <p class="detail-hero__tagline">Advanced open-source relational database with extensive features and ACID compliance.</p>
+        <p class="detail-hero__tagline">Advanced open-source relational database known for correctness, extensibility, and a long record of reliability.</p>
         <div class="detail-hero__badges">
           <span class="badge badge-free">free</span>
           <span class="badge badge-open">Open Source</span>
@@ -231,11 +231,23 @@
   <div class="detail-layout">
     <div class="detail-body">
       
-        
-      
+        <p>PostgreSQL has been developed in the open for more than 30 years, and it has become the default relational database for new projects. It is strict about data integrity, supports a very complete dialect of SQL, and handles workloads from small apps to multi-terabyte systems. For several years it has topped Stack Overflow&rsquo;s rankings of the databases developers use.</p>
+<p>Its real advantage is extensibility. Extensions add geographic data with PostGIS, time-series storage with TimescaleDB, and vector similarity search with pgvector, which makes it a practical single database for many AI applications. JSONB columns let you mix document-style data with relational tables, so you rarely need a separate NoSQL store for early products.</p>
+<p>Managed offerings from AWS, Google, Azure, Supabase, and Neon take away most of the operations work. If you are choosing a first database for a web application, start here. Learn indexes, <code>EXPLAIN</code>, and connection pooling with PgBouncer, because those cover most performance problems.</p>
 
       
 
+      
+      <h2>// features</h2>
+      <ul><li>ACID transactions with MVCC and strong standards compliance</li><li>JSONB, arrays, full-text search, and rich data types</li><li>Extensions such as PostGIS, pgvector, and TimescaleDB</li><li>Logical and streaming replication</li><li>Available as a managed service on every major cloud</li></ul>
+      
+
+      
+      <h2>// install</h2>
+      <pre><code>brew install postgresql@17
+# or use Docker
+docker run -e POSTGRES_PASSWORD=postgres -p 5432:5432 postgres
+</code></pre>
       
 
       
@@ -248,7 +260,7 @@
       
       <h2>// tags</h2>
       <div class="tag-cloud">
-        <span class="badge badge-tag">sql</span><span class="badge badge-tag">relational</span><span class="badge badge-tag">acid</span>
+        <span class="badge badge-tag">sql</span><span class="badge badge-tag">relational</span><span class="badge badge-tag">acid</span><span class="badge badge-tag">extensions</span><span class="badge badge-tag">jsonb</span><span class="badge badge-tag">mvcc</span>
       </div>
       
 
@@ -262,11 +274,239 @@
           
         
           
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
             
           
         
           
         
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
       
         
           
@@ -283,11 +523,25 @@
         
           
         
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
       
-        
-          
-        
-          
         
           
         
@@ -309,6 +563,54 @@
         
           
         
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+      
+        
+          
+            
+          
+        
+          
+        
+          
+        
       
         
           
@@ -319,7 +621,83 @@
         
           
         
+          
+        
+          
+        
+          
+        
       
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+            
+          
+        
+          
+        
+          
+        
+      
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
         
           
         
@@ -327,6 +705,68 @@
         
           
             
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+            
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
           
         
           
@@ -336,9 +776,24 @@
       <h2>// part of these stacks</h2>
       <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
         
+        <a href="/stacks/nextjs/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#000000;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Next.js Stack</span>
+        </a>
+        
         <a href="/stacks/django/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
           <span style="width:8px;height:8px;border-radius:50%;background:#092E20;flex-shrink:0"></span>
           <span style="font-weight:600;font-size:0.875rem">Django Stack</span>
+        </a>
+        
+        <a href="/stacks/t3/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#61afef;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">T3 Stack</span>
+        </a>
+        
+        <a href="/stacks/fastapi/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#56b6c2;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">FastAPI Stack</span>
         </a>
         
         <a href="/stacks/laravel/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
@@ -346,9 +801,39 @@
           <span style="font-weight:600;font-size:0.875rem">Laravel Stack</span>
         </a>
         
-        <a href="/stacks/nextjs/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
-          <span style="width:8px;height:8px;border-radius:50%;background:#000000;flex-shrink:0"></span>
-          <span style="font-weight:600;font-size:0.875rem">Next.js Stack</span>
+        <a href="/stacks/spring-boot/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#98c379;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Spring Boot Stack</span>
+        </a>
+        
+        <a href="/stacks/rails/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#e06c75;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Ruby on Rails Stack</span>
+        </a>
+        
+        <a href="/stacks/data-engineering/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#e5c07b;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Modern Data Stack</span>
+        </a>
+        
+        <a href="/stacks/sveltekit/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#d19a66;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">SvelteKit Stack</span>
+        </a>
+        
+        <a href="/stacks/dotnet-web/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#c678dd;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">.NET Web Stack</span>
+        </a>
+        
+        <a href="/stacks/go-microservices/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#56b6c2;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Go Microservices</span>
+        </a>
+        
+        <a href="/stacks/rust-axum/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#d19a66;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Rust Web Stack</span>
         </a>
         
       </div>
@@ -389,6 +874,9 @@
             
             
             <a href="/frameworks/nextjs/" class="badge badge-type" style="text-decoration:none">Next.js</a>
+            
+            
+            <a href="/frameworks/rails/" class="badge badge-type" style="text-decoration:none">Ruby on Rails</a>
             
           </div>
         </div>
@@ -456,16 +944,16 @@
 
       <div class="footer-tree">
         <div class="footer-tree__root">content/</div>
-        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">9</span></a>
-        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">100</span></a>
-        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">70</span></a>
-        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">20</span></a>
-        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">7</span></a>
-        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">1</span></a>
-        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">1</span></a>
-        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">1</span></a>
-        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">11</span></a>
-        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">1</span></a>
+        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">601</span></a>
+        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">110</span></a>
+        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">285</span></a>
+        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">164</span></a>
+        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">31</span></a>
+        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">13</span></a>
+        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">40</span></a>
+        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">25</span></a>
+        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">25</span></a>
+        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">44</span></a>
       </div>
     </div>
 
@@ -571,7 +1059,7 @@
     var map = {
       tools: 'tool', languages: 'lang', frameworks: 'fwk',
       books: 'book', courses: 'course', resources: 'res',
-      stacks: 'stack', paths: 'path'
+      stacks: 'stack', paths: 'path', libraries: 'lib', newsletters: 'news'
     };
     return map[section] || section;
   }
@@ -607,7 +1095,7 @@
       else continue;
       scored.push({ item: item, score: score });
     }
-    scored.sort(function(a, b) { return b.score - a.score; });
+    scored.sort(function(a, b) { return (b.score - a.score) || ((b.item.rank || 0) - (a.item.rank || 0)); });
     var top = scored.slice(0, 8);
 
     if (!top.length) {

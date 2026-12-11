@@ -13,143 +13,1151 @@
 			<atom:link href="https://devtools.directory/libraries/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
+				<link>https://devtools.directory/libraries/aiohttp/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/aiohttp/</guid>
+				<description>&lt;p&gt;aiohttp was among the first serious asyncio libraries, and it serves both as a client for making many concurrent HTTP requests and as a lightweight web server. Sessions pool connections, and streaming and WebSockets are first-class.&lt;/p&gt;&#xA;&lt;p&gt;It is common in scrapers, bots, and services that fan out to many APIs. It also powers parts of larger tools.&lt;/p&gt;&#xA;&lt;p&gt;httpx offers a more requests-like API with both sync and async clients, which many developers prefer for application code. aiohttp can be faster in raw concurrency and has a mature server side. Choose it for high-volume async networking.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/ajv/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/ajv/</guid>
+				<description>&lt;p&gt;Ajv compiles a JSON Schema into a validation function, which makes checks very fast. It supports multiple schema drafts and custom keywords.&lt;/p&gt;&#xA;&lt;p&gt;Many frameworks use it internally. Developers who prefer TypeScript-first schemas choose Zod, while Ajv suits cases where JSON Schema is already your contract.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/alamofire/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/alamofire/</guid>
+				<description>&lt;p&gt;Alamofire builds on Apple&amp;rsquo;s &lt;code&gt;URLSession&lt;/code&gt; to make common networking tasks short: make a request, validate the status code, decode a &lt;code&gt;Codable&lt;/code&gt; response, retry on failure. Interceptors handle authentication and retry logic, and upload and download progress are easy to track.&lt;/p&gt;&#xA;&lt;p&gt;It has been a staple of iOS projects for a decade. Modern Swift concurrency and improvements in &lt;code&gt;URLSession&lt;/code&gt; mean many apps now manage without it, especially for simple needs.&lt;/p&gt;&#xA;&lt;p&gt;It remains useful for larger apps that value its request pipeline and conveniences. Evaluate whether the standard library is enough before adding a dependency to a new project.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/anthropic-sdk-python/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/anthropic-sdk-python/</guid>
+				<description>&lt;p&gt;The SDK gives typed access to the Messages API, including streaming events, tool definitions, and message batches. It also supports Amazon Bedrock and Google Vertex AI through extra clients.&lt;/p&gt;&#xA;&lt;p&gt;For building agents with the same loop as Claude Code, use the Claude Agent SDK instead. The basic client is the right place to start for single calls.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/anyhow/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/anyhow/</guid>
+				<description>&lt;p&gt;In application code, you often just want to bubble an error up with a helpful message. &lt;code&gt;anyhow::Result&amp;lt;T&amp;gt;&lt;/code&gt; accepts any error, and &lt;code&gt;.context(&amp;quot;reading config&amp;quot;)&lt;/code&gt; adds a layer of explanation, so a failure prints a readable chain of causes.&lt;/p&gt;&#xA;&lt;p&gt;It is the usual choice for binaries and scripts, and works with the &lt;code&gt;?&lt;/code&gt; operator everywhere.&lt;/p&gt;&#xA;&lt;p&gt;Libraries should not return &lt;code&gt;anyhow&lt;/code&gt; errors, since callers cannot match on specific variants. Use &lt;code&gt;thiserror&lt;/code&gt; there. The pairing of the two crates, both by David Tolnay, is the common Rust approach to error handling.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/apollo-client/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/apollo-client/</guid>
+				<description>&lt;p&gt;Apollo Client fetches GraphQL data and stores it in a normalized cache, so a change in one place updates every component that shows it. Hooks like &lt;code&gt;useQuery&lt;/code&gt; make usage simple.&lt;/p&gt;&#xA;&lt;p&gt;The cache is powerful and takes learning. Urql and Relay are alternatives with different trade-offs, and for REST, TanStack Query fills this role.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/assertj/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/assertj/</guid>
+				<description>&lt;p&gt;AssertJ lets you write &lt;code&gt;assertThat(list).hasSize(3).contains(&amp;quot;a&amp;quot;)&lt;/code&gt; with autocomplete guiding you through available checks. Failure messages explain what differed.&lt;/p&gt;&#xA;&lt;p&gt;It is the default pairing with JUnit 5 in many Spring Boot projects, and works with Kotlin and Java alike.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/asyncpg/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/asyncpg/</guid>
+				<description>&lt;p&gt;asyncpg skips the standard DB-API and speaks the Postgres binary protocol natively, which makes it one of the fastest Python drivers. It supports prepared statements, pools, and custom type codecs.&lt;/p&gt;&#xA;&lt;p&gt;Its API differs from the DB-API, so some tools need adapters. It suits async web services that spend most of their time querying Postgres.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/attrs/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/attrs/</guid>
+				<description>&lt;p&gt;attrs inspired the standard library&amp;rsquo;s dataclasses and remains more capable, with validators, converters, slots by default, and richer options. It has no runtime overhead for attribute access.&lt;/p&gt;&#xA;&lt;p&gt;Pydantic is better when you validate untrusted external data, while attrs fits internal domain objects. Many well-known libraries depend on it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
 				<link>https://devtools.directory/libraries/axios/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/axios/</guid>
-				<description>&lt;p&gt;Axios wraps &lt;code&gt;XMLHttpRequest&lt;/code&gt; and Node&amp;rsquo;s &lt;code&gt;http&lt;/code&gt; module behind a clean promise API. Its interceptor system lets you attach auth headers, log requests, or retry on failure globally. Despite the Fetch API&amp;rsquo;s rise, Axios remains dominant in Vue and Angular projects for its ergonomics.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Axios wraps &lt;code&gt;XMLHttpRequest&lt;/code&gt; and Node&amp;rsquo;s &lt;code&gt;http&lt;/code&gt; module behind a clean promise API. Its interceptor system lets you attach auth headers, log requests, or retry on failure globally. Despite the Fetch API&amp;rsquo;s rise, Axios remains dominant in Vue and Angular projects for its ergonomics.&lt;/p&gt;&#xA;&lt;p&gt;Axios works in both browsers and Node, and its interceptors make it easy to attach auth headers or retry failed calls in one place. Modern code can use the built-in &lt;code&gt;fetch&lt;/code&gt; for simple requests, and many projects still pick Axios for its ergonomics and error handling. Because it is so widely installed, pin versions and review updates like any other dependency.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/beautifulsoup4/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/beautifulsoup4/</guid>
+				<description>&lt;p&gt;Beautiful Soup handles messy real-world HTML and lets you find elements with &lt;code&gt;soup.find_all(&amp;quot;a&amp;quot;)&lt;/code&gt; or CSS selectors. It sits on top of parsers such as lxml and html5lib.&lt;/p&gt;&#xA;&lt;p&gt;It is the usual partner of requests for small scraping scripts. It does not run JavaScript, so dynamic pages require a browser tool, and large crawls are better handled by Scrapy.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/boost/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/boost/</guid>
+				<description>&lt;p&gt;Boost is where many features of modern C++ were proven before standardization, including smart pointers, regular expressions, threading, and filesystem. It contains well over a hundred libraries covering networking with Asio, graphs, math, parsing, and containers, all under a permissive license.&lt;/p&gt;&#xA;&lt;p&gt;Asio in particular is the backbone of a lot of high-performance C++ servers, and Beast builds HTTP and WebSocket on top.&lt;/p&gt;&#xA;&lt;p&gt;Much of it is header-only, but compile times can be heavy, and the full distribution is big. Since the standard library has absorbed many pieces, check whether &lt;code&gt;std&lt;/code&gt; already covers your needs before pulling in Boost.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/boto3/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/boto3/</guid>
+				<description>&lt;p&gt;Boto3 maps AWS APIs to Python clients and resources. It uses the same credential chain as the AWS CLI, so profiles, SSO, and roles work the same way.&lt;/p&gt;&#xA;&lt;p&gt;Type stubs such as boto3-stubs make editors much more helpful. In tests, use moto or LocalStack instead of hitting real accounts.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/bullmq/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/bullmq/</guid>
+				<description>&lt;p&gt;BullMQ powers background work such as sending emails and processing uploads. Producers add jobs, workers pull them from Redis, and the library handles retries, priorities, and schedules.&lt;/p&gt;&#xA;&lt;p&gt;It integrates with NestJS and has dashboards from third-party tools. Jobs should be idempotent, since retries can run them more than once.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/carbon/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/carbon/</guid>
+				<description>&lt;p&gt;Carbon lets you write &lt;code&gt;now()-&amp;gt;addDays(3)-&amp;gt;diffForHumans()&lt;/code&gt; and get &amp;ldquo;3 days from now.&amp;rdquo; Laravel returns Carbon objects from date columns, so most Laravel developers use it daily.&lt;/p&gt;&#xA;&lt;p&gt;It is immutable when you want it to be, and the &lt;code&gt;CarbonImmutable&lt;/code&gt; class avoids accidental mutation bugs. Time zones need care, as in any date library.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/catch2/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/catch2/</guid>
+				<description>&lt;p&gt;Catch2 lets you write &lt;code&gt;REQUIRE(a == b)&lt;/code&gt; and prints both values on failure, without a long list of assertion macros. Sections within a test case provide setup and teardown with minimal ceremony.&lt;/p&gt;&#xA;&lt;p&gt;Version 3 split it into a compiled library for faster builds. GoogleTest has broader tooling support, but Catch2 is quicker to learn.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/chalk/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/chalk/</guid>
+				<description>&lt;p&gt;Chalk makes &lt;code&gt;console.log(chalk.red.bold(&#39;Error&#39;))&lt;/code&gt; print styled text, detecting whether the terminal supports colors and degrading gracefully. It has been among the most downloaded npm packages for years, and many tools depend on it indirectly.&lt;/p&gt;&#xA;&lt;p&gt;Recent versions are ESM-only, which caused friction for CommonJS projects, so older versions are still pinned in many places.&lt;/p&gt;&#xA;&lt;p&gt;Node now includes &lt;code&gt;util.styleText&lt;/code&gt;, which covers simple cases without a dependency. Keep colors meaningful and respect &lt;code&gt;NO_COLOR&lt;/code&gt; so output stays readable in logs and CI.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/chartjs/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/chartjs/</guid>
+				<description>&lt;p&gt;Chart.js gives you good-looking charts from a small configuration object, with animations and tooltips included. Wrappers exist for React, Vue, and Angular.&lt;/p&gt;&#xA;&lt;p&gt;It draws on canvas, so very large datasets stay fast, though text is not selectable like SVG. It suits dashboards and simple reports, while custom or highly interactive graphics call for D3.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/cheerio/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/cheerio/</guid>
+				<description>&lt;p&gt;Cheerio loads HTML into a tree and lets you query it with CSS selectors, without a browser. That makes it quick for extracting data from static pages.&lt;/p&gt;&#xA;&lt;p&gt;It does not run JavaScript, so single-page apps need a headless browser instead. It is far lighter than JSDOM or Puppeteer when you only need parsing.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/chrono/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/chrono/</guid>
+				<description>&lt;p&gt;Chrono is the long-established crate for working with dates in Rust. It integrates with Serde and SQLx, which makes it the default for many web services.&lt;/p&gt;&#xA;&lt;p&gt;The &lt;code&gt;time&lt;/code&gt; and &lt;code&gt;jiff&lt;/code&gt; crates are modern alternatives with different designs. Choose one and stay consistent, since mixing types adds conversions.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/clap/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/clap/</guid>
+				<description>&lt;p&gt;clap lets you describe a CLI as a Rust struct. Derive a &lt;code&gt;Parser&lt;/code&gt;, add field attributes for flags and defaults, and you get parsing, validation, help text, and shell completions. Subcommands map to enums, which makes complex tools like cargo-style CLIs easy.&lt;/p&gt;&#xA;&lt;p&gt;Almost every command-line tool in the Rust ecosystem uses it, including ripgrep&amp;rsquo;s cousins and many in this directory.&lt;/p&gt;&#xA;&lt;p&gt;Compile times grow with the derive feature, and for tiny programs a lighter crate like pico-args may do. For anything user-facing, the polish of its errors and help output is worth the cost.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/click/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/click/</guid>
-				<description>&lt;p&gt;Click uses a decorator-based API — &lt;code&gt;@click.command()&lt;/code&gt;, &lt;code&gt;@click.option()&lt;/code&gt;, and &lt;code&gt;@click.argument()&lt;/code&gt; transform any Python function into a fully featured CLI with automatic &lt;code&gt;--help&lt;/code&gt; generation, type coercion, and shell completion. Flask uses Click for its own CLI; FastAPI and many ML tools build CLIs on top of it.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Click uses a decorator-based API, &lt;code&gt;@click.command()&lt;/code&gt;, &lt;code&gt;@click.option()&lt;/code&gt;, and &lt;code&gt;@click.argument()&lt;/code&gt; transform any Python function into a fully featured CLI with automatic &lt;code&gt;--help&lt;/code&gt; generation, type coercion, and shell completion. Flask uses Click for its own CLI; FastAPI and many ML tools build CLIs on top of it.&lt;/p&gt;&#xA;&lt;p&gt;Click builds command-line tools from decorated functions, and groups let you nest subcommands in the style of Git. It handles help text, prompts, and shell completion for you. Typer, which builds on Click and uses type hints, is a popular alternative for newer code, and both are maintained by active communities.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/cobra/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/cobra/</guid>
-				<description>&lt;p&gt;Cobra provides a POSIX-compliant flag system, nested subcommands, shell autocompletion for bash/zsh/fish/PowerShell, and automatic help generation. The &lt;code&gt;cobra-cli&lt;/code&gt; generator scaffolds new commands. It pairs with Viper for configuration management — the combination powers kubectl, Hugo, and the GitHub CLI.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Cobra provides a POSIX-compliant flag system, nested subcommands, shell autocompletion for bash/zsh/fish/PowerShell, and automatic help generation. The &lt;code&gt;cobra-cli&lt;/code&gt; generator scaffolds new commands. It pairs with Viper for configuration management, the combination powers kubectl, Hugo, and the GitHub CLI.&lt;/p&gt;&#xA;&lt;p&gt;Cobra powers a long list of well-known tools, including kubectl, Hugo, and the GitHub CLI, which means a developer who learns it can read most Go command-line code. It pairs with Viper for configuration through files and environment variables. The structure is a little verbose for tiny tools, where the standard library&amp;rsquo;s flag package may be enough.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/codemirror/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/codemirror/</guid>
+				<description>&lt;p&gt;CodeMirror 6 was rewritten from scratch to be modular, accessible, and fast. Applications such as Replit and many documentation tools use it for code input.&lt;/p&gt;&#xA;&lt;p&gt;Compared with Monaco, it is smaller and works better on mobile. Monaco has deeper IDE features borrowed from VS Code.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/coil/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/coil/</guid>
+				<description>&lt;p&gt;Coil loads and caches images with a concise API, such as &lt;code&gt;AsyncImage(model = url)&lt;/code&gt; in Compose. Its Kotlin-first design makes it smaller than Glide or Picasso.&lt;/p&gt;&#xA;&lt;p&gt;Version 3 added support for Compose Multiplatform, so one library can serve Android, iOS, and desktop apps.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/commander/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/commander/</guid>
+				<description>&lt;p&gt;Commander is the long-running default for Node CLIs. You declare options and commands, attach actions, and call &lt;code&gt;parse&lt;/code&gt;, and it generates help text, validates arguments, and handles subcommands like &lt;code&gt;git&lt;/code&gt;. The API is small and has stayed stable for years.&lt;/p&gt;&#xA;&lt;p&gt;TypeScript definitions are included, and it has no dependencies. Many well-known tools use it, from the Vue CLI to countless internal scripts.&lt;/p&gt;&#xA;&lt;p&gt;For larger tools with plugins and richer prompts, frameworks like oclif or yargs offer more structure, and &lt;code&gt;parseArgs&lt;/code&gt; in Node&amp;rsquo;s standard library covers the simplest cases. Commander sits in the sweet spot for most command-line utilities.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/criterion/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/criterion/</guid>
+				<description>&lt;p&gt;Criterion runs your code many times, measures it carefully, and tells you whether a change is real or noise. HTML reports include plots of distributions and comparisons with previous runs.&lt;/p&gt;&#xA;&lt;p&gt;Benchmarks on shared CI machines are noisy, so compare locally or on dedicated runners. The &lt;code&gt;divan&lt;/code&gt; crate offers a newer take on benchmarking.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/crossbeam/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/crossbeam/</guid>
+				<description>&lt;p&gt;Crossbeam&amp;rsquo;s channels are faster and more flexible than the standard library&amp;rsquo;s, and scoped threads let you borrow local data safely. Rayon builds on its work-stealing deque.&lt;/p&gt;&#xA;&lt;p&gt;For async code, use Tokio&amp;rsquo;s primitives. Crossbeam shines for CPU-bound and thread-based designs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/cryptography/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/cryptography/</guid>
+				<description>&lt;p&gt;The package offers a high-level interface called Fernet for safe symmetric encryption and low-level primitives for those who need them, as well as X.509 certificate handling. It underpins pip, requests, and many other tools.&lt;/p&gt;&#xA;&lt;p&gt;Rust now implements parts of it, which improved safety. Prefer the high-level recipes unless you know exactly why you need the primitives.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/d3/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/d3/</guid>
+				<description>&lt;p&gt;D3 is the toolkit behind many famous data stories. It provides scales, shapes, layouts, and data joins that bind arrays to elements, and you assemble the chart yourself, which allows almost any design.&lt;/p&gt;&#xA;&lt;p&gt;That freedom means a steeper learning curve than chart libraries. Many React developers use D3 for math and scales while letting React render the SVG. For standard bar and line charts, Chart.js or Recharts is faster to build with.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/dagger/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/dagger/</guid>
+				<description>&lt;p&gt;Dagger generates the wiring code for your dependencies at build time, so errors appear during compilation and there is no reflection at runtime. That suits Android, where startup time matters.&lt;/p&gt;&#xA;&lt;p&gt;Hilt standardizes the setup and is now recommended by Google. The error messages can be long, and Koin offers a lighter, runtime-based alternative.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/dapper/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/dapper/</guid>
+				<description>&lt;p&gt;Dapper was created at Stack Overflow to run SQL quickly. You write queries and call &lt;code&gt;connection.Query&amp;lt;User&amp;gt;(sql)&lt;/code&gt;, and it maps the results to objects with little overhead.&lt;/p&gt;&#xA;&lt;p&gt;Many teams use it alongside Entity Framework for performance-critical reads. You write the SQL yourself, which means more control and more responsibility.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/date-fns/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/date-fns/</guid>
-				<description>&lt;p&gt;date-fns provides over 200 functions for formatting, parsing, comparing, and manipulating dates. Unlike Moment.js it is immutable, tree-shakeable, and adds nothing to bundle size beyond what you import. The v3 release ships native TypeScript types and ESM-only packages.&lt;/p&gt;</description>
+				<description>&lt;p&gt;date-fns provides over 200 functions for formatting, parsing, comparing, and manipulating dates. Unlike Moment.js it is immutable, tree-shakeable, and adds nothing to bundle size beyond what you import. The v3 release ships native TypeScript types and ESM-only packages.&lt;/p&gt;&#xA;&lt;p&gt;Because each function is imported separately, bundlers can drop what you do not use, which keeps front-end bundles small. It works with plain Date objects instead of wrapping them, so it plays well with other libraries. Time zones are handled in a companion package, and the future Temporal API in JavaScript will eventually cover much of this ground natively.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/dayjs/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/dayjs/</guid>
+				<description>&lt;p&gt;Day.js replaced Moment.js for a lot of projects by offering nearly the same chainable API in a fraction of the size. &lt;code&gt;dayjs().add(7, &#39;day&#39;).format(&#39;YYYY-MM-DD&#39;)&lt;/code&gt; works the way Moment users expect, and objects are immutable.&lt;/p&gt;&#xA;&lt;p&gt;Plugins add features like time zones, relative time, and custom parsing, loaded only if needed.&lt;/p&gt;&#xA;&lt;p&gt;date-fns takes a functional approach with tree-shakeable functions and is a strong alternative, and the Temporal API will eventually give JavaScript native, correct date handling. For now, Day.js is the easy migration path from Moment.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/devise/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/devise/</guid>
+				<description>&lt;p&gt;Devise gives a Rails application sign-up, login, password reset, email confirmation, and account locking by adding modules to a model. For many apps it is the first gem installed after Rails itself, and it has been maintained for over fifteen years.&lt;/p&gt;&#xA;&lt;p&gt;It integrates with OmniAuth for social login and can be customized through generated views and controllers.&lt;/p&gt;&#xA;&lt;p&gt;It is a large engine with many conventions, and some developers find it hard to bend. Rails 8 now generates a simple authentication scaffold, which is enough for plain needs. For complex requirements, such as SSO or multi-tenancy, evaluate hosted identity services alongside it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/echarts/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/echarts/</guid>
+				<description>&lt;p&gt;ECharts began at Baidu and is now an Apache project. It offers heatmaps, graphs, treemaps, geographic maps, and 3D options, with declarative configuration and good performance on large data.&lt;/p&gt;&#xA;&lt;p&gt;It is widely used for dashboards in China and elsewhere. The option objects can get big, and the documentation is extensive. If you only need basic charts, it may be more than you need.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/effect/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/effect/</guid>
+				<description>&lt;p&gt;Effect expresses programs as values that can fail with typed errors and need certain services, and the type system tracks both. It includes schedules, streams, and a validation library, a package family that rivals a mini standard library.&lt;/p&gt;&#xA;&lt;p&gt;It has a significant learning curve and a distinctive style. Teams that adopt it gain strong guarantees around failure and testing, and those that do not need that may find it heavy.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/factory-bot/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/factory-bot/</guid>
+				<description>&lt;p&gt;FactoryBot builds objects like &lt;code&gt;create(:user, :admin)&lt;/code&gt; with sensible defaults, so each test states only what matters. It is an alternative to Rails fixtures.&lt;/p&gt;&#xA;&lt;p&gt;Factories that create deep object graphs can slow suites, so favor &lt;code&gt;build&lt;/code&gt; and &lt;code&gt;build_stubbed&lt;/code&gt; where possible.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/faiss/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/faiss/</guid>
+				<description>&lt;p&gt;FAISS is the engine behind many early vector search systems. It provides indexes for exact and approximate nearest neighbor search, including IVF, HNSW, and product quantization, which compress vectors to fit billions in memory. GPU versions speed up large-scale search.&lt;/p&gt;&#xA;&lt;p&gt;It is a library rather than a database, so there is no server, persistence layer, or metadata filtering. LangChain and LlamaIndex can use it as an in-memory store.&lt;/p&gt;&#xA;&lt;p&gt;For applications that need updates, filters, and a network API, a vector database such as Qdrant or pgvector is usually a better fit. FAISS remains the tool for research, offline batch jobs, and as a component inside other systems.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/faker/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/faker/</guid>
+				<description>&lt;p&gt;Faker produces plausible users, products, text, and dates in many locales, which helps seed development databases and make demos look real. It supports seeds so generated values are repeatable.&lt;/p&gt;&#xA;&lt;p&gt;It was revived by the community as faker-js in 2022 after the original maintainer abandoned the project. Never use it to fabricate data that is presented as real.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/faraday/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/faraday/</guid>
+				<description>&lt;p&gt;Faraday lets you build an HTTP client as a stack of middleware, which many API wrapper gems use. Adapters switch the underlying HTTP library without changing code.&lt;/p&gt;&#xA;&lt;p&gt;It is the Ruby equivalent of requests with more structure. Net::HTTP covers simple cases, and HTTP.rb and HTTPX are modern alternatives.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/fluentvalidation/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/fluentvalidation/</guid>
+				<description>&lt;p&gt;FluentValidation moves validation rules out of attributes and into dedicated validator classes that are easy to test. Rules can be conditional and composed.&lt;/p&gt;&#xA;&lt;p&gt;ASP.NET Core integration is available through a community package. It keeps domain classes clean at the cost of extra files.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/fmtlib/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/fmtlib/</guid>
-				<description>&lt;p&gt;&lt;code&gt;{fmt}&lt;/code&gt; is significantly faster than &lt;code&gt;printf&lt;/code&gt; and &lt;code&gt;std::cout&lt;/code&gt; — its compile-time format string checking catches errors before runtime. It became the blueprint for &lt;code&gt;std::format&lt;/code&gt; in C++20 and supports custom formatters for user-defined types. Used in spdlog, Qt, and many systems-level projects.&lt;/p&gt;</description>
+				<description>&lt;p&gt;&lt;code&gt;{fmt}&lt;/code&gt; is significantly faster than &lt;code&gt;printf&lt;/code&gt; and &lt;code&gt;std::cout&lt;/code&gt;, its compile-time format string checking catches errors before runtime. It became the blueprint for &lt;code&gt;std::format&lt;/code&gt; in C++20 and supports custom formatters for user-defined types. Used in spdlog, Qt, and many systems-level projects.&lt;/p&gt;&#xA;&lt;p&gt;fmt is the basis for &lt;code&gt;std::format&lt;/code&gt; in C++20, so learning it prepares you for the standard library. It is compiled with strong attention to speed and binary size, and supports compile-time format string checks. Many projects use it for logging and error messages, and it is a safer replacement for printf-style formatting.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/go-cmp/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/go-cmp/</guid>
+				<description>&lt;p&gt;&lt;code&gt;cmp.Diff(want, got)&lt;/code&gt; returns a readable description of differences between two values, and options such as ignoring fields or sorting slices cover real test needs. It is more precise than &lt;code&gt;reflect.DeepEqual&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Many Go teams combine it with the standard testing package instead of an assertion library.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/go-redis/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/go-redis/</guid>
+				<description>&lt;p&gt;go-redis is the standard way Go services use Redis. It supports connection pooling, transactions, Lua scripting, and cluster mode, with context-aware calls.&lt;/p&gt;&#xA;&lt;p&gt;Set deadlines through contexts to avoid hung requests. Its maintainers moved the repository under the Redis organization, so import paths changed over time.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/go-sqlx/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/go-sqlx/</guid>
+				<description>&lt;p&gt;sqlx keeps you writing SQL but removes the tedious row scanning. You call &lt;code&gt;db.Select(&amp;amp;users, query)&lt;/code&gt; and the result fills a slice of structs.&lt;/p&gt;&#xA;&lt;p&gt;It is a gentle step up from &lt;code&gt;database/sql&lt;/code&gt;, popular among developers who dislike ORMs. For type-checked queries, sqlc goes further.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/googletest/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/googletest/</guid>
+				<description>&lt;p&gt;GoogleTest is the default unit testing framework for C++ projects. You write &lt;code&gt;TEST(Suite, Name)&lt;/code&gt; blocks, use &lt;code&gt;EXPECT_EQ&lt;/code&gt; and &lt;code&gt;ASSERT_TRUE&lt;/code&gt;, and run a generated binary. Fixtures, parameterized tests, and death tests that check for crashes are all supported, and GoogleMock adds mocking.&lt;/p&gt;&#xA;&lt;p&gt;It integrates with CMake, Bazel, and most IDEs, and test discovery in editors like CLion and Visual Studio understands it.&lt;/p&gt;&#xA;&lt;p&gt;Catch2 and doctest are lighter, header-friendly alternatives with a more expressive syntax. GoogleTest&amp;rsquo;s ubiquity and tooling support make it the safe pick for large, long-lived codebases.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/gorilla-mux/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/gorilla-mux/</guid>
+				<description>&lt;p&gt;Gorilla mux was the standard router for many Go services before Go 1.22 added pattern matching with methods and path variables to the standard library. The project was archived in 2022 and later revived by new maintainers.&lt;/p&gt;&#xA;&lt;p&gt;For new code, try the standard &lt;code&gt;net/http&lt;/code&gt; mux or Chi first. Existing mux-based services remain fine to keep running.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/gorm/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/gorm/</guid>
+				<description>&lt;p&gt;GORM brings a conventional ORM to Go: define a struct, call &lt;code&gt;db.Create&lt;/code&gt;, &lt;code&gt;db.First&lt;/code&gt;, or &lt;code&gt;db.Where(...).Find(...)&lt;/code&gt;, and it generates SQL. Associations, hooks, transactions, and automatic migrations are built in, and drivers cover Postgres, MySQL, SQLite, and SQL Server.&lt;/p&gt;&#xA;&lt;p&gt;It is the most widely used ORM in Go, and most web framework tutorials use it.&lt;/p&gt;&#xA;&lt;p&gt;Go culture leans toward explicit SQL, so many teams prefer sqlc, pgx, or sqlx for clarity and performance. GORM&amp;rsquo;s reflection and conventions can generate surprising queries. It is productive for CRUD-heavy applications when you keep an eye on the logs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/graphql-js/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/graphql-js/</guid>
+				<description>&lt;p&gt;graphql-js defines how queries are parsed, validated, and executed, and servers like Apollo Server, Yoga, and Mercurius build upon it. You can use it directly for small servers or tooling.&lt;/p&gt;&#xA;&lt;p&gt;Most developers use a higher-level framework with schema-first or code-first helpers. Understanding the core clarifies how resolvers and execution work.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/grpc-go/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/grpc-go/</guid>
+				<description>&lt;p&gt;grpc-go is the reference for Go microservices that communicate over gRPC, and underlies Kubernetes components and cloud APIs. It supports deadlines, retries, and load balancing policies.&lt;/p&gt;&#xA;&lt;p&gt;Learn interceptors for logging and auth, and always propagate contexts. Connect-go offers a simpler wire-compatible alternative that works in browsers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/gsap/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/gsap/</guid>
+				<description>&lt;p&gt;GSAP is trusted by agencies for award-winning sites because it handles complex sequences, easing, and scroll-driven effects reliably across browsers. A timeline lets you choreograph many elements precisely.&lt;/p&gt;&#xA;&lt;p&gt;After Webflow acquired GreenSock, the plugins became free, though the license is not open source. For simple transitions in React, Motion is enough, while GSAP wins on complex timelines.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/guava/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/guava/</guid>
-				<description>&lt;p&gt;Guava fills in the gaps the JDK leaves open — immutable collections (&lt;code&gt;ImmutableList&lt;/code&gt;, &lt;code&gt;ImmutableMap&lt;/code&gt;), &lt;code&gt;Optional&lt;/code&gt; before Java 8, &lt;code&gt;LoadingCache&lt;/code&gt; for in-process caching, &lt;code&gt;Multimap&lt;/code&gt;, &lt;code&gt;Table&lt;/code&gt;, &lt;code&gt;Preconditions&lt;/code&gt;, and &lt;code&gt;Strings&lt;/code&gt;. It is one of the most depended-upon Java libraries in the Maven ecosystem.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Guava fills in the gaps the JDK leaves open, immutable collections (&lt;code&gt;ImmutableList&lt;/code&gt;, &lt;code&gt;ImmutableMap&lt;/code&gt;), &lt;code&gt;Optional&lt;/code&gt; before Java 8, &lt;code&gt;LoadingCache&lt;/code&gt; for in-process caching, &lt;code&gt;Multimap&lt;/code&gt;, &lt;code&gt;Table&lt;/code&gt;, &lt;code&gt;Preconditions&lt;/code&gt;, and &lt;code&gt;Strings&lt;/code&gt;. It is one of the most depended-upon Java libraries in the Maven ecosystem.&lt;/p&gt;&#xA;&lt;p&gt;Guava fills gaps in the Java standard library with immutable collections, caches, string utilities, and concurrency helpers. As Java has gained features such as streams, records, and &lt;code&gt;List.of&lt;/code&gt;, some of its uses have faded, but it is still all over large codebases, including Android. Choose its immutable collections and caching tools where the JDK offers nothing equivalent.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/gunicorn/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/gunicorn/</guid>
+				<description>&lt;p&gt;Gunicorn, short for Green Unicorn, runs your WSGI app with multiple worker processes managed by a master. It restarts workers that crash, handles graceful reloads, and is simple to configure, so it became the default production server for Django and Flask.&lt;/p&gt;&#xA;&lt;p&gt;It pairs with Nginx as a reverse proxy, and with Uvicorn workers it can also serve ASGI applications.&lt;/p&gt;&#xA;&lt;p&gt;It does not run on Windows. Choose the number of workers based on CPU cores and the type of work, since blocking code needs more workers or threads. In containers, many teams run a single Gunicorn process per container and scale horizontally.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/guzzle/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/guzzle/</guid>
+				<description>&lt;p&gt;Guzzle is the standard way to call external APIs from PHP. It supports synchronous and asynchronous requests, middleware, cookies, streaming, and retries, with objects that follow the PSR-7 standard so they interoperate with other libraries.&lt;/p&gt;&#xA;&lt;p&gt;Laravel&amp;rsquo;s HTTP client is a thin, friendly wrapper around it, and countless SDKs rely on it underneath.&lt;/p&gt;&#xA;&lt;p&gt;Symfony&amp;rsquo;s HttpClient is a capable alternative, and PSR-18 interfaces let you swap clients. For typical API calls in a Laravel app, you will use the wrapper rather than Guzzle directly.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/helmet/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/helmet/</guid>
+				<description>&lt;p&gt;One line of &lt;code&gt;app.use(helmet())&lt;/code&gt; adds a set of protective headers that reduce risks like clickjacking and MIME sniffing. The default Content Security Policy is strict and may need tuning for your assets.&lt;/p&gt;&#xA;&lt;p&gt;Security headers are only one layer. Test them with tools such as Mozilla Observatory.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/highlightjs/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/highlightjs/</guid>
+				<description>&lt;p&gt;highlight.js colors code blocks on web pages, picks the language automatically when you do not specify it, and ships many themes. It is small and has been a staple of blogs and docs for years.&lt;/p&gt;&#xA;&lt;p&gt;It uses regular-expression grammars, so accuracy is less precise than editors&amp;rsquo; engines. Shiki matches VS Code&amp;rsquo;s highlighting more closely.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/httpx/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/httpx/</guid>
-				<description>&lt;p&gt;HTTPX is the modern async successor to Requests — it provides the same intuitive API with native &lt;code&gt;async/await&lt;/code&gt; support, HTTP/2, and connection timeouts. Its sync client is a drop-in Requests replacement while the async client pairs naturally with FastAPI and Starlette applications.&lt;/p&gt;</description>
+				<description>&lt;p&gt;HTTPX is the modern async successor to Requests, it provides the same intuitive API with native &lt;code&gt;async/await&lt;/code&gt; support, HTTP/2, and connection timeouts. Its sync client is a drop-in Requests replacement while the async client pairs naturally with FastAPI and Starlette applications.&lt;/p&gt;&#xA;&lt;p&gt;HTTPX supports both synchronous and asynchronous clients, HTTP/2, and connection pooling, and it keeps an API close to requests so migration is easy. It can also call ASGI applications directly in tests, which is handy for FastAPI projects. If you need a high volume of concurrent requests, compare it with aiohttp for your workload.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/hyper/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/hyper/</guid>
+				<description>&lt;p&gt;Hyper implements HTTP/1 and HTTP/2 in Rust with a focus on correctness and performance. It is intentionally low-level, giving you requests and responses without routing or conveniences, so most developers use it through reqwest for clients and Axum for servers.&lt;/p&gt;&#xA;&lt;p&gt;Cloud providers and projects like Cloudflare, AWS tools, and the Linkerd proxy build on it.&lt;/p&gt;&#xA;&lt;p&gt;You rarely need to depend on it directly unless you are creating a framework or need precise control over connections. Understanding it helps when debugging network behavior in Rust applications.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/hypothesis/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/hypothesis/</guid>
+				<description>&lt;p&gt;Instead of writing a handful of examples, you describe the kind of input a function should accept, such as lists of integers, and Hypothesis tries hundreds of variations. When it finds a failure, it shrinks the input to the smallest one that still breaks.&lt;/p&gt;&#xA;&lt;p&gt;It finds edge cases you would not think to test, like empty strings and huge numbers. Writing good properties takes practice, but the payoff in parsers, serializers, and algorithms is large.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/i18next/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/i18next/</guid>
+				<description>&lt;p&gt;i18next handles the machinery of multiple languages: loading translation files, choosing a language, filling in variables, and handling plural rules. The react-i18next package provides hooks and components.&lt;/p&gt;&#xA;&lt;p&gt;It has a plugin ecosystem for backends and language detection. Alternatives such as FormatJS and Lingui focus on the ICU message format. Plan translation workflows early.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/immer/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/immer/</guid>
-				<description>&lt;p&gt;Immer lets you write update logic by directly mutating a draft object — it records changes via Proxy and produces a new immutable value using structural sharing. Used as Redux Toolkit&amp;rsquo;s default update mechanism, it eliminates the spread-heavy reducer pattern without sacrificing immutability guarantees.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Immer lets you write update logic by directly mutating a draft object, it records changes via Proxy and produces a new immutable value using structural sharing. Used as Redux Toolkit&amp;rsquo;s default update mechanism, it eliminates the spread-heavy reducer pattern without sacrificing immutability guarantees.&lt;/p&gt;&#xA;&lt;p&gt;Immer lets you write code that appears to mutate state in place while producing a new immutable value, using proxies behind the scenes. It underlies Redux Toolkit&amp;rsquo;s reducers, and it can be used with React&amp;rsquo;s &lt;code&gt;useState&lt;/code&gt; or Zustand. The cost is a small runtime overhead and some care around class instances, but for nested state updates it removes a lot of error-prone spreading.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/indicatif/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/indicatif/</guid>
+				<description>&lt;p&gt;Indicatif draws progress bars that update smoothly and play nicely with logging. You can nest multiple bars for parallel tasks, a feature used by cargo-like tools.&lt;/p&gt;&#xA;&lt;p&gt;It pairs well with clap for argument parsing. Hide bars when output is not a terminal so logs stay clean.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/insta/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/insta/</guid>
+				<description>&lt;p&gt;With insta you assert that a value matches a stored snapshot, and &lt;code&gt;cargo insta review&lt;/code&gt; lets you accept or reject changes. It is a nice fit for compilers, formatters, and API responses.&lt;/p&gt;&#xA;&lt;p&gt;Snapshots can hide unreviewed changes, so read diffs carefully. Armin Ronacher created it, and it is widely used in the Rust ecosystem.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/instructor/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/instructor/</guid>
+				<description>&lt;p&gt;Instructor patches an LLM client so that you pass a Pydantic model as the response type and get back a validated object. Under the hood it uses tool calling or JSON mode, checks the result against your schema, and asks the model to try again with the error message if validation fails.&lt;/p&gt;&#xA;&lt;p&gt;That makes data extraction, classification, and parsing from free text far less fragile than regex on a chat response. It supports many providers and has versions for other languages.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/jackson/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/jackson/</guid>
-				<description>&lt;p&gt;Jackson is the standard JSON library for Java. Its &lt;code&gt;ObjectMapper&lt;/code&gt; converts between JSON and POJOs with annotated field control (&lt;code&gt;@JsonProperty&lt;/code&gt;, &lt;code&gt;@JsonIgnore&lt;/code&gt;). Spring Boot auto-configures Jackson as the default HTTP message converter; Quarkus and Micronaut both support it out of the box.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Jackson is the standard JSON library for Java. Its &lt;code&gt;ObjectMapper&lt;/code&gt; converts between JSON and POJOs with annotated field control (&lt;code&gt;@JsonProperty&lt;/code&gt;, &lt;code&gt;@JsonIgnore&lt;/code&gt;). Spring Boot auto-configures Jackson as the default HTTP message converter; Quarkus and Micronaut both support it out of the box.&lt;/p&gt;&#xA;&lt;p&gt;Jackson is the default JSON library in Spring Boot, with support for data binding, streaming, and trees, plus modules for dates, Kotlin, and other formats like YAML and XML. Annotations such as &lt;code&gt;@JsonProperty&lt;/code&gt; control naming, and unknown properties can be handled on purpose. Treat deserializing untrusted input with polymorphic types carefully, since this has caused vulnerabilities in the past.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/jooq/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/jooq/</guid>
+				<description>&lt;p&gt;jOOQ makes SQL a first-class citizen in Java. You write queries using generated classes, and the compiler catches mistakes when the schema changes.&lt;/p&gt;&#xA;&lt;p&gt;The open-source edition supports open-source databases, while commercial databases need a paid license. It is a favorite of developers who dislike ORMs and magic.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/jotai/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/jotai/</guid>
+				<description>&lt;p&gt;Jotai models state as atoms, which can be derived from other atoms. Components subscribe only to the atoms they read, so updates stay targeted without manual selectors.&lt;/p&gt;&#xA;&lt;p&gt;It was created by Daishi Kato, who also maintains Zustand. Choose Jotai when state is naturally fine-grained or derived, and Zustand when you prefer a single store.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/jsdom/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/jsdom/</guid>
+				<description>&lt;p&gt;jsdom emulates a browser environment in Node closely enough for component tests to run without opening Chrome. Jest uses it by default, and Vitest can too.&lt;/p&gt;&#xA;&lt;p&gt;It is not a real browser, so layout and some APIs are missing. Happy-dom is faster but less complete, and real-browser testing with Playwright is the gold standard for fidelity.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/jsonwebtoken/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/jsonwebtoken/</guid>
+				<description>&lt;p&gt;jsonwebtoken signs and verifies JWTs with HMAC or RSA keys, and is the default in many Express tutorials. Keep tokens short-lived, validate the algorithm explicitly, and never put secrets in the payload.&lt;/p&gt;&#xA;&lt;p&gt;JWTs are often misused as session replacements without a way to revoke them. Libraries such as jose support modern runtimes and standards in more depth.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/kingfisher/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/kingfisher/</guid>
+				<description>&lt;p&gt;Kingfisher turns &lt;code&gt;imageView.kf.setImage(with: url)&lt;/code&gt; into an asynchronous download with caching, placeholders, and transitions. SwiftUI users get a &lt;code&gt;KFImage&lt;/code&gt; view.&lt;/p&gt;&#xA;&lt;p&gt;SwiftUI&amp;rsquo;s &lt;code&gt;AsyncImage&lt;/code&gt; handles simple cases without caching control. Kingfisher is useful for lists and apps with many images.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/kotlinx-coroutines/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/kotlinx-coroutines/</guid>
+				<description>&lt;p&gt;Coroutines let Kotlin code be written sequentially while suspending instead of blocking, so &lt;code&gt;val user = api.fetchUser()&lt;/code&gt; can wait for a network call without holding a thread. Structured concurrency ties child jobs to a scope, which means cancelling the parent cancels everything beneath it and leaks are rare.&lt;/p&gt;&#xA;&lt;p&gt;Flows model streams of values, covering many cases where RxJava was used, and channels support communication between coroutines.&lt;/p&gt;&#xA;&lt;p&gt;It is the foundation of async code in Android, Ktor, and Spring&amp;rsquo;s Kotlin support. Cancellation and exception propagation rules deserve careful study. Once they click, it is one of the nicest concurrency models around.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/kotlinx-serialization/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/kotlinx-serialization/</guid>
+				<description>&lt;p&gt;Annotate a class with &lt;code&gt;@Serializable&lt;/code&gt; and the compiler plugin generates serializers with no reflection, which works on every Kotlin platform. Ktor uses it by default.&lt;/p&gt;&#xA;&lt;p&gt;It is stricter than Jackson about unknown and missing fields unless you configure leniency. It is the natural choice for Kotlin Multiplatform projects.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/kysely/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/kysely/</guid>
+				<description>&lt;p&gt;Kysely is not an ORM. You write queries with a fluent builder, and the compiler checks tables, columns, and result shapes using types you define or generate.&lt;/p&gt;&#xA;&lt;p&gt;It runs on Node, Deno, Bun, and edge platforms, and supports Postgres, MySQL, and SQLite. If you want to stay close to SQL with strong types, it competes with Drizzle.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/leaflet/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/leaflet/</guid>
+				<description>&lt;p&gt;Leaflet has been the default way to put a map on a web page for over a decade. Add a tile layer, some markers and popups, and you are done, with plugins for clustering, heatmaps, and drawing.&lt;/p&gt;&#xA;&lt;p&gt;It is raster-tile based and 2D. For vector maps, 3D, and smooth rotation, MapLibre GL is the better fit. Respect tile provider usage policies, since OpenStreetMap&amp;rsquo;s own servers are not meant for heavy traffic.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/lodash/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/lodash/</guid>
-				<description>&lt;p&gt;Lodash is the most downloaded npm package of all time — a drop-in replacement for Underscore.js with a consistent API for &lt;code&gt;_.map&lt;/code&gt;, &lt;code&gt;_.filter&lt;/code&gt;, &lt;code&gt;_.groupBy&lt;/code&gt;, &lt;code&gt;_.debounce&lt;/code&gt;, and hundreds of other utilities. Tree-shakeable with ES module imports so only the functions you use end up in your bundle.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Lodash is the most downloaded npm package of all time, a drop-in replacement for Underscore.js with a consistent API for &lt;code&gt;_.map&lt;/code&gt;, &lt;code&gt;_.filter&lt;/code&gt;, &lt;code&gt;_.groupBy&lt;/code&gt;, &lt;code&gt;_.debounce&lt;/code&gt;, and hundreds of other utilities. Tree-shakeable with ES module imports so only the functions you use end up in your bundle.&lt;/p&gt;&#xA;&lt;p&gt;Lodash became popular when JavaScript lacked methods like &lt;code&gt;map&lt;/code&gt; and &lt;code&gt;find&lt;/code&gt; on all collections, and much of its functionality is now built into the language. Functions such as &lt;code&gt;debounce&lt;/code&gt;, &lt;code&gt;cloneDeep&lt;/code&gt;, and &lt;code&gt;groupBy&lt;/code&gt; still save time. Import individual functions or use &lt;code&gt;lodash-es&lt;/code&gt; to keep bundles small, and consider modern alternatives like es-toolkit for new projects.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/logback/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/logback/</guid>
+				<description>&lt;p&gt;Logback offers configurable appenders, rolling files, and structured JSON encoders. Spring Boot configures it by default, and most developers only touch its XML file.&lt;/p&gt;&#xA;&lt;p&gt;Log4j 2 is the other major choice. Keep the logging stack consistent across dependencies to avoid conflicting bindings.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/loguru/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/loguru/</guid>
+				<description>&lt;p&gt;Python&amp;rsquo;s standard &lt;code&gt;logging&lt;/code&gt; module is powerful and awkward. Loguru gives you a single &lt;code&gt;logger&lt;/code&gt; object you can import and use immediately, with colors, timestamps, and rotation configured in one call: &lt;code&gt;logger.add(&amp;quot;app.log&amp;quot;, rotation=&amp;quot;10 MB&amp;quot;)&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Its exception formatting, which shows variable values in tracebacks when you ask, makes debugging faster.&lt;/p&gt;&#xA;&lt;p&gt;Libraries should still use the standard &lt;code&gt;logging&lt;/code&gt; module so applications can control output, and bridging between the two takes a few lines. For scripts and applications that just want clean logs, Loguru is a delight.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/lombok/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/lombok/</guid>
+				<description>&lt;p&gt;Lombok plugs into the Java compiler so that annotations like &lt;code&gt;@Getter&lt;/code&gt;, &lt;code&gt;@Builder&lt;/code&gt;, and &lt;code&gt;@Data&lt;/code&gt; produce methods without you writing them. A class with ten fields shrinks from a screen of boilerplate to ten lines.&lt;/p&gt;&#xA;&lt;p&gt;It is hugely popular in Spring codebases. IDE plugins make the generated members visible to autocomplete.&lt;/p&gt;&#xA;&lt;p&gt;Records, introduced in modern Java, remove much of the need for it in data classes, and some teams avoid it because it relies on compiler internals and hides what the code does. If you use it, keep annotations simple. For new Java code, records and builders written by IDE are an alternative.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/luxon/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/luxon/</guid>
+				<description>&lt;p&gt;Luxon uses the browser&amp;rsquo;s own time zone data, so there is no large database to ship. Its &lt;code&gt;DateTime&lt;/code&gt; objects are immutable and offer clear parsing and formatting.&lt;/p&gt;&#xA;&lt;p&gt;It is a good choice when time zones matter. The upcoming Temporal API will provide much of this natively, so many projects will migrate in time.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/lxml/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/lxml/</guid>
+				<description>&lt;p&gt;lxml is the heavy-duty option for XML work in Python. It handles big documents quickly, supports XPath and XSLT, and also parses HTML, which makes it the engine under many other libraries.&lt;/p&gt;&#xA;&lt;p&gt;Its API is less friendly than Beautiful Soup&amp;rsquo;s for messy pages, and installation once required C libraries, though wheels now handle that. Use it when speed or XPath matters.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/maplibre-gl/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/maplibre-gl/</guid>
+				<description>&lt;p&gt;When Mapbox moved GL JS to a proprietary license in 2020, the community forked version 1 as MapLibre. It renders vector tiles on the GPU for smooth zooming, rotation, and styling, and works with tile services from several providers.&lt;/p&gt;&#xA;&lt;p&gt;It is the base of many open mapping stacks, along with PMTiles and OpenMapTiles. Setting up a style and a tile source takes more thought than dropping in Leaflet.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/mapstruct/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/mapstruct/</guid>
+				<description>&lt;p&gt;You define an interface describing a mapping, and MapStruct generates the implementation as plain Java code. It is fast because there is no reflection, and mistakes show up at compile time.&lt;/p&gt;&#xA;&lt;p&gt;It works with Lombok if you order the processors correctly. It saves a lot of repetitive getter and setter code in layered applications.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/marked/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/marked/</guid>
+				<description>&lt;p&gt;marked converts Markdown to HTML quickly and offers hooks for customizing rendering. It does not sanitize output, so always run results through a sanitizer such as DOMPurify when handling untrusted input.&lt;/p&gt;&#xA;&lt;p&gt;For syntax trees and plugin ecosystems, unified and remark are more powerful. Marked is the simple choice when you need fast rendering.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/monaco-editor/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/monaco-editor/</guid>
+				<description>&lt;p&gt;Monaco gives web apps a familiar editing experience, including multi-cursor, minimap, and TypeScript language services. Cloud IDEs, playgrounds, and SQL tools embed it.&lt;/p&gt;&#xA;&lt;p&gt;It is heavy and awkward on mobile, so lighter apps choose CodeMirror. Bundlers need configuration for its web workers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/monolog/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/monolog/</guid>
+				<description>&lt;p&gt;Monolog implements the PSR-3 logging interface and routes messages through handlers and processors. A single logger can write errors to a file, send critical ones to Slack, and attach request context to every line.&lt;/p&gt;&#xA;&lt;p&gt;Laravel and Symfony use it by default, so you already depend on it if you build in either. The &lt;code&gt;LineFormatter&lt;/code&gt; and JSON formatters shape the output.&lt;/p&gt;&#xA;&lt;p&gt;Learn the log levels and use context arrays instead of building strings, so tools can index fields. It is stable and widely understood, which is exactly what you want from a logging library.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/motion/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/motion/</guid>
+				<description>&lt;p&gt;Motion makes animation in React feel declarative. Replace a &lt;code&gt;div&lt;/code&gt; with &lt;code&gt;motion.div&lt;/code&gt;, set &lt;code&gt;animate={{ x: 100 }}&lt;/code&gt;, and it transitions with a spring. Layout animations, drag gestures, and exit animations for removed elements are built in, which are all hard to do by hand.&lt;/p&gt;&#xA;&lt;p&gt;It started as Framer Motion and was spun out as an independent project named Motion, with versions for plain JavaScript and Vue as well as React.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/msw/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/msw/</guid>
+				<description>&lt;p&gt;MSW intercepts outgoing requests instead of replacing your HTTP client, so your app code runs unchanged. In the browser it uses a service worker, and in Node it patches request modules. You describe handlers like &lt;code&gt;http.get(&#39;/api/user&#39;, () =&amp;gt; HttpResponse.json({...}))&lt;/code&gt;, and every part of your app that calls that URL receives it.&lt;/p&gt;&#xA;&lt;p&gt;The same handlers serve unit tests, component stories, and local development when the backend is not ready, which avoids maintaining separate mocks.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/newtonsoft-json/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/newtonsoft-json/</guid>
+				<description>&lt;p&gt;Json.NET, as many still call it, was the way to handle JSON in .NET for years. It serializes objects with attributes and converters, parses documents into a LINQ-queryable tree, and handles awkward shapes that stricter serializers reject.&lt;/p&gt;&#xA;&lt;p&gt;It is installed in a huge number of projects, and many third-party libraries depend on it.&lt;/p&gt;&#xA;&lt;p&gt;Microsoft&amp;rsquo;s &lt;code&gt;System.Text.Json&lt;/code&gt; is now built into .NET, faster, and the default in ASP.NET Core. New code should prefer it unless you need Newtonsoft&amp;rsquo;s flexibility, such as polymorphism and dynamic handling. Plan a migration rather than mixing both without care.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/nlohmann-json/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/nlohmann-json/</guid>
-				<description>&lt;p&gt;nlohmann/json is a single &lt;code&gt;json.hpp&lt;/code&gt; header — drop it in and you have idiomatic C++ JSON with &lt;code&gt;auto j = json::parse(str)&lt;/code&gt;, subscript access, and STL container integration. It supports BSON, CBOR, MessagePack, and UBJSON alongside JSON. The most starred C++ library on GitHub.&lt;/p&gt;</description>
+				<description>&lt;p&gt;nlohmann/json is a single &lt;code&gt;json.hpp&lt;/code&gt; header, drop it in and you have idiomatic C++ JSON with &lt;code&gt;auto j = json::parse(str)&lt;/code&gt;, subscript access, and STL container integration. It supports BSON, CBOR, MessagePack, and UBJSON alongside JSON. The most starred C++ library on GitHub.&lt;/p&gt;&#xA;&lt;p&gt;It is a header-only library, so adding it to a project is as easy as including one file. The syntax is designed to feel natural to C++ developers, with conversions to and from standard containers. Parsing large documents is slower than with specialized libraries such as simdjson, so choose based on your performance needs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/nokogiri/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/nokogiri/</guid>
+				<description>&lt;p&gt;Nokogiri is the Ruby standard for processing markup. Rails depends on it, and scrapers and feed processors use it heavily. Precompiled gems avoid compiling native extensions.&lt;/p&gt;&#xA;&lt;p&gt;Keep it updated, since parsing libraries receive security fixes. For JavaScript-heavy pages, drive a browser instead.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/nsubstitute/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/nsubstitute/</guid>
+				<description>&lt;p&gt;NSubstitute aims for readability: &lt;code&gt;var calc = Substitute.For&amp;lt;ICalculator&amp;gt;(); calc.Add(1, 2).Returns(3);&lt;/code&gt;. It avoids the lambda-heavy setups of older libraries.&lt;/p&gt;&#xA;&lt;p&gt;It became popular after Moq&amp;rsquo;s 2023 controversy about collecting developer data in a library update. Mocking too much leads to brittle tests, so use it at boundaries.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/numba/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/numba/</guid>
+				<description>&lt;p&gt;Add &lt;code&gt;@njit&lt;/code&gt; to a numeric function, and Numba compiles it on first call, often giving speedups of tens or hundreds of times for loops over arrays. It also supports CUDA kernels.&lt;/p&gt;&#xA;&lt;p&gt;It handles only a restricted subset of Python, and compile time adds a delay. For general speedups, consider Cython, Rust extensions, or new JIT work in CPython.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/okhttp/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/okhttp/</guid>
+				<description>&lt;p&gt;OkHttp handles the hard parts of HTTP on Android and the JVM: connection pooling, HTTP/2 multiplexing, transparent gzip, and recovery from common network problems. Interceptors let you add authentication headers, logging, and caching in a clean chain.&lt;/p&gt;&#xA;&lt;p&gt;Retrofit and many SDKs build on it, and it has been the default in Android for over a decade. Version 5 is written in Kotlin.&lt;/p&gt;&#xA;&lt;p&gt;Java has a built-in &lt;code&gt;HttpClient&lt;/code&gt; since version 11, which suits simple server-side needs. OkHttp remains the standard on Android and in Kotlin projects. Use its mock web server for testing clients.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/openai-python/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/openai-python/</guid>
+				<description>&lt;p&gt;The SDK wraps OpenAI&amp;rsquo;s endpoints and uses httpx and Pydantic internally. Many other providers and gateways offer OpenAI-compatible APIs, so the same client works with local servers and alternatives by changing a base URL.&lt;/p&gt;&#xA;&lt;p&gt;Pin the version in production, since the API surface evolves. It also works with Azure OpenAI through a dedicated class.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/opencv/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/opencv/</guid>
+				<description>&lt;p&gt;OpenCV has been the standard toolbox for computer vision since Intel started it in 2000. It handles reading cameras and video files, filtering, edge detection, feature matching, camera calibration, and classic object detection, with fast C++ code and bindings for Python, Java, and JavaScript.&lt;/p&gt;&#xA;&lt;p&gt;Even in the era of deep learning, you will find it everywhere for preprocessing images, drawing results, and running models through its DNN module.&lt;/p&gt;&#xA;&lt;p&gt;The API is large and sometimes inconsistent, and color channel order (BGR rather than RGB) trips up newcomers. Combine it with PyTorch or ONNX Runtime for modern models. It remains the baseline library for anything involving cameras.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/openssl/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/openssl/</guid>
+				<description>&lt;p&gt;OpenSSL implements TLS and many cryptographic algorithms, and it ships in nearly every Linux distribution. The 2014 Heartbleed bug highlighted how much depends on it and led to investment in its maintenance.&lt;/p&gt;&#xA;&lt;p&gt;The command-line tool is handy for inspecting certificates and testing connections. Alternatives like BoringSSL, LibreSSL, and rustls exist, and new projects often prefer higher-level TLS libraries.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/orjson/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/orjson/</guid>
+				<description>&lt;p&gt;orjson returns bytes, not a string, and does a lot of useful conversions on its own. It is often the fastest way to encode large JSON responses in Python.&lt;/p&gt;&#xA;&lt;p&gt;It is stricter than the standard library, for example about non-string keys. FastAPI offers an ORJSONResponse class that uses it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/pgx/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/pgx/</guid>
+				<description>&lt;p&gt;pgx talks to PostgreSQL directly and supports features the generic &lt;code&gt;database/sql&lt;/code&gt; interface hides, such as COPY, LISTEN and NOTIFY, batch queries, and detailed type mapping for arrays, JSON, and ranges. Its &lt;code&gt;pgxpool&lt;/code&gt; package manages connections.&lt;/p&gt;&#xA;&lt;p&gt;It is faster and more capable than the older &lt;code&gt;lib/pq&lt;/code&gt; driver, which is in maintenance mode, and tools like sqlc generate code that targets it.&lt;/p&gt;&#xA;&lt;p&gt;If you use only Postgres, it is the driver to choose. Wrap it behind your own interfaces if you want to keep database choices flexible. GORM can use it underneath as well.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/phpstan/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/phpstan/</guid>
+				<description>&lt;p&gt;PHPStan reads your code and PHPDoc types and reports type errors, dead code, and bad method calls. You start at level 0 and increase strictness, a gentle way to adopt it in legacy codebases.&lt;/p&gt;&#xA;&lt;p&gt;Larastan adds Laravel support. Psalm is an alternative, and a paid Pro tier adds a UI and features.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/pillow/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/pillow/</guid>
+				<description>&lt;p&gt;Pillow is what you reach for when you need to resize a thumbnail, crop a photo, convert PNG to JPEG, or draw text on an image in Python. It reads and writes dozens of formats and offers filters, transformations, and drawing tools.&lt;/p&gt;&#xA;&lt;p&gt;It sits under much of the Python ecosystem. Django&amp;rsquo;s image fields, matplotlib, and many machine learning pipelines call it, and it integrates with NumPy arrays.&lt;/p&gt;&#xA;&lt;p&gt;For heavy computer vision, OpenCV is more capable, and for web-scale image processing, libvips is faster and uses less memory. Remember that decoding untrusted images is a security risk, so keep Pillow updated.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/pino/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/pino/</guid>
+				<description>&lt;p&gt;Pino writes one JSON object per line and does as little work as possible while doing it, which keeps logging from slowing your server. Pretty printing and shipping to other systems happen in separate processes or worker threads called transports.&lt;/p&gt;&#xA;&lt;p&gt;Fastify uses it by default, and adapters exist for Express and NestJS. Structured JSON logs flow neatly into Loki, Elasticsearch, and cloud logging services.&lt;/p&gt;&#xA;&lt;p&gt;The raw output is not pleasant to read in development, so pipe it through &lt;code&gt;pino-pretty&lt;/code&gt;. It encourages logging objects with fields rather than interpolated strings, which makes searching production logs easier. It is the safe choice for performance-sensitive Node services.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/polly/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/polly/</guid>
+				<description>&lt;p&gt;Remote calls fail in many ways, and Polly gives you composable strategies to cope: retry with backoff, open a circuit after repeated failures, set timeouts, limit concurrency, and fall back to a default. Version 8 introduced resilience pipelines that combine several strategies.&lt;/p&gt;&#xA;&lt;p&gt;ASP.NET Core integrates it through &lt;code&gt;HttpClientFactory&lt;/code&gt; and Microsoft&amp;rsquo;s resilience extensions, so adding retries to outgoing HTTP calls takes a few lines.&lt;/p&gt;&#xA;&lt;p&gt;Retries amplify load on a struggling service, so combine them with circuit breakers and jitter. It is the standard library for resilient .NET services.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/proptest/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/proptest/</guid>
+				<description>&lt;p&gt;Proptest generates inputs from strategies you define and shrinks any failures to a minimal example. It excels at testing parsers, serializers, and data structures.&lt;/p&gt;&#xA;&lt;p&gt;It complements example-based tests. Coverage-guided fuzzers like cargo-fuzz explore deeper in security-sensitive code.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/psycopg/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/psycopg/</guid>
+				<description>&lt;p&gt;Psycopg connects Python to PostgreSQL and exposes its features such as COPY, notifications, and rich type adaptation. Version 3 is a rewrite with native async, connection pools, and better typing.&lt;/p&gt;&#xA;&lt;p&gt;Django and SQLAlchemy use it underneath. For raw async performance, asyncpg is an alternative, while psycopg offers more complete feature coverage.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/puma/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/puma/</guid>
+				<description>&lt;p&gt;Puma uses threads and optional worker processes to handle many requests concurrently. Rails generates apps configured for it, and it works well behind Nginx or Caddy.&lt;/p&gt;&#xA;&lt;p&gt;Tuning worker and thread counts to your CPU and database pool matters for performance. Falcon is an alternative for async workloads.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/pydantic/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/pydantic/</guid>
-				<description>&lt;p&gt;Pydantic v2 is rewritten in Rust for 5-50x performance improvements over v1. It turns annotated Python classes into data models that parse, coerce, and validate inputs automatically. FastAPI uses Pydantic for request/response schemas, generating OpenAPI docs from the same class definitions.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Pydantic v2 is rewritten in Rust for 5-50x performance improvements over v1. It turns annotated Python classes into data models that parse, coerce, and validate inputs automatically. FastAPI uses Pydantic for request/response schemas, generating OpenAPI docs from the same class definitions.&lt;/p&gt;&#xA;&lt;p&gt;Pydantic v2 moved its core to Rust and became much faster, and it now underpins FastAPI, many AI SDKs, and tools for structured LLM output. Models define fields with type hints and validators, and they can generate JSON Schema. Settings management and data parsing are two of its most common uses beyond web APIs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/pyjwt/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/pyjwt/</guid>
+				<description>&lt;p&gt;PyJWT creates and verifies tokens used for stateless authentication. Pass the allowed algorithms explicitly when decoding, set expirations, and validate audience and issuer claims.&lt;/p&gt;&#xA;&lt;p&gt;JWT mistakes are common, such as accepting unsigned tokens, so follow the docs closely. For full OAuth or OpenID flows, use a library such as Authlib.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/pymongo/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/pymongo/</guid>
+				<description>&lt;p&gt;PyMongo exposes MongoDB collections as Python objects, with queries as dictionaries. An async API is built in, and ODMs like Beanie and MongoEngine build on it.&lt;/p&gt;&#xA;&lt;p&gt;Schemas are flexible, so validation falls to you, often through Pydantic. Learn indexes and aggregation pipelines to get good performance.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/python-dotenv/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/python-dotenv/</guid>
+				<description>&lt;p&gt;The Twelve-Factor App says configuration belongs in the environment. python-dotenv loads a &lt;code&gt;.env&lt;/code&gt; file into &lt;code&gt;os.environ&lt;/code&gt; so you can follow that rule locally without exporting variables by hand. Call &lt;code&gt;load_dotenv()&lt;/code&gt; at startup and your settings are available.&lt;/p&gt;&#xA;&lt;p&gt;It supports variable expansion, multiline values, and a command-line interface.&lt;/p&gt;&#xA;&lt;p&gt;Never commit &lt;code&gt;.env&lt;/code&gt; files with real secrets, and list them in &lt;code&gt;.gitignore&lt;/code&gt;. In production, set variables in your platform instead. Pydantic Settings can read &lt;code&gt;.env&lt;/code&gt; too, and adds validation, which many projects prefer.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/rand/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/rand/</guid>
+				<description>&lt;p&gt;The rand crate offers a thread-local generator, many distributions, and trait-based design so you can swap in specific algorithms. Seeded generators make simulations reproducible.&lt;/p&gt;&#xA;&lt;p&gt;The default generator is not intended for cryptography in all cases, so use the OS-backed options for keys and tokens. The API has changed across versions, so read the current docs.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/rayon/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/rayon/</guid>
-				<description>&lt;p&gt;Rayon turns &lt;code&gt;.iter()&lt;/code&gt; into &lt;code&gt;.par_iter()&lt;/code&gt; — that single change saturates all available CPU cores using a work-stealing thread pool. It handles nested parallelism automatically and composes with the standard iterator API. Ideal for CPU-bound batch processing in data pipelines and scientific computing.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Rayon turns &lt;code&gt;.iter()&lt;/code&gt; into &lt;code&gt;.par_iter()&lt;/code&gt;, that single change saturates all available CPU cores using a work-stealing thread pool. It handles nested parallelism automatically and composes with the standard iterator API. Ideal for CPU-bound batch processing in data pipelines and scientific computing.&lt;/p&gt;&#xA;&lt;p&gt;Rayon converts &lt;code&gt;iter()&lt;/code&gt; into &lt;code&gt;par_iter()&lt;/code&gt; and runs the work across a thread pool, taking advantage of Rust&amp;rsquo;s type system to prevent data races. It is excellent for data-parallel work such as processing many files or large arrays. For I/O-bound concurrency, async runtimes such as Tokio are the right tool instead.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/react-hook-form/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/react-hook-form/</guid>
+				<description>&lt;p&gt;React Hook Form registers inputs with a &lt;code&gt;useForm&lt;/code&gt; hook and reads their values through refs, so typing in a field does not re-render the entire form. That keeps large forms smooth, and the API is small: &lt;code&gt;register&lt;/code&gt;, &lt;code&gt;handleSubmit&lt;/code&gt;, and &lt;code&gt;formState&lt;/code&gt; cover most needs.&lt;/p&gt;&#xA;&lt;p&gt;Validation plugs in through resolvers, with official ones for Zod, Yup, and Valibot, so one schema can validate both the client and server. It works in React Native as well.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/recharts/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/recharts/</guid>
+				<description>&lt;p&gt;Recharts lets you build a chart in JSX: a &lt;code&gt;LineChart&lt;/code&gt; containing an &lt;code&gt;XAxis&lt;/code&gt;, a &lt;code&gt;Tooltip&lt;/code&gt;, and a &lt;code&gt;Line&lt;/code&gt;. That composition feels natural in React and is easy to restyle.&lt;/p&gt;&#xA;&lt;p&gt;Shadcn&amp;rsquo;s chart components wrap it, which boosted its popularity. SVG rendering limits performance with many thousands of points, where canvas-based libraries do better.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/redis-py/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/redis-py/</guid>
+				<description>&lt;p&gt;redis-py talks to Redis for caching, queues, and pub/sub. It offers a thin mapping of commands plus helpers such as pipelines and pub/sub objects, and works with Valkey too.&lt;/p&gt;&#xA;&lt;p&gt;Always set timeouts and use a connection pool in web apps. Celery and many frameworks rely on it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/redux-toolkit/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/redux-toolkit/</guid>
+				<description>&lt;p&gt;Redux Toolkit is how you are meant to write Redux now. &lt;code&gt;createSlice&lt;/code&gt; generates actions and reducers together, Immer lets you write mutations that stay immutable, and the store comes configured with sensible defaults and devtools. The boilerplate that made Redux notorious is mostly gone.&lt;/p&gt;&#xA;&lt;p&gt;RTK Query adds data fetching and caching built on the same store, similar to TanStack Query.&lt;/p&gt;&#xA;&lt;p&gt;Many large and older React codebases use Redux, so knowing it matters for jobs. For new, smaller apps, Zustand or built-in context may be lighter. Redux&amp;rsquo;s strict patterns and tooling shine when many developers need to reason about shared state.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/regex/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/regex/</guid>
+				<description>&lt;p&gt;Rust&amp;rsquo;s regex engine avoids catastrophic backtracking by design, which makes it safe on untrusted input. It powers ripgrep, and Andrew Gallant&amp;rsquo;s work on it influenced other languages.&lt;/p&gt;&#xA;&lt;p&gt;It lacks features that require backtracking, such as lookaround and backreferences, and the &lt;code&gt;fancy-regex&lt;/code&gt; crate adds them when needed.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/requests/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/requests/</guid>
-				<description>&lt;p&gt;Requests is the canonical Python HTTP library — its tagline &amp;ldquo;HTTP for Humans&amp;rdquo; captures the idea perfectly. Session objects, automatic JSON decoding, connection pooling, and transparent redirect handling make it the go-to for scripting API calls. Synchronous only; see httpx for async alternatives.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Requests is the canonical Python HTTP library, its tagline &amp;ldquo;HTTP for Humans&amp;rdquo; captures the idea perfectly. Session objects, automatic JSON decoding, connection pooling, and transparent redirect handling make it the go-to for scripting API calls. Synchronous only; see httpx for async alternatives.&lt;/p&gt;&#xA;&lt;p&gt;Requests is one of the most downloaded Python packages, and its design influenced HTTP clients in many other languages. It is synchronous, so for async code use HTTPX or aiohttp. Use sessions to reuse connections and always set timeouts, since the default is to wait forever.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/reqwest/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/reqwest/</guid>
+				<description>&lt;p&gt;reqwest is to Rust what &lt;code&gt;requests&lt;/code&gt; is to Python: the easy way to make HTTP calls. &lt;code&gt;reqwest::get(url).await?.json::&amp;lt;T&amp;gt;().await?&lt;/code&gt; fetches and deserializes JSON with Serde in one line, and it handles redirects, cookies, proxies, and TLS.&lt;/p&gt;&#xA;&lt;p&gt;It builds on Tokio and Hyper, offers a blocking client for simple scripts, and supports streaming and multipart uploads.&lt;/p&gt;&#xA;&lt;p&gt;Dependencies and compile times grow with its features, so pick the TLS backend and features you need. It is the default choice in Rust applications and many SDKs, including those for model APIs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/resilience4j/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/resilience4j/</guid>
+				<description>&lt;p&gt;Resilience4j brings the patterns from Release It! to the JVM through decorators you apply to functions. It replaced Netflix&amp;rsquo;s Hystrix, which entered maintenance mode.&lt;/p&gt;&#xA;&lt;p&gt;Spring Boot starters expose configuration as properties and metrics for Micrometer. Combine retries with circuit breakers and timeouts, and avoid retrying non-idempotent calls.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/retrofit/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/retrofit/</guid>
+				<description>&lt;p&gt;You declare an interface with annotations such as &lt;code&gt;@GET(&amp;quot;users/{id}&amp;quot;)&lt;/code&gt;, and Retrofit builds an implementation on top of OkHttp. Converters for Moshi, Gson, and kotlinx.serialization handle JSON.&lt;/p&gt;&#xA;&lt;p&gt;It has been the default approach to networking on Android for years. Kotlin coroutine support makes calls easy to compose.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/rich/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/rich/</guid>
-				<description>&lt;p&gt;Rich makes Python terminal output beautiful with zero effort — wrap any &lt;code&gt;print&lt;/code&gt; call or add &lt;code&gt;RichHandler&lt;/code&gt; to Python&amp;rsquo;s logging module. Supports syntax-highlighted tracebacks, progress spinners, live tables, Markdown rendering, and side-by-side panels. Powers the Textual TUI framework.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Rich makes Python terminal output beautiful with zero effort, wrap any &lt;code&gt;print&lt;/code&gt; call or add &lt;code&gt;RichHandler&lt;/code&gt; to Python&amp;rsquo;s logging module. Supports syntax-highlighted tracebacks, progress spinners, live tables, Markdown rendering, and side-by-side panels. Powers the Textual TUI framework.&lt;/p&gt;&#xA;&lt;p&gt;Rich renders tables, progress bars, syntax-highlighted code, tracebacks, and Markdown in the terminal, and it powers the output of tools like Typer and pip. Using &lt;code&gt;rich.print&lt;/code&gt; and the console object is an easy way to make a script friendlier. It detects when output is not a terminal and degrades sensibly.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/rubocop/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/rubocop/</guid>
+				<description>&lt;p&gt;RuboCop checks code against the Ruby Style Guide and can auto-correct many offenses. Extensions such as rubocop-rails and rubocop-rspec add framework rules, and most Ruby teams run it in CI.&lt;/p&gt;&#xA;&lt;p&gt;Standard Ruby offers a zero-configuration version built on it. Tune the rules once as a team and avoid endless style debate.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/rxjava/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/rxjava/</guid>
+				<description>&lt;p&gt;RxJava brought reactive streams to Java with operators for mapping, merging, and handling backpressure. Netflix and many Android teams adopted it heavily.&lt;/p&gt;&#xA;&lt;p&gt;Kotlin coroutines and Flow have replaced it in much new Android code, and Project Reactor serves Spring WebFlux. Existing systems still rely on it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/rxjs/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/rxjs/</guid>
+				<description>&lt;p&gt;RxJS models streams of events, such as clicks, WebSocket messages, and HTTP responses, as observables you can transform with operators like &lt;code&gt;map&lt;/code&gt;, &lt;code&gt;debounceTime&lt;/code&gt;, and &lt;code&gt;switchMap&lt;/code&gt;. Complex asynchronous flows, such as type-ahead search with cancellation, become short pipelines.&lt;/p&gt;&#xA;&lt;p&gt;Angular uses it throughout its HTTP client and router, which makes it a must-learn there, and NestJS exposes it for microservices.&lt;/p&gt;&#xA;&lt;p&gt;The concept takes time to absorb, and overly clever operator chains are hard to debug. Promises and &lt;code&gt;async/await&lt;/code&gt; cover most everyday needs, so many developers outside Angular use it sparingly. Angular&amp;rsquo;s newer signals reduce, but do not remove, its role.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/sentence-transformers/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/sentence-transformers/</guid>
+				<description>&lt;p&gt;Sentence Transformers turns text into vectors where similar meaning means nearby points. A few lines of code load a model from the Hugging Face Hub, encode sentences, and compare them with cosine similarity. That is the foundation of semantic search and retrieval for LLM applications.&lt;/p&gt;&#xA;&lt;p&gt;It also supports cross-encoders for reranking results and fine-tuning your own embedding model on domain data. Many vector databases and frameworks use it for local embeddings.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/serde/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/serde/</guid>
-				<description>&lt;p&gt;Serde&amp;rsquo;s &lt;code&gt;#[derive(Serialize, Deserialize)]&lt;/code&gt; macros make struct-to-JSON round-trips trivial with zero runtime overhead. The trait system allows any format (JSON via &lt;code&gt;serde_json&lt;/code&gt;, TOML via &lt;code&gt;toml&lt;/code&gt;, YAML via &lt;code&gt;serde_yaml&lt;/code&gt;, MessagePack, bincode) to plug in without changing application code.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Serde&amp;rsquo;s &lt;code&gt;#[derive(Serialize, Deserialize)]&lt;/code&gt; macros make struct-to-JSON round-trips trivial with zero runtime overhead. The trait system allows any format (JSON via &lt;code&gt;serde_json&lt;/code&gt;, TOML via &lt;code&gt;toml&lt;/code&gt;, YAML via &lt;code&gt;serde_yaml&lt;/code&gt;, MessagePack, bincode) to plug in without changing application code.&lt;/p&gt;&#xA;&lt;p&gt;Serde separates data structures from data formats, so one &lt;code&gt;#[derive(Serialize, Deserialize)]&lt;/code&gt; works with JSON, TOML, YAML, MessagePack, and many others. Its attributes let you rename fields and handle optional values. Nearly every Rust project that touches data uses it, and compile times can grow with heavy derive use.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/serilog/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/serilog/</guid>
+				<description>&lt;p&gt;Serilog treats log events as structured data. A message template like &lt;code&gt;Processed {OrderId} in {Elapsed} ms&lt;/code&gt; keeps &lt;code&gt;OrderId&lt;/code&gt; and &lt;code&gt;Elapsed&lt;/code&gt; as properties, which can be sent to Seq, Elasticsearch, Application Insights, or files and then queried.&lt;/p&gt;&#xA;&lt;p&gt;Sinks and enrichers add destinations and context, and integration with ASP.NET Core is a one-liner. It plugs into &lt;code&gt;Microsoft.Extensions.Logging&lt;/code&gt;, so libraries that use the standard abstraction log through it.&lt;/p&gt;&#xA;&lt;p&gt;Configuration through JSON files makes environment-specific settings simple. It is the most popular third-party logging library in .NET, and a sensible default for structured logs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/shiki/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/shiki/</guid>
+				<description>&lt;p&gt;Shiki generates highlighted HTML at build time with no client JavaScript, using the same grammars as VS Code. Astro, VitePress, and many docs sites adopted it.&lt;/p&gt;&#xA;&lt;p&gt;Loading grammars and themes adds weight at build or on the server, so keep language lists short. It supports line highlighting, diffs, and transformers for annotated code samples.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/sidekiq/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/sidekiq/</guid>
+				<description>&lt;p&gt;Sidekiq runs your Ruby jobs on a pool of threads, pulling them from Redis, which makes it much lighter on memory than process-based workers. You write a class with a &lt;code&gt;perform&lt;/code&gt; method, call &lt;code&gt;perform_async&lt;/code&gt;, and a worker runs it later with automatic retries and a web dashboard for monitoring.&lt;/p&gt;&#xA;&lt;p&gt;It is the de facto standard for background work in Rails applications, with a commercial Pro and Enterprise tier adding features like batches and rate limiting.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/sinon/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/sinon/</guid>
+				<description>&lt;p&gt;Sinon provides test doubles that let you verify how a function was called and control what it returns. Its fake timers are handy for code that depends on &lt;code&gt;setTimeout&lt;/code&gt; or dates.&lt;/p&gt;&#xA;&lt;p&gt;Jest and Vitest include their own mocking utilities, so Sinon is mostly found with Mocha and older suites. It remains robust and well documented.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/slf4j/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/slf4j/</guid>
+				<description>&lt;p&gt;SLF4J, the Simple Logging Facade for Java, defines a common API such as &lt;code&gt;logger.info(&amp;quot;Order {} placed&amp;quot;, id)&lt;/code&gt;, and lets the application choose the backend at deployment time. That means libraries can log without forcing a particular logging framework on their users.&lt;/p&gt;&#xA;&lt;p&gt;Spring Boot uses it with Logback by default, and bridges exist for Log4j and java.util.logging so mixed dependencies end up in one place.&lt;/p&gt;&#xA;&lt;p&gt;Version mismatches between the API and the binding are a classic source of warnings at startup. The log4shell vulnerability in Log4j 2 in 2021 reminded teams to keep logging dependencies patched.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/socket-io/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/socket-io/</guid>
+				<description>&lt;p&gt;Socket.IO gives you named events that flow both ways: the server emits &lt;code&gt;message&lt;/code&gt;, clients listen, and vice versa. It uses WebSocket when available and falls back to HTTP long polling, reconnects automatically, and supports rooms and namespaces for grouping connections.&lt;/p&gt;&#xA;&lt;p&gt;It is the standard tool for chat, notifications, collaborative features, and live dashboards in the Node ecosystem, with clients for many languages.&lt;/p&gt;&#xA;&lt;p&gt;It is not plain WebSocket, so a Socket.IO client cannot talk to a generic WebSocket server. Scaling across multiple servers needs an adapter such as Redis. If you only need server push, server-sent events are simpler. For rich bidirectional features, it is battle-tested.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/spdlog/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/spdlog/</guid>
+				<description>&lt;p&gt;spdlog offers multiple sinks, daily and rotating files, and an asynchronous mode, using fmt for formatting. It is among the most used logging libraries in C++ projects.&lt;/p&gt;&#xA;&lt;p&gt;It is easy to add through CMake or package managers. Initialize it early and shut down cleanly so async messages are flushed.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/sqlx/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/sqlx/</guid>
+				<description>&lt;p&gt;SQLx is not an ORM. You write SQL strings, and the &lt;code&gt;query!&lt;/code&gt; macro connects to your development database at compile time to verify the query and infer the types of its result, so a typo in a column name is a compiler error, not a runtime surprise.&lt;/p&gt;&#xA;&lt;p&gt;It supports Postgres, MySQL, and SQLite, with pooling and migrations built in, and runs on Tokio.&lt;/p&gt;&#xA;&lt;p&gt;The compile-time checks need a database available during builds, which can be handled with an offline mode that stores query metadata in your repository. If you prefer an ORM-style API, SeaORM and Diesel are alternatives. SQLx suits people who like plain SQL.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/structlog/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/structlog/</guid>
+				<description>&lt;p&gt;structlog treats a log entry as a dictionary of context. You bind values such as a request ID once, and every later log line carries them, ready for machine parsing in your log platform.&lt;/p&gt;&#xA;&lt;p&gt;It is more configurable than Loguru and fits production services. A little setup is needed to route standard library logs through the same processors.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/swiftlint/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/swiftlint/</guid>
+				<description>&lt;p&gt;SwiftLint reads your Swift code with SourceKit and flags violations of the style guide, with auto-correction for many. Teams add it as a build phase or pre-commit hook.&lt;/p&gt;&#xA;&lt;p&gt;Custom rules are available through YAML or Swift plugins. Apple&amp;rsquo;s swift-format is the official alternative for formatting.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/swr/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/swr/</guid>
+				<description>&lt;p&gt;SWR stands for stale-while-revalidate: show cached data immediately, then fetch fresh data in the background and update. A hook, &lt;code&gt;useSWR(key, fetcher)&lt;/code&gt;, returns data, error, and loading state, and takes care of caching, deduplication, focus revalidation, and retries.&lt;/p&gt;&#xA;&lt;p&gt;It is small and easy to learn, and fits naturally with Next.js.&lt;/p&gt;&#xA;&lt;p&gt;TanStack Query offers a larger feature set, including mutations with optimistic updates, devtools, and more control over cache behavior, so it tends to win for complex apps. SWR is a good choice when you want a minimal solution for reads.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/tanstack-query/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/tanstack-query/</guid>
-				<description>&lt;p&gt;Formerly React Query, TanStack Query abstracts the fetch-cache-sync lifecycle with &lt;code&gt;useQuery&lt;/code&gt; and &lt;code&gt;useMutation&lt;/code&gt; hooks. It automatically deduplicates requests, caches responses, refetches stale data in the background, and handles loading/error states. Adapters exist for React, Vue, Solid, Svelte, and Angular.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Formerly React Query, TanStack Query abstracts the fetch-cache-sync lifecycle with &lt;code&gt;useQuery&lt;/code&gt; and &lt;code&gt;useMutation&lt;/code&gt; hooks. It automatically deduplicates requests, caches responses, refetches stale data in the background, and handles loading/error states. Adapters exist for React, Vue, Solid, Svelte, and Angular.&lt;/p&gt;&#xA;&lt;p&gt;TanStack Query manages server state, handling caching, background refetching, retries, and deduplication so components stay simple. Mutations with optimistic updates and the devtools make debugging easy. It supports React, Vue, Solid, Svelte, and Angular, and it pairs well with tRPC and plain REST APIs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/tenacity/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/tenacity/</guid>
+				<description>&lt;p&gt;Calling flaky services without retries is a recipe for midnight pages. Tenacity wraps a function with a decorator, such as &lt;code&gt;@retry(stop=stop_after_attempt(5), wait=wait_exponential())&lt;/code&gt;, and handles the loop, exponential backoff, and which exceptions to catch.&lt;/p&gt;&#xA;&lt;p&gt;It works for synchronous and async code and is widely used inside SDKs, including those for LLM APIs.&lt;/p&gt;&#xA;&lt;p&gt;Be careful retrying operations that are not idempotent, and add jitter to avoid many clients retrying together. For HTTP-specific needs, some clients have built-in retry settings. Tenacity is the general tool when you need more control.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/testify/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/testify/</guid>
+				<description>&lt;p&gt;Go&amp;rsquo;s standard &lt;code&gt;testing&lt;/code&gt; package is intentionally minimal, so every error check turns into an if statement. Testify&amp;rsquo;s &lt;code&gt;assert&lt;/code&gt; and &lt;code&gt;require&lt;/code&gt; packages replace that with calls like &lt;code&gt;assert.Equal(t, want, got)&lt;/code&gt;, which print readable diffs when they fail. &lt;code&gt;require&lt;/code&gt; stops the test on failure.&lt;/p&gt;&#xA;&lt;p&gt;It also includes a mock package and test suites with setup and teardown.&lt;/p&gt;&#xA;&lt;p&gt;Some Go developers prefer the standard library and table-driven tests with &lt;code&gt;cmp.Diff&lt;/code&gt;. Testify is the most common helper, and you will find it in a large share of Go repositories. Keep tests focused, and avoid over-mocking.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/thiserror/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/thiserror/</guid>
+				<description>&lt;p&gt;When you write a library, callers need to distinguish failure modes, so you define an enum of error variants. &lt;code&gt;thiserror&lt;/code&gt; writes the boilerplate: add &lt;code&gt;#[derive(Error)]&lt;/code&gt;, annotate each variant with a message, and use &lt;code&gt;#[from]&lt;/code&gt; to convert from underlying errors.&lt;/p&gt;&#xA;&lt;p&gt;It generates normal trait implementations and has no runtime cost beyond what you would write by hand.&lt;/p&gt;&#xA;&lt;p&gt;Applications that do not need to match on errors can use &lt;code&gt;anyhow&lt;/code&gt; instead. A common structure is &lt;code&gt;thiserror&lt;/code&gt; inside library crates and &lt;code&gt;anyhow&lt;/code&gt; in the final binary.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/tiktoken/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/tiktoken/</guid>
+				<description>&lt;p&gt;Counting tokens helps you stay within context limits and estimate costs. tiktoken loads the same encodings OpenAI&amp;rsquo;s models use and runs several times faster than pure Python alternatives.&lt;/p&gt;&#xA;&lt;p&gt;Other providers use different tokenizers, so counts may not match. Use each provider&amp;rsquo;s token counting endpoint for exact numbers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/tiptap/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/tiptap/</guid>
+				<description>&lt;p&gt;Tiptap hides ProseMirror&amp;rsquo;s complexity behind a friendly extension system, and you control the UI. It is used in products that need documents with comments, mentions, or real-time collaboration through Yjs.&lt;/p&gt;&#xA;&lt;p&gt;Some premium extensions are paid. The ecosystem includes Lexical and Slate as alternatives. Rich-text editing is hard, so pick one with an active community.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/tokio/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/tokio/</guid>
-				<description>&lt;p&gt;Tokio is the de facto async runtime for Rust — virtually every async Rust project targets its executor. It provides a multi-threaded scheduler, async TCP/UDP sockets, timers, and a channel ecosystem (&lt;code&gt;mpsc&lt;/code&gt;, &lt;code&gt;oneshot&lt;/code&gt;, &lt;code&gt;broadcast&lt;/code&gt;). Axum, Tonic, and Reqwest all run on Tokio.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Tokio is the de facto async runtime for Rust, virtually every async Rust project targets its executor. It provides a multi-threaded scheduler, async TCP/UDP sockets, timers, and a channel ecosystem (&lt;code&gt;mpsc&lt;/code&gt;, &lt;code&gt;oneshot&lt;/code&gt;, &lt;code&gt;broadcast&lt;/code&gt;). Axum, Tonic, and Reqwest all run on Tokio.&lt;/p&gt;&#xA;&lt;p&gt;Tokio provides the runtime, timers, networking, and synchronization primitives that most async Rust code relies on, and libraries like Axum, Hyper, and reqwest build on it. Understanding its task model and avoiding blocking calls on its worker threads are the main skills to develop. Alternatives like async-std and smol exist, but Tokio dominates.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/tonic/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/tonic/</guid>
+				<description>&lt;p&gt;Tonic generates Rust server and client code from &lt;code&gt;.proto&lt;/code&gt; files and handles streaming, interceptors, and health checks. It is the standard way to write gRPC services in Rust.&lt;/p&gt;&#xA;&lt;p&gt;It works well with Axum for serving gRPC and REST on one port. Build times grow with large protobuf definitions.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/tower/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/tower/</guid>
+				<description>&lt;p&gt;Tower defines a simple abstraction, an asynchronous function from request to response, and offers layers for timeouts, retries, rate limits, and load balancing. Axum and Tonic are built on it.&lt;/p&gt;&#xA;&lt;p&gt;The generic types can be intimidating. Understanding Tower unlocks the middleware ecosystem around Axum.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/tqdm/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/tqdm/</guid>
+				<description>&lt;p&gt;Wrap an iterable in &lt;code&gt;tqdm(...)&lt;/code&gt; and you see a progress bar with rate and time remaining. It works in terminals and Jupyter notebooks and has integrations for pandas and Keras.&lt;/p&gt;&#xA;&lt;p&gt;Rich offers fancier progress displays for applications. tqdm&amp;rsquo;s simplicity and tiny overhead make it a favorite in data and ML scripts.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/tracing/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/tracing/</guid>
+				<description>&lt;p&gt;Plain logging loses context in async programs, where many tasks interleave on the same thread. &lt;code&gt;tracing&lt;/code&gt; adds spans, which record entering and leaving a unit of work, so each log event knows which request or task it belongs to. You attach fields like &lt;code&gt;user_id&lt;/code&gt; rather than formatting strings.&lt;/p&gt;&#xA;&lt;p&gt;Subscribers decide what to do with the data, from printing to the console to exporting OpenTelemetry traces. Axum, Tokio, and much of the ecosystem emit tracing events.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/trpc/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/trpc/</guid>
+				<description>&lt;p&gt;tRPC lets a TypeScript client call server functions as if they were local, and the compiler knows the input and output types. You define procedures with Zod input validation on the server, import the router type on the client, and get autocomplete and errors across the boundary, with no OpenAPI file or generated client.&lt;/p&gt;&#xA;&lt;p&gt;It integrates with TanStack Query on the React side and runs on Next.js, Express, Fastify, and edge runtimes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/typer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/typer/</guid>
+				<description>&lt;p&gt;Typer turns a normal Python function with type annotations into a command-line program. Parameters become arguments or options, types are validated, and help text and shell completion are generated. It uses Click underneath and Rich for nice output.&lt;/p&gt;&#xA;&lt;p&gt;It was created by Sebastián Ramírez, who made FastAPI, and has the same focus on editor support and good docs.&lt;/p&gt;&#xA;&lt;p&gt;For simple scripts, &lt;code&gt;argparse&lt;/code&gt; in the standard library needs no dependency. For anything with subcommands and polish, Typer is more pleasant. Because it builds on Click, you can drop down to Click features when needed.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/uuid/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/uuid/</guid>
+				<description>&lt;p&gt;The &lt;code&gt;uuid&lt;/code&gt; package produces v4 random IDs and newer time-ordered v7 IDs that index better in databases. It works in Node and browsers and is one of the most downloaded packages on npm.&lt;/p&gt;&#xA;&lt;p&gt;Modern runtimes provide &lt;code&gt;crypto.randomUUID()&lt;/code&gt;, which removes the need for a dependency in many cases. Use v7 when you want sortable identifiers for primary keys.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/uvicorn/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/uvicorn/</guid>
+				<description>&lt;p&gt;Uvicorn is the server you run to serve an async Python app: &lt;code&gt;uvicorn main:app&lt;/code&gt;. It speaks the ASGI protocol, supports HTTP/1.1 and WebSockets, and is built on uvloop and httptools for speed.&lt;/p&gt;&#xA;&lt;p&gt;FastAPI&amp;rsquo;s documentation uses it, and in production it is often run under Gunicorn with Uvicorn workers or on its own in containers with multiple workers.&lt;/p&gt;&#xA;&lt;p&gt;It handles protocol and concurrency, not your application&amp;rsquo;s logic, so you still need a reverse proxy such as Nginx or Caddy for TLS and static files. Hypercorn and Granian are alternative ASGI servers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/valibot/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/valibot/</guid>
+				<description>&lt;p&gt;Valibot is a schema validation library designed around small output. Instead of one big object with methods, it exports separate functions such as &lt;code&gt;object&lt;/code&gt;, &lt;code&gt;string&lt;/code&gt;, and &lt;code&gt;minLength&lt;/code&gt;, so bundlers can strip what you do not use. A simple form validator can weigh well under a kilobyte.&lt;/p&gt;&#xA;&lt;p&gt;The API is close in spirit to Zod&amp;rsquo;s, and many form libraries accept it through resolvers.&lt;/p&gt;&#xA;&lt;p&gt;Zod has a much larger ecosystem and community, so integrations and answers are easier to find. Valibot makes sense for front-end code where bundle size matters, such as widgets and edge functions.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/viper/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/viper/</guid>
-				<description>&lt;p&gt;Viper resolves config from a priority chain — remote KV stores, environment variables, config files, default values — all with a single &lt;code&gt;viper.Get()&lt;/code&gt; call. It watches config files for live reloading and integrates with Cobra so CLI flags and env vars automatically map to configuration keys.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Viper resolves config from a priority chain, remote KV stores, environment variables, config files, default values, all with a single &lt;code&gt;viper.Get()&lt;/code&gt; call. It watches config files for live reloading and integrates with Cobra so CLI flags and env vars automatically map to configuration keys.&lt;/p&gt;&#xA;&lt;p&gt;Viper reads configuration from files, environment variables, flags, and remote stores, with a precedence order you can rely on. It works hand in hand with Cobra, and many Go services use the pair. Some developers prefer smaller dedicated libraries or plain structs with environment parsing for simpler needs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/winston/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/winston/</guid>
+				<description>&lt;p&gt;Winston lets you send logs to the console, files, HTTP endpoints, and cloud services at the same time, each with its own level and format. It is a common default in older Node apps.&lt;/p&gt;&#xA;&lt;p&gt;Pino outperforms it in raw speed and has become the usual choice for new services. Winston&amp;rsquo;s flexibility is helpful if you need to route logs in unusual ways.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/ws/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/ws/</guid>
+				<description>&lt;p&gt;&lt;code&gt;ws&lt;/code&gt; implements the WebSocket protocol without extras, which makes it a solid base for chat servers, live dashboards, and tooling. Socket.IO and many others depend on it.&lt;/p&gt;&#xA;&lt;p&gt;You add reconnection, rooms, and authentication yourself. For higher-level features, use Socket.IO or a managed service.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/xstate/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/xstate/</guid>
+				<description>&lt;p&gt;XState makes the possible states and transitions of a process explicit, so impossible states cannot happen. A checkout flow or a multi-step wizard becomes a diagram that the code follows.&lt;/p&gt;&#xA;&lt;p&gt;Stately&amp;rsquo;s visual editor can generate and visualize machines, which helps teams discuss logic. It adds ceremony for simple state, so use it where behavior has many modes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/yargs/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/yargs/</guid>
+				<description>&lt;p&gt;yargs is a friendly argument parser: declare options and commands, and you get parsing, coercion, and help. Its chained API is flexible and has long been popular.&lt;/p&gt;&#xA;&lt;p&gt;Commander is simpler, and Node&amp;rsquo;s built-in &lt;code&gt;parseArgs&lt;/code&gt; covers basic needs. Choose yargs when you want rich validation and nested commands.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/zap/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/zap/</guid>
+				<description>&lt;p&gt;zap logs structured fields with almost no allocation, which matters in services that log heavily. It provides a typed, fast &lt;code&gt;Logger&lt;/code&gt; and a friendlier &lt;code&gt;SugaredLogger&lt;/code&gt;, outputs JSON in production, and a console format for development.&lt;/p&gt;&#xA;&lt;p&gt;Go 1.21 introduced &lt;code&gt;log/slog&lt;/code&gt; in the standard library, which covers structured logging with no dependency and is gaining ground. Many existing services still use zap, and you can use it as an slog backend.&lt;/p&gt;&#xA;&lt;p&gt;For new code, evaluate slog first. Choose zap when you need its performance characteristics or already depend on it in your stack.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/zerolog/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/zerolog/</guid>
+				<description>&lt;p&gt;zerolog&amp;rsquo;s chain-style API writes JSON without allocating memory, making it very fast. Contextual loggers carry fields from request handlers through function calls.&lt;/p&gt;&#xA;&lt;p&gt;The standard &lt;code&gt;log/slog&lt;/code&gt; package now covers structured logging, which reduces the need for third-party loggers in new code. Choose zerolog if its performance or API suits you.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/libraries/zod/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/libraries/zod/</guid>
-				<description>&lt;p&gt;Zod schemas are runtime validators that also serve as TypeScript type sources — &lt;code&gt;z.infer&amp;lt;typeof schema&amp;gt;&lt;/code&gt; extracts the static type automatically. It integrates with React Hook Form, tRPC, and Prisma. The API covers primitives, objects, arrays, unions, transforms, and refinements with a fluent chainable style.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Zod schemas are runtime validators that also serve as TypeScript type sources, &lt;code&gt;z.infer&amp;lt;typeof schema&amp;gt;&lt;/code&gt; extracts the static type automatically. It integrates with React Hook Form, tRPC, and Prisma. The API covers primitives, objects, arrays, unions, transforms, and refinements with a fluent chainable style.&lt;/p&gt;&#xA;&lt;p&gt;Zod&amp;rsquo;s &lt;code&gt;safeParse&lt;/code&gt; returns a result object so you can handle bad input without exceptions, and schemas can be composed, extended, and transformed. It is widely used with tRPC, React Hook Form, and Next.js server actions to validate data at boundaries. Newer versions improved performance, and lighter alternatives like Valibot exist for bundle-sensitive code.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/zustand/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/zustand/</guid>
+				<description>&lt;p&gt;Zustand, German for &amp;ldquo;state,&amp;rdquo; gives you a store defined as a function and consumed as a hook. &lt;code&gt;const bears = useStore(s =&amp;gt; s.bears)&lt;/code&gt; subscribes a component to just that slice, so only components that use changed data re-render. There is no provider to wrap your app in.&lt;/p&gt;&#xA;&lt;p&gt;Middleware adds persistence, devtools, and Immer-style updates, and the library works outside React too. It comes from the Poimandres collective, which also makes React Three Fiber.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/libraries/zx/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/libraries/zx/</guid>
+				<description>&lt;p&gt;Writing complex shell scripts in Bash is painful, and zx lets you use async JavaScript with &lt;code&gt;$&lt;/code&gt;git status`` to call commands. It handles quoting and gives structured access to output and errors.&lt;/p&gt;&#xA;&lt;p&gt;It is a handy upgrade for build and release scripts in JavaScript projects. Other languages such as Python and Go also fill this niche, so pick the one your team knows.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

@@ -233,7 +233,9 @@
     <div class="detail-body">
       <p style="font-size:1.05rem;color:var(--fg-muted);line-height:1.7;margin-bottom:1.5rem">A methodology for building software-as-a-service apps that are maintainable, scalable, and portable.</p>
 
-      
+      <div class="prose"><p>The Twelve-Factor App is a methodology for building software-as-a-service applications, written by developers at Heroku based on their experience running thousands of apps. It lists twelve principles for making applications portable, easy to deploy, and able to scale without major changes.</p>
+<p>The twelve factors cover areas like configuration in environment variables, treating logs as streams, and keeping processes stateless. They map well onto containers, Kubernetes, and platforms like Heroku and Fly.io. Some points feel dated, such as the lack of discussion on secrets management or observability, but the core ideas are still useful for designing deployable services.</p>
+</div>
 
       
       <h2>// tags</h2>
@@ -306,16 +308,16 @@
 
       <div class="footer-tree">
         <div class="footer-tree__root">content/</div>
-        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">9</span></a>
-        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">100</span></a>
-        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">70</span></a>
-        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">20</span></a>
-        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">7</span></a>
-        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">1</span></a>
-        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">1</span></a>
-        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">1</span></a>
-        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">11</span></a>
-        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">1</span></a>
+        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">601</span></a>
+        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">110</span></a>
+        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">285</span></a>
+        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">164</span></a>
+        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">31</span></a>
+        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">13</span></a>
+        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">40</span></a>
+        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">25</span></a>
+        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">25</span></a>
+        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">44</span></a>
       </div>
     </div>
 
@@ -421,7 +423,7 @@
     var map = {
       tools: 'tool', languages: 'lang', frameworks: 'fwk',
       books: 'book', courses: 'course', resources: 'res',
-      stacks: 'stack', paths: 'path'
+      stacks: 'stack', paths: 'path', libraries: 'lib', newsletters: 'news'
     };
     return map[section] || section;
   }
@@ -457,7 +459,7 @@
       else continue;
       scored.push({ item: item, score: score });
     }
-    scored.sort(function(a, b) { return b.score - a.score; });
+    scored.sort(function(a, b) { return (b.score - a.score) || ((b.item.rank || 0) - (a.item.rank || 0)); });
     var top = scored.slice(0, 8);
 
     if (!top.length) {

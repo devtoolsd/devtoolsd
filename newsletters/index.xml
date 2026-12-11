@@ -13,80 +13,178 @@
 			<atom:link href="https://devtools.directory/newsletters/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
+				<link>https://devtools.directory/newsletters/bens-bites/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/bens-bites/</guid>
+				<description>&lt;p&gt;Ben&amp;rsquo;s Bites is a quick daily read covering new AI products, model releases, and interesting links, written in a casual style. It became popular as a way for people building with AI to keep track of the flood of launches.&lt;/p&gt;&#xA;&lt;p&gt;The free issues give the headlines, while paid tiers add more depth and community features.&lt;/p&gt;&#xA;&lt;p&gt;A daily cadence means a lot of noise, and not every launch deserves your attention. Skim it for the top items and ignore the rest. It is useful if you need to stay current without hunting for news.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/bytebytego/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/bytebytego/</guid>
+				<description>&lt;p&gt;Alex Xu, author of the System Design Interview books, publishes a weekly issue built around clear diagrams. Topics range from how Kafka works to how a payment system is designed to why certain databases are fast, and each can be absorbed in a few minutes.&lt;/p&gt;&#xA;&lt;p&gt;The visuals are widely shared and are a useful reference when preparing for interviews or onboarding to a new architecture.&lt;/p&gt;&#xA;&lt;p&gt;The free tier covers the main weekly article, and paid subscribers get more. The posts are overviews, so use them as starting points and follow up with documentation and books for details.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
 				<link>https://devtools.directory/newsletters/bytes/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/bytes/</guid>
-				<description>&lt;p&gt;Bytes is a weekly JavaScript newsletter that manages to be genuinely funny while covering the most important news in the ecosystem. It covers React, TypeScript, tooling, and the broader JS world. Published by Tyler McGinnis and the ui.dev team.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Bytes is a weekly JavaScript newsletter that manages to be genuinely funny while covering the most important news in the ecosystem. It covers React, TypeScript, tooling, and the broader JS world. Published by Tyler McGinnis and the ui.dev team.&lt;/p&gt;&#xA;&lt;p&gt;Bytes is written in a playful tone and pairs a short explainer with a handful of links, which keeps each issue to a few minutes. It comes from the ui.dev team, who also make courses on React and JavaScript. It suits developers who enjoy a lighter style and want to keep up with the JavaScript world without long reading.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/changelog-news/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/changelog-news/</guid>
+				<description>&lt;p&gt;Changelog News is a weekly roundup of what happened in software and open source, with commentary from the people who host The Changelog podcast. The issues mix noteworthy releases, essays, and projects worth trying, with a friendly voice.&lt;/p&gt;&#xA;&lt;p&gt;It is also available as a podcast, and the Changelog community around it is welcoming.&lt;/p&gt;&#xA;&lt;p&gt;It works well as a general-purpose weekly digest with a bit of personality. For more specialized coverage of a language or stack, pair it with a focused newsletter.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/console-dev/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/console-dev/</guid>
+				<description>&lt;p&gt;Console reviews a handful of new developer tools each week, giving each a brief description and an assessment. The list covers databases, command-line tools, frameworks, and infrastructure projects, which makes it handy for discovering things before they become mainstream.&lt;/p&gt;&#xA;&lt;p&gt;It is the sort of newsletter that inspires entries in a directory like this one.&lt;/p&gt;&#xA;&lt;p&gt;The focus on tools, not articles, means it fits well alongside reading-oriented newsletters. Expect a mix of early-stage projects, so evaluate maturity before adopting anything.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/css-weekly/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/css-weekly/</guid>
-				<description>&lt;p&gt;CSS Weekly has been curating the best CSS content since 2012. Each issue covers new CSS features, layout techniques, animation, tooling, browser support news, and design inspiration. Great for developers who want to stay sharp on the ever-evolving CSS platform.&lt;/p&gt;</description>
+				<description>&lt;p&gt;CSS Weekly has been curating the best CSS content since 2012. Each issue covers new CSS features, layout techniques, animation, tooling, browser support news, and design inspiration. Great for developers who want to stay sharp on the ever-evolving CSS platform.&lt;/p&gt;&#xA;&lt;p&gt;Each issue gathers tutorials, tools, and demos of new CSS features, plus links to browser support news. It is useful for tracking how container queries, nesting, and view transitions land in browsers. It is a good companion for people who spend a lot of time in layouts and styling.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/db-weekly/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/db-weekly/</guid>
-				<description>&lt;p&gt;DB Weekly covers all things databases — PostgreSQL, MySQL, SQLite, Redis, MongoDB, and emerging data stores. Each issue includes news, performance tips, schema design articles, and interesting projects from the database community.&lt;/p&gt;</description>
+				<description>&lt;p&gt;DB Weekly covers all things databases, PostgreSQL, MySQL, SQLite, Redis, MongoDB, and emerging data stores. Each issue includes news, performance tips, schema design articles, and interesting projects from the database community.&lt;/p&gt;&#xA;&lt;p&gt;It includes articles on SQL, query tuning, indexing, and database design, along with news about open-source systems. Content spans PostgreSQL, MySQL, and newer systems, so you can learn about alternatives. It is handy for developers who want to understand data layers better.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/devops-weekly/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/devops-weekly/</guid>
+				<description>&lt;p&gt;DevOps Weekly has run since 2012 and offers a personal selection of articles on infrastructure, configuration management, containers, monitoring, and team practices, with short comments from the editor.&lt;/p&gt;&#xA;&lt;p&gt;It has a long history of spotting trends early, from configuration management to containers to platform engineering.&lt;/p&gt;&#xA;&lt;p&gt;The format is plain and the volume manageable. It suits engineers who work close to production and want one trustworthy source for what is changing in the operations world.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/frontend-focus/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/frontend-focus/</guid>
-				<description>&lt;p&gt;Frontend Focus (formerly HTML5 Weekly) is a weekly newsletter focused on the browser platform — CSS, HTML, accessibility, web performance, and everything that makes the front-end tick. Part of the Cooperpress family of newsletters.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Frontend Focus (formerly HTML5 Weekly) is a weekly newsletter focused on the browser platform, CSS, HTML, accessibility, web performance, and everything that makes the front-end tick. Part of the Cooperpress family of newsletters.&lt;/p&gt;&#xA;&lt;p&gt;It highlights browser features, performance, accessibility, and design techniques, and it covers news from the major browser vendors. It is more platform-oriented than framework-oriented, which makes it a good complement to React Status. Peter Cooper&amp;rsquo;s team curates it with a consistent, tidy format.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/golang-weekly/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/golang-weekly/</guid>
-				<description>&lt;p&gt;Golang Weekly delivers the best Go content from the past week — language news, library releases, tutorials, performance tips, and interesting open-source Go projects. Part of the Cooperpress newsletter family.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Golang Weekly delivers the best Go content from the past week, language news, library releases, tutorials, performance tips, and interesting open-source Go projects. Part of the Cooperpress newsletter family.&lt;/p&gt;&#xA;&lt;p&gt;It collects articles, libraries, and release notes for the Go community, with a strong selection of tutorials. Following it makes it easy to learn about new modules and conference talks. Each issue is short and readable on a phone.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/hacker-newsletter/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/hacker-newsletter/</guid>
-				<description>&lt;p&gt;Hacker Newsletter distills the best content from Hacker News each week into a single digest. If you don&amp;rsquo;t have time to follow HN daily, this newsletter picks the most discussed and highest-quality stories — tech news, programming posts, startup stories, and the best Ask HN threads.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Hacker Newsletter distills the best content from Hacker News each week into a single digest. If you don&amp;rsquo;t have time to follow HN daily, this newsletter picks the most discussed and highest-quality stories, tech news, programming posts, startup stories, and the best Ask HN threads.&lt;/p&gt;&#xA;&lt;p&gt;It saves you from scanning the front page every day by sending the best-ranked stories in one email. The content is broad, including programming, startups, science, and culture. It is a good fit if you like the range of Hacker News but not the time cost.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/import-ai/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/import-ai/</guid>
+				<description>&lt;p&gt;Jack Clark, a cofounder of Anthropic and former policy director at OpenAI, writes about research papers, geopolitical shifts, and safety questions in AI. Each issue picks a handful of items and explains why they matter, often with a short piece of speculative fiction at the end.&lt;/p&gt;&#xA;&lt;p&gt;It is thoughtful and well sourced, and aimed at readers who want context beyond product announcements.&lt;/p&gt;&#xA;&lt;p&gt;It is not a developer tools newsletter, so expect more about research and policy than frameworks. If you care about where AI is heading and the issues around it, it is rewarding reading.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/javascript-weekly/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/javascript-weekly/</guid>
-				<description>&lt;p&gt;JavaScript Weekly has been running since 2010 and is one of the most widely read newsletters in the JavaScript community. Each issue curates the most important news, releases, tutorials, and projects from the past week. Run by Cooperpress, the same publisher behind Node Weekly, React Status, and Frontend Focus.&lt;/p&gt;</description>
+				<description>&lt;p&gt;JavaScript Weekly has been running since 2010 and is one of the most widely read newsletters in the JavaScript community. Each issue curates the most important news, releases, tutorials, and projects from the past week. Run by Cooperpress, the same publisher behind Node Weekly, React Status, and Frontend Focus.&lt;/p&gt;&#xA;&lt;p&gt;One of the oldest and most respected developer newsletters, it covers frameworks, runtimes, tools, and deep dives. Its sections for releases and tools make skimming easy. It is a reliable way to notice when a new library or standard feature is worth your attention.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/latent-space/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/latent-space/</guid>
+				<description>&lt;p&gt;Latent Space is the publication most closely associated with the idea of the AI engineer. It posts essays, long interviews, and event coverage on topics like evaluations, coding agents, inference, and developer tools, and runs a popular podcast of the same name.&lt;/p&gt;&#xA;&lt;p&gt;Guests include founders and researchers behind many tools in this directory, so it is a good place to hear the reasoning behind design choices.&lt;/p&gt;&#xA;&lt;p&gt;It is deep and sometimes long, with a free tier and paid options. For a snappier daily scan, a headline newsletter works better, and Latent Space is the one to read when you want to understand what is going on.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/node-weekly/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/node-weekly/</guid>
-				<description>&lt;p&gt;Node Weekly keeps Node.js developers up to date with the latest releases, ecosystem news, security advisories, tutorials, and projects from the Node.js community. Part of the Cooperpress family alongside JavaScript Weekly.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Node Weekly keeps Node.js developers up to date with the latest releases, ecosystem news, security advisories, tutorials, and projects from the Node.js community. Part of the Cooperpress family alongside JavaScript Weekly.&lt;/p&gt;&#xA;&lt;p&gt;It reports on releases of Node.js and Deno and Bun, along with useful packages, tutorials, and security news. It is helpful for staying aware of changes in the runtime landscape. Backend JavaScript developers will find it directly relevant.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/pointer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/pointer/</guid>
+				<description>&lt;p&gt;Pointer delivers a short list of carefully chosen reading each week, split between technical engineering posts and leadership topics such as managing teams and growing careers. The selection leans toward articles with depth rather than news.&lt;/p&gt;&#xA;&lt;p&gt;Each issue is brief and consistent, which helps it become a habit rather than another pile of unread email.&lt;/p&gt;&#xA;&lt;p&gt;It suits engineers who are mid-career or moving into management. If you want product news and tool launches, TLDR or Console is a better fit. Pointer is for ideas that stay useful for years.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/postgres-weekly/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/postgres-weekly/</guid>
+				<description>&lt;p&gt;Postgres Weekly collects tutorials, performance articles, release announcements, extensions, and tools for PostgreSQL users. Issues are short, with a few features and a list of links.&lt;/p&gt;&#xA;&lt;p&gt;It is part of the Cooperpress family, alongside JavaScript Weekly and Node Weekly, and shares their reliable format.&lt;/p&gt;&#xA;&lt;p&gt;If you work with Postgres, it is a quick way to learn about new features, extensions like pgvector, and practical tuning stories. Database administrators and application developers both find useful items.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/pragmatic-engineer/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/pragmatic-engineer/</guid>
-				<description>&lt;p&gt;The Pragmatic Engineer by Gergely Orosz is one of the highest-quality engineering newsletters available. Free subscribers get one article per week; paid subscribers get two. Topics cover engineering culture at big tech, compensation benchmarks, career advice, and how software engineering works inside large companies. Gergely previously worked at Uber and Skype.&lt;/p&gt;</description>
+				<description>&lt;p&gt;The Pragmatic Engineer by Gergely Orosz is one of the highest-quality engineering newsletters available. Free subscribers get one article per week; paid subscribers get two. Topics cover engineering culture at big tech, compensation benchmarks, career advice, and how software engineering works inside large companies. Gergely previously worked at Uber and Skype.&lt;/p&gt;&#xA;&lt;p&gt;Gergely Orosz writes long, researched pieces on how big tech and startups work, including compensation, hiring, engineering culture, and the effect of AI on software jobs. The free tier gives a taste, with deeper material for paying readers. It is influential among engineering managers and senior developers.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/python-weekly/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/python-weekly/</guid>
-				<description>&lt;p&gt;Python Weekly has been one of the go-to resources for Python developers since 2012. Every issue brings a handpicked selection of Python tutorials, projects, libraries, job posts, and conference announcements. Essential reading for Python developers of all levels.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Python Weekly has been one of the go-to resources for Python developers since 2012. Every issue brings a handpicked selection of Python tutorials, projects, libraries, job posts, and conference announcements. Essential reading for Python developers of all levels.&lt;/p&gt;&#xA;&lt;p&gt;It covers news, tutorials, and projects, with an emphasis on practical content. The list of new libraries is useful for discovering tools. It is helpful for people at any level who want regular Python reading material.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/react-status/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/react-status/</guid>
+				<description>&lt;p&gt;React Status collects the most relevant React articles, new libraries, and release news in a short weekly email. Items cover frameworks like Next.js, state management, testing, and performance, plus occasional career and community pieces.&lt;/p&gt;&#xA;&lt;p&gt;It is a convenient way to keep up with a vast ecosystem without following dozens of accounts.&lt;/p&gt;&#xA;&lt;p&gt;Since the React world changes quickly, the newsletter helps you spot which ideas are gaining traction. Pair it with the official React blog for the authoritative announcements.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/ruby-weekly/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/ruby-weekly/</guid>
+				<description>&lt;p&gt;Ruby Weekly has been running for over a decade and is a standard subscription for Ruby developers. Each issue highlights tutorials, new gems, language releases, and Rails news, with a friendly editorial voice.&lt;/p&gt;&#xA;&lt;p&gt;It also covers conference talks and notable projects, which helps newcomers learn what the community cares about.&lt;/p&gt;&#xA;&lt;p&gt;The Ruby ecosystem moves at a steady pace, so the newsletter is rarely overwhelming. It is a good way to keep a pulse on Rails and Ruby without much effort.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/sre-weekly/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/sre-weekly/</guid>
+				<description>&lt;p&gt;SRE Weekly focuses on reliability: public postmortems, analyses of outages, articles about on-call, monitoring, and chaos engineering. The editor summarizes each link, so you can decide quickly what to read.&lt;/p&gt;&#xA;&lt;p&gt;Reading about how other companies fail is one of the cheapest ways to learn how to prevent your own incidents.&lt;/p&gt;&#xA;&lt;p&gt;The newsletter keeps a steady, curated feed, and it is vendor-neutral. It is especially valuable for teams building on-call practices or revising their incident response processes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/the-batch/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/the-batch/</guid>
+				<description>&lt;p&gt;The Batch opens with a letter from Andrew Ng on a topic in AI, then summarizes the week&amp;rsquo;s research, products, and policy news in clear prose. The tone is measured and aimed at practitioners, not hype.&lt;/p&gt;&#xA;&lt;p&gt;It reaches a wide audience of engineers, researchers, and executives, and is a good way to keep up without living on social media.&lt;/p&gt;&#xA;&lt;p&gt;Coverage is broad, so deep technical detail is limited. For hands-on developer tools and releases, add Latent Space or Simon Willison&amp;rsquo;s blog. For a calm overview each week, it is one of the best.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/newsletters/this-week-in-rust/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/newsletters/this-week-in-rust/</guid>
+				<description>&lt;p&gt;This Week in Rust collects the week&amp;rsquo;s blog posts, new and updated crates, compiler and tooling changes, RFC activity, and upcoming events. It is built in the open on GitHub with contributions from the community.&lt;/p&gt;&#xA;&lt;p&gt;Each issue also lists good first issues and calls for participation, which makes it a useful gateway into contributing.&lt;/p&gt;&#xA;&lt;p&gt;It can be long, so skim the sections that interest you. It is the best way to stay current on a fast-moving language ecosystem and discover libraries, including some in this directory.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/newsletters/tldr/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/newsletters/tldr/</guid>
-				<description>&lt;p&gt;TLDR is a concise daily digest covering the most interesting stories in tech, science, and programming. Each edition takes about 5 minutes to read and covers big tech news, interesting projects, science breakthroughs, and quick tips. TLDR also has specialized editions for AI, DevOps, Web Dev, and more.&lt;/p&gt;</description>
+				<description>&lt;p&gt;TLDR is a concise daily digest covering the most interesting stories in tech, science, and programming. Each edition takes about 5 minutes to read and covers big tech news, interesting projects, science breakthroughs, and quick tips. TLDR also has specialized editions for AI, DevOps, Web Dev, and more.&lt;/p&gt;&#xA;&lt;p&gt;TLDR sends short summaries of stories, with separate editions for AI, web development, DevOps, and more. The summaries are quick to scan, and you can click through for the full articles. It is a useful way to keep a broad view without much time.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

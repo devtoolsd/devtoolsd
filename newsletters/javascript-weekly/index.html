@@ -232,6 +232,7 @@
 
       
       <div class="prose" style="margin-bottom:2.5rem"><p>JavaScript Weekly has been running since 2010 and is one of the most widely read newsletters in the JavaScript community. Each issue curates the most important news, releases, tutorials, and projects from the past week. Run by Cooperpress, the same publisher behind Node Weekly, React Status, and Frontend Focus.</p>
+<p>One of the oldest and most respected developer newsletters, it covers frameworks, runtimes, tools, and deep dives. Its sections for releases and tools make skimming easy. It is a reliable way to notice when a new library or standard feature is worth your attention.</p>
 </div>
       
 
@@ -319,16 +320,16 @@
 
       <div class="footer-tree">
         <div class="footer-tree__root">content/</div>
-        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">9</span></a>
-        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">100</span></a>
-        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">70</span></a>
-        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">20</span></a>
-        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">7</span></a>
-        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">1</span></a>
-        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">1</span></a>
-        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">1</span></a>
-        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">11</span></a>
-        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">1</span></a>
+        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">601</span></a>
+        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">110</span></a>
+        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">285</span></a>
+        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">164</span></a>
+        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">31</span></a>
+        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">13</span></a>
+        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">40</span></a>
+        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">25</span></a>
+        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">25</span></a>
+        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">44</span></a>
       </div>
     </div>
 
@@ -434,7 +435,7 @@
     var map = {
       tools: 'tool', languages: 'lang', frameworks: 'fwk',
       books: 'book', courses: 'course', resources: 'res',
-      stacks: 'stack', paths: 'path'
+      stacks: 'stack', paths: 'path', libraries: 'lib', newsletters: 'news'
     };
     return map[section] || section;
   }
@@ -470,7 +471,7 @@
       else continue;
       scored.push({ item: item, score: score });
     }
-    scored.sort(function(a, b) { return b.score - a.score; });
+    scored.sort(function(a, b) { return (b.score - a.score) || ((b.item.rank || 0) - (a.item.rank || 0)); });
     var top = scored.slice(0, 8);
 
     if (!top.length) {

@@ -27,13 +27,13 @@
 
 
 <title>The Pragmatic Programmer — Book — devtools/</title>
-<meta name="description" content="A timeless guide to software craftsmanship — from career tips to technical practices that make you a better developer.">
+<meta name="description" content="A timeless guide to software craftsmanship, from career tips to technical practices that make you a better developer.">
 <link rel="canonical" href="https://devtools.directory/books/pragmatic-programmer/">
 <meta name="author" content="devtools.directory contributors">
 
 
 <meta property="og:title"       content="The Pragmatic Programmer — Book — devtools/">
-<meta property="og:description" content="A timeless guide to software craftsmanship — from career tips to technical practices that make you a better developer.">
+<meta property="og:description" content="A timeless guide to software craftsmanship, from career tips to technical practices that make you a better developer.">
 <meta property="og:url"         content="https://devtools.directory/books/pragmatic-programmer/">
 <meta property="og:site_name"   content="devtools/">
 <meta property="og:locale"      content="en_US">
@@ -46,7 +46,7 @@
 
 <meta name="twitter:card"        content="summary_large_image">
 <meta name="twitter:title"       content="The Pragmatic Programmer — Book — devtools/">
-<meta name="twitter:description" content="A timeless guide to software craftsmanship — from career tips to technical practices that make you a better developer.">
+<meta name="twitter:description" content="A timeless guide to software craftsmanship, from career tips to technical practices that make you a better developer.">
 <meta name="twitter:image"       content="https://devtools.directory/img/og-default.png">
 <meta name="twitter:image:alt"   content="The Pragmatic Programmer — devtools/">
 
@@ -63,7 +63,7 @@
   "@context": "https://schema.org",
   "@type": "Book",
   "name": "The Pragmatic Programmer",
-  "description": "A timeless guide to software craftsmanship — from career tips to technical practices that make you a better developer.",
+  "description": "A timeless guide to software craftsmanship, from career tips to technical practices that make you a better developer.",
   "url": "https:\/\/devtools.directory\/books\/pragmatic-programmer\/",
   "author": { "@type": "Person", "name": "David Thomas, Andrew Hunt" },
   
@@ -237,9 +237,11 @@
 
   <div class="detail-layout">
     <div class="detail-body">
-      <p style="font-size:1.05rem;color:var(--fg-muted);line-height:1.7;margin-bottom:1.5rem">A timeless guide to software craftsmanship — from career tips to technical practices that make you a better developer.</p>
+      <p style="font-size:1.05rem;color:var(--fg-muted);line-height:1.7;margin-bottom:1.5rem">A timeless guide to software craftsmanship, from career tips to technical practices that make you a better developer.</p>
 
-      
+      <div class="prose"><p>The Pragmatic Programmer is a collection of practical advice from Dave Thomas and Andy Hunt, first published in 1999, on how to approach software as a craft. Rather than teaching a language or framework, it offers habits: keep code easy to change, automate repetitive work, write tests, and take ownership of your decisions.</p>
+<p>The 20th anniversary edition updated the book for modern practice, with sections on security and working with evolving requirements. It covers topics like the DRY principle, tracer bullets, and taking responsibility for your work. Many developers reread it every few years, and it makes a good gift for a new hire.</p>
+</div>
 
       
       <h2>// tags</h2>
@@ -313,16 +315,16 @@
 
       <div class="footer-tree">
         <div class="footer-tree__root">content/</div>
-        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">9</span></a>
-        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">100</span></a>
-        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">70</span></a>
-        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">20</span></a>
-        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">7</span></a>
-        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">1</span></a>
-        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">1</span></a>
-        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">1</span></a>
-        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">11</span></a>
-        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">1</span></a>
+        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">601</span></a>
+        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">110</span></a>
+        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">285</span></a>
+        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">164</span></a>
+        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">31</span></a>
+        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">13</span></a>
+        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">40</span></a>
+        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">25</span></a>
+        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">25</span></a>
+        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">44</span></a>
       </div>
     </div>
 
@@ -428,7 +430,7 @@
     var map = {
       tools: 'tool', languages: 'lang', frameworks: 'fwk',
       books: 'book', courses: 'course', resources: 'res',
-      stacks: 'stack', paths: 'path'
+      stacks: 'stack', paths: 'path', libraries: 'lib', newsletters: 'news'
     };
     return map[section] || section;
   }
@@ -464,7 +466,7 @@
       else continue;
       scored.push({ item: item, score: score });
     }
-    scored.sort(function(a, b) { return b.score - a.score; });
+    scored.sort(function(a, b) { return (b.score - a.score) || ((b.item.rank || 0) - (a.item.rank || 0)); });
     var top = scored.slice(0, 8);
 
     if (!top.length) {

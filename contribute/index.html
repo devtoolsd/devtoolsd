@@ -175,16 +175,16 @@
   
   <div class="prose">
     <h1>How to Contribute</h1>
-    <p>This directory is <strong>100% open source</strong> — all data is YAML files in the GitHub repository. No login needed. Contributions happen via Pull Requests.</p>
+    <p>This directory is <strong>100% open source</strong>, all data is YAML files in the GitHub repository. No login needed. Contributions happen via Pull Requests.</p>
 <blockquote>
 <p><strong>Quick version:</strong> Fork the repo → create a YAML file in the right <code>data/</code> directory → open a PR. Done.</p>
 </blockquote>
 <h2 id="what-you-can-add">What you can add</h2>
 <ul>
-<li><strong>Tools</strong> — Dev tools, IDEs, frameworks, CLIs, databases, DevOps tools, etc.</li>
-<li><strong>Books</strong> — Books about software development, architecture, career growth, etc.</li>
-<li><strong>Courses</strong> — Online courses, tutorials, and learning programs</li>
-<li><strong>Resources</strong> — Guides, cheatsheets, podcasts, newsletters, reference sites</li>
+<li><strong>Tools</strong>: Dev tools, IDEs, frameworks, CLIs, databases, DevOps tools, etc.</li>
+<li><strong>Books</strong>: Books about software development, architecture, career growth, etc.</li>
+<li><strong>Courses</strong>: Online courses, tutorials, and learning programs</li>
+<li><strong>Resources</strong>: Guides, cheatsheets, podcasts, newsletters, reference sites</li>
 </ul>
 <hr>
 <h2 id="adding-a-tool">Adding a Tool</h2>
@@ -283,10 +283,10 @@
 </span></span></code></pre></div><hr>
 <h2 id="guidelines">Guidelines</h2>
 <ul>
-<li><strong>One item per PR</strong> — makes reviewing faster</li>
-<li><strong>Accurate descriptions</strong> — copy from the official site if unsure</li>
-<li><strong>No spam</strong> — personal projects are welcome but must be genuinely useful</li>
-<li><strong>Logo URLs</strong> must be <code>https://</code> — Wikipedia Commons and official CDNs are preferred</li>
+<li><strong>One item per PR</strong>: makes reviewing faster</li>
+<li><strong>Accurate descriptions</strong>: copy from the official site if unsure</li>
+<li><strong>No spam</strong>: personal projects are welcome but must be genuinely useful</li>
+<li><strong>Logo URLs</strong> must be <code>https://</code>: Wikipedia Commons and official CDNs are preferred</li>
 <li><strong>Slugs</strong> must be lowercase, hyphenated, URL-safe, and match the filename</li>
 </ul>
 <h2 id="fixing-existing-data">Fixing existing data</h2>
@@ -336,16 +336,16 @@
 
       <div class="footer-tree">
         <div class="footer-tree__root">content/</div>
-        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">9</span></a>
-        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">100</span></a>
-        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">70</span></a>
-        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">20</span></a>
-        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">7</span></a>
-        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">1</span></a>
-        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">1</span></a>
-        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">1</span></a>
-        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">11</span></a>
-        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">1</span></a>
+        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">601</span></a>
+        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">110</span></a>
+        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">285</span></a>
+        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">164</span></a>
+        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">31</span></a>
+        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">13</span></a>
+        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">40</span></a>
+        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">25</span></a>
+        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">25</span></a>
+        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">44</span></a>
       </div>
     </div>
 
@@ -451,7 +451,7 @@
     var map = {
       tools: 'tool', languages: 'lang', frameworks: 'fwk',
       books: 'book', courses: 'course', resources: 'res',
-      stacks: 'stack', paths: 'path'
+      stacks: 'stack', paths: 'path', libraries: 'lib', newsletters: 'news'
     };
     return map[section] || section;
   }
@@ -487,7 +487,7 @@
       else continue;
       scored.push({ item: item, score: score });
     }
-    scored.sort(function(a, b) { return b.score - a.score; });
+    scored.sort(function(a, b) { return (b.score - a.score) || ((b.item.rank || 0) - (a.item.rank || 0)); });
     var top = scored.slice(0, 8);
 
     if (!top.length) {

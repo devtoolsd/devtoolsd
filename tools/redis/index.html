@@ -27,13 +27,13 @@
 
 
 <title>Redis — Developer Tool — devtools/</title>
-<meta name="description" content="In-memory data structure store used as database, cache, message broker, and streaming engine.">
+<meta name="description" content="In-memory data structure store used as a cache, database, message broker, and streaming engine.">
 <link rel="canonical" href="https://devtools.directory/tools/redis/">
 <meta name="author" content="devtools.directory contributors">
 
 
 <meta property="og:title"       content="Redis — Developer Tool — devtools/">
-<meta property="og:description" content="In-memory data structure store used as database, cache, message broker, and streaming engine.">
+<meta property="og:description" content="In-memory data structure store used as a cache, database, message broker, and streaming engine.">
 <meta property="og:url"         content="https://devtools.directory/tools/redis/">
 <meta property="og:site_name"   content="devtools/">
 <meta property="og:locale"      content="en_US">
@@ -46,7 +46,7 @@
 
 <meta name="twitter:card"        content="summary_large_image">
 <meta name="twitter:title"       content="Redis — Developer Tool — devtools/">
-<meta name="twitter:description" content="In-memory data structure store used as database, cache, message broker, and streaming engine.">
+<meta name="twitter:description" content="In-memory data structure store used as a cache, database, message broker, and streaming engine.">
 <meta name="twitter:image"       content="https://devtools.directory/img/og-default.png">
 <meta name="twitter:image:alt"   content="Redis — devtools/">
 
@@ -63,14 +63,14 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Redis",
-  "description": "In-memory data structure store used as database, cache, message broker, and streaming engine.",
+  "description": "In-memory data structure store used as a cache, database, message broker, and streaming engine.",
   "url": "https:\/\/devtools.directory\/tools\/redis\/",
   "sameAs": "https:\/\/redis.io",
   
   "applicationCategory": "DeveloperApplication",
   "applicationSubCategory": "database",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "license": "BSD-3-Clause",
+  
+  "license": "RSALv2 \/ SSPLv1 \/ AGPL-3.0",
   "operatingSystem": "Cross-platform"
 }
 </script>
@@ -212,9 +212,9 @@
       
       <div>
         <h1 class="detail-hero__name">Redis</h1>
-        <p class="detail-hero__tagline">In-memory data structure store used as database, cache, message broker, and streaming engine.</p>
+        <p class="detail-hero__tagline">In-memory data structure store used as a cache, database, message broker, and streaming engine.</p>
         <div class="detail-hero__badges">
-          <span class="badge badge-free">free</span>
+          <span class="badge badge-freemium">freemium</span>
           <span class="badge badge-open">Open Source</span>
           <span class="badge badge-type">database</span>
         </div>
@@ -231,11 +231,23 @@
   <div class="detail-layout">
     <div class="detail-body">
       
-        
-      
+        <p>Redis keeps data in memory and exposes it through a small set of data structures, which is why it became the standard answer to caching, rate limiting, leaderboards, session storage, and job queues. Because operations are so fast, adding a Redis cache in front of a database often fixes performance problems with a few lines of code.</p>
+<p>Its licensing changed in 2024 when the project moved from BSD to the source-available RSALv2 and SSPLv1, and in 2025 an AGPL-3.0 option returned with version 8. The change led the Linux Foundation, with support from major cloud providers, to fork the last BSD version as Valkey. The two remain largely compatible, so check which one your cloud provider and your legal team prefer.</p>
+<p>Remember that memory is limited and expensive, so set eviction policies and expiry times. Redis is not a replacement for a durable primary database, though with persistence enabled it can hold data that you can afford to rebuild.</p>
 
       
 
+      
+      <h2>// features</h2>
+      <ul><li>Strings, hashes, lists, sets, sorted sets, and streams</li><li>Sub-millisecond reads and writes from memory</li><li>Persistence with snapshots and append-only logs</li><li>Pub/sub, transactions, and Lua scripting</li><li>Vector search and JSON in newer versions</li></ul>
+      
+
+      
+      <h2>// install</h2>
+      <pre><code>brew install redis
+# or use Docker
+docker run -p 6379:6379 redis
+</code></pre>
       
 
       
@@ -248,7 +260,7 @@
       
       <h2>// tags</h2>
       <div class="tag-cloud">
-        <span class="badge badge-tag">cache</span><span class="badge badge-tag">nosql</span><span class="badge badge-tag">pub-sub</span><span class="badge badge-tag">streams</span>
+        <span class="badge badge-tag">cache</span><span class="badge badge-tag">nosql</span><span class="badge badge-tag">pub-sub</span><span class="badge badge-tag">streams</span><span class="badge badge-tag">in-memory</span><span class="badge badge-tag">key-value</span>
       </div>
       
 
@@ -264,9 +276,235 @@
           
         
           
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
             
           
         
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+            
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
       
         
           
@@ -283,11 +521,25 @@
         
           
         
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
       
-        
-          
-        
-          
         
           
         
@@ -308,6 +560,148 @@
           
         
           
+            
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+            
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
         
       
         
@@ -320,6 +714,44 @@
           
         
       
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+      
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
+        
+          
         
           
         
@@ -339,9 +771,34 @@
           <span style="font-weight:600;font-size:0.875rem">Django Stack</span>
         </a>
         
+        <a href="/stacks/fastapi/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#56b6c2;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">FastAPI Stack</span>
+        </a>
+        
         <a href="/stacks/laravel/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
           <span style="width:8px;height:8px;border-radius:50%;background:#FF2D20;flex-shrink:0"></span>
           <span style="font-weight:600;font-size:0.875rem">Laravel Stack</span>
+        </a>
+        
+        <a href="/stacks/rails/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#e06c75;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Ruby on Rails Stack</span>
+        </a>
+        
+        <a href="/stacks/dotnet-web/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#c678dd;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">.NET Web Stack</span>
+        </a>
+        
+        <a href="/stacks/go-microservices/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#56b6c2;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">Go Microservices</span>
+        </a>
+        
+        <a href="/stacks/lemp/" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;border-radius:50%;background:#c678dd;flex-shrink:0"></span>
+          <span style="font-weight:600;font-size:0.875rem">LEMP Stack</span>
         </a>
         
       </div>
@@ -380,17 +837,20 @@
             
             <a href="/frameworks/express/" class="badge badge-type" style="text-decoration:none">Express</a>
             
+            
+            <a href="/frameworks/rails/" class="badge badge-type" style="text-decoration:none">Ruby on Rails</a>
+            
           </div>
         </div>
         
-        <div class="meta-row"><span class="meta-row__label">Pricing</span><span class="meta-row__value">free</span></div>
+        <div class="meta-row"><span class="meta-row__label">Pricing</span><span class="meta-row__value">freemium</span></div>
         <div class="meta-row"><span class="meta-row__label">Type</span><span class="meta-row__value">database</span></div>
         <div class="meta-row"><span class="meta-row__label">Platforms</span><span class="meta-row__value">linux, macos</span></div>
         <div class="meta-row">
           <span class="meta-row__label">Open Source</span>
           <span class="meta-row__value" style="color:var(--green)">yes</span>
         </div>
-        <div class="meta-row"><span class="meta-row__label">License</span><span class="meta-row__value">BSD-3-Clause</span></div>
+        <div class="meta-row"><span class="meta-row__label">License</span><span class="meta-row__value">RSALv2 / SSPLv1 / AGPL-3.0</span></div>
         
       </div>
 
@@ -446,16 +906,16 @@
 
       <div class="footer-tree">
         <div class="footer-tree__root">content/</div>
-        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">9</span></a>
-        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">100</span></a>
-        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">70</span></a>
-        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">20</span></a>
-        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">7</span></a>
-        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">1</span></a>
-        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">1</span></a>
-        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">1</span></a>
-        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">11</span></a>
-        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">1</span></a>
+        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">601</span></a>
+        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">110</span></a>
+        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">285</span></a>
+        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">164</span></a>
+        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">31</span></a>
+        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">13</span></a>
+        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">40</span></a>
+        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">25</span></a>
+        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">25</span></a>
+        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">44</span></a>
       </div>
     </div>
 
@@ -561,7 +1021,7 @@
     var map = {
       tools: 'tool', languages: 'lang', frameworks: 'fwk',
       books: 'book', courses: 'course', resources: 'res',
-      stacks: 'stack', paths: 'path'
+      stacks: 'stack', paths: 'path', libraries: 'lib', newsletters: 'news'
     };
     return map[section] || section;
   }
@@ -597,7 +1057,7 @@
       else continue;
       scored.push({ item: item, score: score });
     }
-    scored.sort(function(a, b) { return b.score - a.score; });
+    scored.sort(function(a, b) { return (b.score - a.score) || ((b.item.rank || 0) - (a.item.rank || 0)); });
     var top = scored.slice(0, 8);
 
     if (!top.length) {

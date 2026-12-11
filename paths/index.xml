@@ -13,10 +13,94 @@
 			<atom:link href="https://devtools.directory/paths/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
+				<link>https://devtools.directory/paths/ai-engineer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/ai-engineer/</guid>
+				<description>&lt;p&gt;This path is for developers who can already code and want to build with language models. It starts with enough machine learning intuition to reason about model behavior, then moves quickly into the practical layer: APIs, tool use, retrieval, agent loops, and the observability and testing that make AI features dependable.&lt;/p&gt;&#xA;&lt;p&gt;The recurring theme is measurement. Most failures in AI products come from not knowing whether a change helped, so tracing and evals appear early. Build a small project at every stage, such as a support bot over your own docs, instead of reading about it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/data-engineer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/data-engineer/</guid>
+				<description>&lt;p&gt;Data engineering is about making data trustworthy and available. The path starts with SQL and Python, then uses DuckDB to practice analytics without setting up servers, and adds dbt and an orchestrator to build repeatable pipelines.&lt;/p&gt;&#xA;&lt;p&gt;A good project loads real data from an API or a public dataset, models it in layers, tests it, and serves a dashboard. Add quality checks and alerts so you find problems before your users do.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/devops-engineer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/devops-engineer/</guid>
+				<description>&lt;p&gt;DevOps is partly tools and partly a way of working, and this path covers both. You begin with the command line and Git, then containers and CI, and only then Kubernetes and infrastructure as code, so each layer rests on something you understand.&lt;/p&gt;&#xA;&lt;p&gt;Practice by deploying a real application end to end: build in CI, push an image, provision a small cluster with Terraform, deploy with GitOps, and watch it with Prometheus and Grafana. Break it on purpose and fix it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/frontend-developer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/frontend-developer/</guid>
+				<description>&lt;p&gt;Good front-end developers understand the platform under the frameworks. The first part of this path covers HTML, CSS, and JavaScript with no libraries, which pays off every time a framework behaves unexpectedly. Spend real time on accessibility and responsive layout.&lt;/p&gt;&#xA;&lt;p&gt;Then you add TypeScript, Vite, and React, and the tooling around them. Build several projects: a static portfolio, an interactive app with API calls, and a full-stack site with Next.js.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/full-stack-typescript/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/full-stack-typescript/</guid>
+				<description>&lt;p&gt;This path suits someone who already knows basic JavaScript and wants to ship real products as a single developer or small team. TypeScript is the through-line, so types guard every boundary from the database to the UI.&lt;/p&gt;&#xA;&lt;p&gt;Follow Full Stack Open for structure, then build a larger application with authentication, a database, tests, and a deployment pipeline. The goal is to feel comfortable owning a feature from schema to screen.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/go-backend/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/go-backend/</guid>
+				<description>&lt;p&gt;Go&amp;rsquo;s small language makes it quick to learn, and the real skill is writing simple, clear programs with goroutines and channels where they help. The tour and book give you the basics, and a first service teaches the rest.&lt;/p&gt;&#xA;&lt;p&gt;Build an HTTP API with a database, add structured logging and metrics, and containerize it. Learn to read the standard library, which is where good Go style lives.&lt;/p&gt;&#xA;&lt;p&gt;After this you could move on to Kubernetes, where much of the tooling is written in Go, or deepen your concurrency knowledge with the race detector and profiling tools.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
 				<link>https://devtools.directory/paths/javascript-fullstack/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/paths/javascript-fullstack/</guid>
-				<description>&lt;p&gt;This path takes you from writing your first line of JavaScript to deploying a full-stack application. It covers the browser, a UI framework, a backend framework, a database, and containerisation — everything you need to ship.&lt;/p&gt;</description>
+				<description>&lt;p&gt;This path takes you from writing your first line of JavaScript to deploying a full-stack application. It covers the browser, a UI framework, a backend framework, a database, and containerisation, everything you need to ship.&lt;/p&gt;&#xA;&lt;p&gt;Work through it in order and build something at each stage rather than only reading. After the final step, you will be ready to explore adjacent topics such as testing, TypeScript, and deployment pipelines, and the Full-Stack TypeScript path continues from here with more depth.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/learn-to-code-with-ai/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/learn-to-code-with-ai/</guid>
+				<description>&lt;p&gt;AI assistants have changed how code gets written, but they have not removed the need to understand it. The risk for beginners is accepting output that looks right without knowing why it works, which leaves you stuck when it breaks. This path builds fundamentals first and introduces agents as explainers and reviewers.&lt;/p&gt;&#xA;&lt;p&gt;A useful rule is to try a problem yourself, then ask the agent to critique your solution, explain concepts you missed, and suggest tests. Read every diff before you accept it. Version control makes experimenting safe because you can always go back.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/mobile-developer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/mobile-developer/</guid>
+				<description>&lt;p&gt;Flutter is a productive path to mobile because one codebase covers both platforms and the hot reload loop is fast. The path teaches Dart, then widgets, state management, navigation, and talking to a backend.&lt;/p&gt;&#xA;&lt;p&gt;Build two apps of increasing size, such as a to-do list and a social or shopping app, and publish at least one to a store so you experience the signing and review process.&lt;/p&gt;&#xA;&lt;p&gt;Compare Flutter with React Native and the native toolkits so you understand the trade-offs. Which one you choose in a job will depend on your team&amp;rsquo;s skills more than any technical argument.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/python-backend/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/python-backend/</guid>
+				<description>&lt;p&gt;This path takes you from writing scripts to shipping a service. You learn the language, then FastAPI for the web layer, PostgreSQL for data, and the tooling that professional teams expect: tests, linting, containers, and CI.&lt;/p&gt;&#xA;&lt;p&gt;Build one project that grows with you, such as a task or inventory API. Add authentication, migrations, background jobs, and deployment as you go, so each new tool solves a real need.&lt;/p&gt;&#xA;&lt;p&gt;Once the basics feel comfortable, explore caching with Redis, queues with Celery, and observability with OpenTelemetry. They are natural next steps and appear in the FastAPI and AI agent stacks.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/rust-systems/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/rust-systems/</guid>
+				<description>&lt;p&gt;Rust gives you low-level control with safety, and the price is a learning curve around ownership. The path leans on the official book and Rustlings to build intuition, then moves to real projects, starting with a command-line tool and then an async web service.&lt;/p&gt;&#xA;&lt;p&gt;Once you are productive, study how systems work beneath the language. Operating systems and computer architecture explain why Rust&amp;rsquo;s rules exist and make you better in any language.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/security-for-developers/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/security-for-developers/</guid>
+				<description>&lt;p&gt;Most security failures come from ordinary mistakes: unvalidated input, leaked keys, missing access checks, outdated dependencies. This path teaches you to recognize those patterns and puts a few automated checks in your pipeline so they get caught early.&lt;/p&gt;&#xA;&lt;p&gt;Pair reading with doing. Run a deliberately vulnerable app in a lab, try attacks with Burp Suite, then fix the problems and write tests. Security knowledge sticks when you have broken something yourself.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/paths/system-design/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/paths/system-design/</guid>
+				<description>&lt;p&gt;System design is the skill of making trade-offs explicit. You will rarely get a perfect answer, but you can learn to ask the right questions about load, data, consistency, and failure before choosing technology.&lt;/p&gt;&#xA;&lt;p&gt;Alternate reading with practice. Pick a familiar product, sketch how it would work at ten times the scale, and identify what breaks first. Write the reasoning down in a decision record and compare it with real engineering blogs.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

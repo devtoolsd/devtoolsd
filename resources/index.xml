@@ -13,10 +13,311 @@
 			<atom:link href="https://devtools.directory/resources/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
+				<link>https://devtools.directory/resources/adr/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/adr/</guid>
+				<description>&lt;p&gt;An architecture decision record captures a single decision: the context, the options considered, the choice, and its consequences. Stored in the repository as Markdown, ADRs give future developers the &amp;ldquo;why&amp;rdquo; behind the structure of the code.&lt;/p&gt;&#xA;&lt;p&gt;The adr.github.io site collects templates, such as MADR, and tools for creating and managing records.&lt;/p&gt;&#xA;&lt;p&gt;The habit costs little and saves repeated debates. Keep records short and immutable, supersede them with new ones when decisions change, and link them from the relevant code or documentation.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/andrej-karpathy-youtube/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/andrej-karpathy-youtube/</guid>
+				<description>&lt;p&gt;Karpathy, previously at OpenAI and Tesla, publishes long, patient videos that implement ideas in code. The Zero to Hero series builds up to a GPT, and standalone talks such as &amp;ldquo;Intro to Large Language Models&amp;rdquo; and &amp;ldquo;Deep Dive into LLMs&amp;rdquo; give an accessible overview.&lt;/p&gt;&#xA;&lt;p&gt;His explanations are clear, with an emphasis on first principles and honest discussion of limitations.&lt;/p&gt;&#xA;&lt;p&gt;The videos are long and require some background, but they reward the effort. They are among the best free ways to understand how language models actually work, rather than treating them as magic.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/art-of-command-line/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/art-of-command-line/</guid>
+				<description>&lt;p&gt;This single page packs hundreds of tips for working with the shell, from basics and everyday use to processing files and system debugging. It is opinionated and compact, written by experienced users and translated into many languages.&lt;/p&gt;&#xA;&lt;p&gt;You will find tricks like using &lt;code&gt;Ctrl-R&lt;/code&gt; to search history and combining &lt;code&gt;sort&lt;/code&gt; and &lt;code&gt;uniq&lt;/code&gt; that save time daily.&lt;/p&gt;&#xA;&lt;p&gt;It is not a tutorial, so expect to look up unfamiliar tools. Read it in pieces, try the examples in a scratch directory, and revisit it as your comfort grows.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/awesome-lists/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/awesome-lists/</guid>
+				<description>&lt;p&gt;The Awesome project started with a list of lists, with entries for languages, frameworks, security, machine learning, and so on. Each linked list is maintained by volunteers and follows a common format, making it easy to find a vetted set of resources for a topic.&lt;/p&gt;&#xA;&lt;p&gt;It is one of the best ways to discover tools you did not know existed, and this directory shares the same spirit.&lt;/p&gt;&#xA;&lt;p&gt;Lists vary in freshness, so check the date of the last commit. Prefer lists that include short descriptions and explain why an item is worth including, instead of dumping every link.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/awesome-mcp-servers/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/awesome-mcp-servers/</guid>
+				<description>&lt;p&gt;This list gathers MCP servers for databases, browsers, cloud services, developer tools, design apps, and more, grouped by category with short descriptions. It is a good place to see what is possible before building your own server.&lt;/p&gt;&#xA;&lt;p&gt;Because anyone can submit, quality and safety vary greatly, and some servers are wrappers with little care.&lt;/p&gt;&#xA;&lt;p&gt;Read the source and permissions of any server before running it, especially ones that access files, credentials, or the shell. Prefer official servers from vendors when they exist.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/build-your-own-x/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/build-your-own-x/</guid>
+				<description>&lt;p&gt;The repository links to step-by-step guides in many languages for building your own version of a tool: a 3D renderer, a blockchain, an emulator, a text editor, a web server, and more. The premise is that you understand something best by implementing a small version of it.&lt;/p&gt;&#xA;&lt;p&gt;Each category lists tutorials in various programming languages, so you can pick your preferred one.&lt;/p&gt;&#xA;&lt;p&gt;It is a source of project ideas more than a curriculum, and tutorial quality varies. Choose one that interests you and finish it, because the point is completing a real implementation.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/building-effective-agents/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/building-effective-agents/</guid>
+				<description>&lt;p&gt;This influential post separates workflows, where code orchestrates LLM calls along predefined paths, from agents, where the model directs its own process. It describes patterns such as prompt chaining, routing, parallelization, orchestrator-workers, and evaluator-optimizer.&lt;/p&gt;&#xA;&lt;p&gt;Its main advice is to start with the simplest solution and add complexity only when it measurably helps, and to invest in the tools the model uses.&lt;/p&gt;&#xA;&lt;p&gt;It shaped how many teams approach agent projects and is a good companion to the frameworks in this directory. The details of models change, but the design guidance holds up well.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/c4-model/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/c4-model/</guid>
+				<description>&lt;p&gt;The C4 model, created by Simon Brown, answers the confusion of random boxes-and-arrows diagrams by defining zoom levels. A context diagram shows your system among users and other systems, a container diagram shows the applications and data stores inside it, and component and code diagrams go deeper.&lt;/p&gt;&#xA;&lt;p&gt;Tools such as Structurizr and Mermaid support it, and it works for both new designs and documenting existing systems.&lt;/p&gt;&#xA;&lt;p&gt;You rarely need all four levels. Often the first two give the best value. It provides a shared vocabulary for architecture discussions.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/can-i-use/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/can-i-use/</guid>
+				<description>&lt;p&gt;Can I use answers the question every front-end developer asks: will this work in the browsers my users have? Search a feature, such as container queries or the View Transitions API, and you see a grid of support across browser versions, with notes on known issues.&lt;/p&gt;&#xA;&lt;p&gt;It shows usage statistics so you can weigh support against your audience, and it links to specifications and polyfills.&lt;/p&gt;&#xA;&lt;p&gt;Combine it with MDN&amp;rsquo;s compatibility data, which comes from the same underlying source in many cases. Consider progressive enhancement to use new features safely, rather than waiting for universal support.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/changelog-podcast/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/changelog-podcast/</guid>
+				<description>&lt;p&gt;The Changelog has interviewed maintainers and engineers since 2009, covering open source, programming languages, tools, and the human side of building software. Episodes balance technical details with stories about how projects began.&lt;/p&gt;&#xA;&lt;p&gt;It is part of a network of shows, including Go Time and JS Party, that focus on specific communities.&lt;/p&gt;&#xA;&lt;p&gt;It is a good way to learn about projects through the voice of their creators. Back catalog episodes remain interesting, since many discuss lasting ideas and not just news.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/conventional-commits/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/conventional-commits/</guid>
+				<description>&lt;p&gt;Conventional Commits defines a light structure: a type such as &lt;code&gt;feat&lt;/code&gt; or &lt;code&gt;fix&lt;/code&gt;, an optional scope, and a description, with a footer for breaking changes. A message like &lt;code&gt;fix(api): handle empty responses&lt;/code&gt; tells both people and tools what changed.&lt;/p&gt;&#xA;&lt;p&gt;Tools like semantic-release and release-please read these messages to decide version bumps and write changelogs.&lt;/p&gt;&#xA;&lt;p&gt;The convention works only if the whole team follows it, so enforce it with commit linting. Squash-merge workflows can apply it to the pull request title instead of every commit.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/devhints/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/devhints/</guid>
+				<description>&lt;p&gt;Devhints, formerly known as Cheatsheets.io, gathers one-page references with the commands and syntax you forget most often. The formatting is compact, with code blocks grouped by task, so you can scan for what you need.&lt;/p&gt;&#xA;&lt;p&gt;It covers a wide range of topics, including Bash, Docker, Vim, Rails, Python, and CSS selectors.&lt;/p&gt;&#xA;&lt;p&gt;Cheat sheets are useful for recall, not for learning. Use them once you understand a tool and need a quick reminder, and consider contributing corrections, since the project is open source.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/dora/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/dora/</guid>
+				<description>&lt;p&gt;DORA, DevOps Research and Assessment, studies what separates high-performing software teams. Its site hosts the four key metrics, deployment frequency, lead time, change failure rate, and time to restore, along with detailed descriptions of the technical and cultural capabilities that drive them.&lt;/p&gt;&#xA;&lt;p&gt;The annual State of DevOps report has recently looked at how AI assistance affects delivery.&lt;/p&gt;&#xA;&lt;p&gt;Use the metrics to understand your system, not to rank individuals, and watch for gaming. The capability pages are a good checklist when you want to improve a specific part of your delivery pipeline.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/explainshell/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/explainshell/</guid>
+				<description>&lt;p&gt;Type a command such as &lt;code&gt;tar -xzvf archive.tar.gz&lt;/code&gt; into explainshell and it highlights each argument with the matching text from the manual. It parses pipes and subshells, so complex one-liners from Stack Overflow become readable.&lt;/p&gt;&#xA;&lt;p&gt;It is particularly useful when copying commands from the internet, which you should always understand before running.&lt;/p&gt;&#xA;&lt;p&gt;It relies on parsing man pages, so unusual tools or very new flags may not be explained. For deeper learning, read the manual itself and try commands in a safe directory.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/fireship/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/fireship/</guid>
+				<description>&lt;p&gt;Fireship, run by Jeff Delaney, condenses a technology into a couple of minutes with sharp humor and dense visuals. The &amp;ldquo;in 100 seconds&amp;rdquo; videos on tools such as Docker, Rust, and Redis are a quick way to get oriented, and the weekly &amp;ldquo;Code Report&amp;rdquo; summarizes the news.&lt;/p&gt;&#xA;&lt;p&gt;It is entertaining and gets many people interested in new technologies.&lt;/p&gt;&#xA;&lt;p&gt;It is an introduction, not a tutorial, so expect to go deeper elsewhere. Videos can oversimplify, and the pace is very fast. Use it to decide what is worth learning, then study from documentation.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/free-programming-books/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/free-programming-books/</guid>
+				<description>&lt;p&gt;Free Programming Books catalogs freely available learning material organized by language and subject, in dozens of human languages. It covers everything from assembly to Zig, with sections for algorithms, operating systems, and machine learning.&lt;/p&gt;&#xA;&lt;p&gt;The Free Ebook Foundation maintains it, and contributions come through pull requests that must follow its guidelines.&lt;/p&gt;&#xA;&lt;p&gt;It is a directory of links, so quality varies and some links go stale. Pick one or two items instead of trying to read everything, and check publication dates, since older books on fast-moving topics can mislead.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/github-octoverse/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/github-octoverse/</guid>
+				<description>&lt;p&gt;Octoverse analyzes anonymized data from GitHub: how many developers and repositories exist, which languages rise and fall, where contributors are located, and how people use tools like Copilot and Actions.&lt;/p&gt;&#xA;&lt;p&gt;Because it measures real activity rather than survey answers, it complements Stack Overflow and State of JS.&lt;/p&gt;&#xA;&lt;p&gt;It describes GitHub&amp;rsquo;s own population, which excludes teams on other hosts, and it is published by a company with an interest in showing growth. Treat it as a useful data source with that context in mind.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/google-style-guides/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/google-style-guides/</guid>
+				<description>&lt;p&gt;Google publishes the style rules it uses internally for many languages, with explanations of why each rule exists. They cover naming, formatting, error handling, and language features to avoid.&lt;/p&gt;&#xA;&lt;p&gt;Teams without a house style often adopt them as a starting point, and many linters implement them.&lt;/p&gt;&#xA;&lt;p&gt;They reflect Google&amp;rsquo;s constraints, such as a large monorepo and long-lived code, so some rules may not suit your project. Use them as a reference, then agree on your own deviations and enforce them with formatters.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/hacker-news/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/hacker-news/</guid>
+				<description>&lt;p&gt;Hacker News is where many technical stories break, and its comment threads are often more informative than the articles they discuss. Show HN posts let developers present their projects, and several tools in this directory first reached wide audiences there.&lt;/p&gt;&#xA;&lt;p&gt;Community norms favor substantive discussion, and moderation keeps it relatively civil.&lt;/p&gt;&#xA;&lt;p&gt;It rewards curiosity but can be an echo chamber and a time sink, with a bias toward certain opinions about careers and technology. Use the front page for a quick scan, and read comments critically.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/javascript-info/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/javascript-info/</guid>
+				<description>&lt;p&gt;javascript.info walks through the language in a logical order: values, functions, objects, prototypes, async and promises, modules, then the browser&amp;rsquo;s DOM and events. The explanations are careful, with interactive examples and tasks at the end of each chapter.&lt;/p&gt;&#xA;&lt;p&gt;It is available in many languages thanks to community translations and is regularly updated with new language features.&lt;/p&gt;&#xA;&lt;p&gt;It is deeper than most beginner tutorials and works as a reference too. Pair it with Eloquent JavaScript or You Don&amp;rsquo;t Know JS Yet for different perspectives, and build projects as you go.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/julia-evans/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/julia-evans/</guid>
+				<description>&lt;p&gt;Julia Evans writes about things she is learning, in a style that makes hard systems topics approachable. Posts cover DNS, HTTP, how containers work, debugging with strace, and git. Her zines, sold at wizardzines.com, turn the same ideas into hand-drawn illustrated guides.&lt;/p&gt;&#xA;&lt;p&gt;She emphasizes asking questions and sharing confusion as part of learning.&lt;/p&gt;&#xA;&lt;p&gt;The writing encourages a healthy way to learn technical subjects, by experimenting and being curious. If a topic intimidates you, check whether she has covered it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/keep-a-changelog/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/keep-a-changelog/</guid>
+				<description>&lt;p&gt;Keep a Changelog argues that commit logs are not changelogs. A changelog is a curated file listing notable changes per version, grouped into categories like Added, Changed, Deprecated, Removed, Fixed, and Security, with the newest first.&lt;/p&gt;&#xA;&lt;p&gt;The site includes a template and reasoning, and the format is easy to adopt in a &lt;code&gt;CHANGELOG.md&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Automated tools can generate drafts from commit messages, but people still need to edit them into something readable. A good changelog is a courtesy to users and helps coding agents understand what changed between versions too.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/latent-space-podcast/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/latent-space-podcast/</guid>
+				<description>&lt;p&gt;The Latent Space podcast hosts long conversations with the people behind important AI products and research, covering topics from inference and evaluation to coding agents. Episodes often include technical detail not found in launch posts.&lt;/p&gt;&#xA;&lt;p&gt;Guests have included creators of tools listed in this directory, which makes it a useful way to understand their design thinking.&lt;/p&gt;&#xA;&lt;p&gt;Episodes run long, so listen while commuting or exercising. It assumes familiarity with the field, and transcripts are available.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/learn-x-in-y-minutes/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/learn-x-in-y-minutes/</guid>
+				<description>&lt;p&gt;Each page is a single annotated source file that tours a language&amp;rsquo;s syntax: variables, control flow, functions, data structures, and common idioms. Pick a language you do not know, skim the file, and you can read basic programs in it within minutes.&lt;/p&gt;&#xA;&lt;p&gt;There are pages for well over a hundred languages and tools, written by volunteers.&lt;/p&gt;&#xA;&lt;p&gt;It teaches syntax, not design, and quality varies between languages. Use it to get oriented before going into a proper book or course, or as a refresher when switching between languages in a polyglot job.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/lobsters/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/lobsters/</guid>
+				<description>&lt;p&gt;Lobsters is a link aggregator for programmers with a strict tagging system and an invite-based membership that keeps the community small. Discussions tend to be technical and civil, and off-topic content is trimmed.&lt;/p&gt;&#xA;&lt;p&gt;The tags let you filter for languages, systems topics, or security, and a threaded invitation tree adds accountability.&lt;/p&gt;&#xA;&lt;p&gt;It lacks Hacker News&amp;rsquo;s volume, which is partly the point. If HN feels too broad, Lobsters is a quieter source for deeper technical posts. Reading does not require an account.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/martin-fowler/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/martin-fowler/</guid>
+				<description>&lt;p&gt;Martin Fowler&amp;rsquo;s site is a long-running library of essays on software design. Classic pieces include the microservices article, the explanation of continuous integration, and catalogs of refactorings and enterprise patterns. Recent posts cover AI-assisted programming.&lt;/p&gt;&#xA;&lt;p&gt;The writing is clear and measured, with careful definitions that help teams talk about the same concepts.&lt;/p&gt;&#xA;&lt;p&gt;The site includes a bliki, short entries on terms like &amp;ldquo;technical debt quadrant&amp;rdquo; and &amp;ldquo;strangler fig,&amp;rdquo; that are quoted constantly in meetings. It is worth a bookmark and a periodic skim.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/mdn-web-docs/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/mdn-web-docs/</guid>
+				<description>&lt;p&gt;MDN is where you go to find out what a web feature does, which browsers support it, and how to use it. Each page has syntax, examples you can edit, and compatibility tables, and its guides cover fundamentals from the box model to service workers.&lt;/p&gt;&#xA;&lt;p&gt;It is open source and community-edited, with high accuracy compared with the random tutorials that fill search results. Mozilla and several browser vendors contribute.&lt;/p&gt;&#xA;&lt;p&gt;Make it your first stop before reading a blog post about a web feature. The learning area also offers a structured path for beginners, and the reference is a handy way for coding agents and humans alike to verify details.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/openai-cookbook/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/openai-cookbook/</guid>
+				<description>&lt;p&gt;The Cookbook is a collection of notebooks and articles showing how to accomplish common tasks: structured outputs, tool calling, embeddings, fine-tuning, evaluations, and agent patterns. Examples are runnable and often updated alongside new API features.&lt;/p&gt;&#xA;&lt;p&gt;Many techniques apply to other providers as well, since the underlying concepts are the same.&lt;/p&gt;&#xA;&lt;p&gt;Examples may lag behind rapidly changing APIs and model names, so check them against current documentation. It is a handy place to find a working starting point.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/owasp-cheat-sheets/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/owasp-cheat-sheets/</guid>
+				<description>&lt;p&gt;The cheat sheets give actionable advice on specific topics: password storage, session management, SQL injection prevention, CORS, Docker security, and many more. They are short, written by practitioners, and updated by a community of volunteers.&lt;/p&gt;&#xA;&lt;p&gt;They are a go-to reference when you implement a feature that has security implications and want to avoid common mistakes.&lt;/p&gt;&#xA;&lt;p&gt;They provide guidance without code for every language, so adapt recommendations to your framework. Use them when reviewing pull requests as well, particularly for authentication and file upload features.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/owasp-top-ten/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/owasp-top-ten/</guid>
+				<description>&lt;p&gt;The OWASP Top Ten ranks the most common and serious web application risks, such as broken access control, injection, cryptographic failures, and insecure design, with descriptions, examples, and prevention guidance. It is updated every few years from real data.&lt;/p&gt;&#xA;&lt;p&gt;Many compliance frameworks and security trainings reference it, so it works as a shared vocabulary between developers and security teams.&lt;/p&gt;&#xA;&lt;p&gt;It is a starting point, not a complete security program. Read the entries relevant to your stack, then use the OWASP Cheat Sheet Series for concrete implementation advice.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/regex101/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/regex101/</guid>
+				<description>&lt;p&gt;regex101 shows a regular expression&amp;rsquo;s matches live as you type, explains each token in plain language, and lets you pick the flavor, such as PCRE, JavaScript, Python, or Go. A debugger steps through how the engine matches, which is wonderful for finding catastrophic backtracking.&lt;/p&gt;&#xA;&lt;p&gt;You can save and share patterns with a link, and a quick reference sits in the sidebar.&lt;/p&gt;&#xA;&lt;p&gt;Regexes remain hard to read, so write tests and comments for the ones that matter. Remember that flavors differ, and always test with the same flavor your code uses.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/roadmap-sh/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/roadmap-sh/</guid>
+				<description>&lt;p&gt;roadmap.sh publishes diagrams that lay out the topics for a role as a flowchart, with recommended paths and optional branches. Roadmaps exist for frontend, backend, DevOps, Android, data science, and newer ones such as AI engineer and prompt engineering.&lt;/p&gt;&#xA;&lt;p&gt;Each node links to resources, and you can mark progress. The project is among the most starred on GitHub.&lt;/p&gt;&#xA;&lt;p&gt;Treat the roadmaps as maps, not checklists. Nobody learns every box, and employers differ in what they want. They are most useful for seeing what exists and deciding what to study next.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/rustlings/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/rustlings/</guid>
+				<description>&lt;p&gt;Rustlings gives you a set of broken programs and asks you to fix them, one at a time, while a watcher re-runs the compiler. The exercises follow the chapters of the official Rust book, covering ownership, structs, enums, traits, and error handling.&lt;/p&gt;&#xA;&lt;p&gt;It is maintained by the Rust project and is an efficient way to get familiar with compiler messages, which are Rust&amp;rsquo;s best teacher.&lt;/p&gt;&#xA;&lt;p&gt;It is not a project-based curriculum, so follow it with building something real. Use it alongside the book, doing the exercises after each related chapter.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/semantic-versioning/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/semantic-versioning/</guid>
+				<description>&lt;p&gt;Semantic Versioning says that you increase the major version for incompatible changes, the minor for backward-compatible features, and the patch for backward-compatible fixes. Package managers rely on this to decide which upgrades are safe, through ranges like &lt;code&gt;^1.2.3&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Tom Preston-Werner wrote the spec, and it is used by npm, Cargo, and most ecosystems.&lt;/p&gt;&#xA;&lt;p&gt;In practice, authors disagree about what counts as breaking, and a bug fix can break someone who relied on the bug. Treat version ranges as a hint and keep a lockfile and tests to catch surprises.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/simon-willison-weblog/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/simon-willison-weblog/</guid>
+				<description>&lt;p&gt;Simon Willison posts almost daily about what he has learned from using language models, with working examples, reviews of new tools, and a clear-eyed view on their risks. He coined the term &amp;ldquo;prompt injection&amp;rdquo; and has written extensively about its dangers, including the &amp;ldquo;lethal trifecta&amp;rdquo; for agents.&lt;/p&gt;&#xA;&lt;p&gt;He is also the author of Datasette and co-creator of Django, and his posts on SQLite and open-source tools are equally good.&lt;/p&gt;&#xA;&lt;p&gt;The site is a model of useful, honest blogging, with a habit of showing the prompt and the result. If you follow only one person on practical AI use for developers, he is a strong candidate.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/software-engineering-at-google/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/software-engineering-at-google/</guid>
+				<description>&lt;p&gt;This book collects lessons from Google about scaling engineering: team culture, code review, testing at scale, build systems, dependency management, and deprecation. It distinguishes programming from software engineering as programming integrated over time.&lt;/p&gt;&#xA;&lt;p&gt;It is free to read online and is based on practices that evolved over many years in a monorepo.&lt;/p&gt;&#xA;&lt;p&gt;Most companies are not Google, so adopt ideas selectively. The chapters on code review, testing, and writing documentation are useful in any organization.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/stack-overflow-survey/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/stack-overflow-survey/</guid>
+				<description>&lt;p&gt;Stack Overflow&amp;rsquo;s survey is the largest regular snapshot of how developers work. It reports the most used and most admired languages, databases, cloud platforms, editors, and AI tools, along with compensation, remote work, and sentiment about AI.&lt;/p&gt;&#xA;&lt;p&gt;The results are published as interactive charts, with the raw data downloadable.&lt;/p&gt;&#xA;&lt;p&gt;Like other surveys, it reflects who answers, and the sample leans toward Stack Overflow&amp;rsquo;s own audience. Use it to spot broad shifts, such as the rise of AI coding assistants, rather than as a precise measurement.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/state-of-js/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/state-of-js/</guid>
+				<description>&lt;p&gt;State of JS surveys thousands of developers each year and publishes results on which libraries, frameworks, runtimes, and tools they use, would use again, and want to learn. It is the best data available on trends such as the rise of Vite and the competition among meta-frameworks.&lt;/p&gt;&#xA;&lt;p&gt;The data is open and explorable by year and category, and the sibling State of CSS and State of HTML surveys follow the same format.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/syntax-fm/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/syntax-fm/</guid>
+				<description>&lt;p&gt;Syntax mixes news, tip episodes, and deeper discussions on JavaScript, CSS, tooling, and the business side of freelancing and careers. The hosts are practical and funny, with a focus on shipping real products.&lt;/p&gt;&#xA;&lt;p&gt;Its episodes on the State of JS results, new frameworks, and AI tools are reliable summaries for the front-end community.&lt;/p&gt;&#xA;&lt;p&gt;It is aimed at web developers and can be light on depth. For learning a topic in detail, follow it up with documentation or a course, but as a way to stay in touch with the web ecosystem it is enjoyable.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/system-design-primer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/system-design-primer/</guid>
+				<description>&lt;p&gt;The primer organizes core ideas, such as load balancing, caching, databases, sharding, queues, and CAP theorem, and supplies worked designs for systems like Twitter and a URL shortener. It adds Anki flashcards for memorization.&lt;/p&gt;&#xA;&lt;p&gt;It is among the most starred repositories on GitHub and often the first stop for interview preparation.&lt;/p&gt;&#xA;&lt;p&gt;It is a summary rather than a deep treatment, so follow it with books like Designing Data-Intensive Applications. Use the exercises as prompts for thinking about trade-offs, not as answers to memorize.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/tldr-pages/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/tldr-pages/</guid>
+				<description>&lt;p&gt;Man pages are complete but dense. tldr pages give you five or six practical examples for each command, like &lt;code&gt;tar&lt;/code&gt; or &lt;code&gt;rsync&lt;/code&gt;, so you can copy the right invocation immediately. Install a client with &lt;code&gt;brew install tldr&lt;/code&gt; and run &lt;code&gt;tldr tar&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;The collection covers thousands of commands across platforms, with translations, and anyone can add or fix a page.&lt;/p&gt;&#xA;&lt;p&gt;It does not replace the manual for edge cases, but for everyday use it is much faster. It is also a good source for coding agents that need quick examples of tool usage.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
 				<link>https://devtools.directory/resources/twelve-factor-app/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/resources/twelve-factor-app/</guid>
-				<description></description>
+				<description>&lt;p&gt;The Twelve-Factor App is a methodology for building software-as-a-service applications, written by developers at Heroku based on their experience running thousands of apps. It lists twelve principles for making applications portable, easy to deploy, and able to scale without major changes.&lt;/p&gt;&#xA;&lt;p&gt;The twelve factors cover areas like configuration in environment variables, treating logs as streams, and keeping processes stateless. They map well onto containers, Kubernetes, and platforms like Heroku and Fly.io. Some points feel dated, such as the lack of discussion on secrets management or observability, but the core ideas are still useful for designing deployable services.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/web-dev/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/web-dev/</guid>
+				<description>&lt;p&gt;web.dev gathers articles and courses from the Chrome team and others on performance, accessibility, progressive web apps, and new platform features. The Learn series offers structured courses on CSS, HTML, forms, and more.&lt;/p&gt;&#xA;&lt;p&gt;It tracks Core Web Vitals, which Google uses as ranking signals, and publishes Baseline information indicating when a feature is safe across browsers.&lt;/p&gt;&#xA;&lt;p&gt;Content is generally high quality and vendor-informed. Remember that it reflects Chrome&amp;rsquo;s perspective, so cross-check with MDN and other browsers&amp;rsquo; documentation where behavior differs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/resources/what-is-an-agent-harness/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/resources/what-is-an-agent-harness/</guid>
+				<description>&lt;p&gt;A model alone only produces text. The harness is everything around it: the loop that calls the model repeatedly, the tools it can use, the way context is built and trimmed, the permission checks before it runs a command, and the memory it carries between sessions. Tools like Claude Code, Codex CLI, and OpenCode are harnesses.&lt;/p&gt;&#xA;&lt;p&gt;The article explains these parts and why the harness often matters as much as the model for real-world results.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

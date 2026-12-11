@@ -27,13 +27,13 @@
 
 
 <title>Bytes — Newsletter — devtools/</title>
-<meta name="description" content="Your weekly dose of JavaScript — news, articles, and projects delivered with a bit of humor.">
+<meta name="description" content="Your weekly dose of JavaScript, news, articles, and projects delivered with a bit of humor.">
 <link rel="canonical" href="https://devtools.directory/newsletters/bytes/">
 <meta name="author" content="devtools.directory contributors">
 
 
 <meta property="og:title"       content="Bytes — Newsletter — devtools/">
-<meta property="og:description" content="Your weekly dose of JavaScript — news, articles, and projects delivered with a bit of humor.">
+<meta property="og:description" content="Your weekly dose of JavaScript, news, articles, and projects delivered with a bit of humor.">
 <meta property="og:url"         content="https://devtools.directory/newsletters/bytes/">
 <meta property="og:site_name"   content="devtools/">
 <meta property="og:locale"      content="en_US">
@@ -46,7 +46,7 @@
 
 <meta name="twitter:card"        content="summary_large_image">
 <meta name="twitter:title"       content="Bytes — Newsletter — devtools/">
-<meta name="twitter:description" content="Your weekly dose of JavaScript — news, articles, and projects delivered with a bit of humor.">
+<meta name="twitter:description" content="Your weekly dose of JavaScript, news, articles, and projects delivered with a bit of humor.">
 <meta name="twitter:image"       content="https://devtools.directory/img/og-default.png">
 <meta name="twitter:image:alt"   content="Bytes — devtools/">
 
@@ -63,7 +63,7 @@
   "@context": "https://schema.org",
   "@type": "Periodical",
   "name": "Bytes",
-  "description": "Your weekly dose of JavaScript — news, articles, and projects delivered with a bit of humor.",
+  "description": "Your weekly dose of JavaScript, news, articles, and projects delivered with a bit of humor.",
   "url": "https:\/\/devtools.directory\/newsletters\/bytes\/",
   "sameAs": "https:\/\/bytes.dev",
   
@@ -217,7 +217,7 @@
       
       <div>
         <h1 class="detail-hero__name">Bytes</h1>
-        <p class="detail-hero__tagline">Your weekly dose of JavaScript — news, articles, and projects delivered with a bit of humor.</p>
+        <p class="detail-hero__tagline">Your weekly dose of JavaScript, news, articles, and projects delivered with a bit of humor.</p>
         <div class="detail-hero__badges">
           <span class="badge badge-type">weekly</span>
           <span class="badge badge-free">free</span>
@@ -232,6 +232,7 @@
 
       
       <div class="prose" style="margin-bottom:2.5rem"><p>Bytes is a weekly JavaScript newsletter that manages to be genuinely funny while covering the most important news in the ecosystem. It covers React, TypeScript, tooling, and the broader JS world. Published by Tyler McGinnis and the ui.dev team.</p>
+<p>Bytes is written in a playful tone and pairs a short explainer with a handful of links, which keeps each issue to a few minutes. It comes from the ui.dev team, who also make courses on React and JavaScript. It suits developers who enjoy a lighter style and want to keep up with the JavaScript world without long reading.</p>
 </div>
       
 
@@ -319,16 +320,16 @@
 
       <div class="footer-tree">
         <div class="footer-tree__root">content/</div>
-        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">9</span></a>
-        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">100</span></a>
-        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">70</span></a>
-        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">20</span></a>
-        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">7</span></a>
-        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">1</span></a>
-        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">1</span></a>
-        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">1</span></a>
-        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">11</span></a>
-        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">1</span></a>
+        <a href="/tools/"      class="footer-tree__item">├── tools/      <span class="tree-count">601</span></a>
+        <a href="/languages/"  class="footer-tree__item">├── languages/  <span class="tree-count">110</span></a>
+        <a href="/frameworks/" class="footer-tree__item">├── frameworks/ <span class="tree-count">285</span></a>
+        <a href="/libraries/"  class="footer-tree__item">├── libraries/  <span class="tree-count">164</span></a>
+        <a href="/stacks/"     class="footer-tree__item">├── stacks/     <span class="tree-count">31</span></a>
+        <a href="/paths/"      class="footer-tree__item">├── paths/      <span class="tree-count">13</span></a>
+        <a href="/books/"      class="footer-tree__item">├── books/      <span class="tree-count">40</span></a>
+        <a href="/courses/"     class="footer-tree__item">├── courses/     <span class="tree-count">25</span></a>
+        <a href="/newsletters/" class="footer-tree__item">├── newsletters/ <span class="tree-count">25</span></a>
+        <a href="/resources/"  class="footer-tree__item">└── resources/   <span class="tree-count">44</span></a>
       </div>
     </div>
 
@@ -434,7 +435,7 @@
     var map = {
       tools: 'tool', languages: 'lang', frameworks: 'fwk',
       books: 'book', courses: 'course', resources: 'res',
-      stacks: 'stack', paths: 'path'
+      stacks: 'stack', paths: 'path', libraries: 'lib', newsletters: 'news'
     };
     return map[section] || section;
   }
@@ -470,7 +471,7 @@
       else continue;
       scored.push({ item: item, score: score });
     }
-    scored.sort(function(a, b) { return b.score - a.score; });
+    scored.sort(function(a, b) { return (b.score - a.score) || ((b.item.rank || 0) - (a.item.rank || 0)); });
     var top = scored.slice(0, 8);
 
     if (!top.length) {

@@ -12,10 +12,66 @@
 		
 			<atom:link href="https://devtools.directory/stacks/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>.NET Web Stack</title>
+				<link>https://devtools.directory/stacks/dotnet-web/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/dotnet-web/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>AI Agent Stack</title>
+				<link>https://devtools.directory/stacks/ai-agents/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/ai-agents/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>AI-Assisted Development Setup</title>
+				<link>https://devtools.directory/stacks/ai-coding-setup/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/ai-coding-setup/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>API Development Toolkit</title>
+				<link>https://devtools.directory/stacks/api-development-toolkit/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/api-development-toolkit/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Astro Content Site</title>
+				<link>https://devtools.directory/stacks/astro-content-site/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/astro-content-site/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cloudflare Edge Stack</title>
+				<link>https://devtools.directory/stacks/cloudflare-edge/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/cloudflare-edge/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>DevSecOps Pipeline</title>
+				<link>https://devtools.directory/stacks/devsecops-pipeline/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/devsecops-pipeline/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Django Stack</title>
 				<link>https://devtools.directory/stacks/django/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/stacks/django/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>FastAPI Stack</title>
+				<link>https://devtools.directory/stacks/fastapi/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/fastapi/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -26,6 +82,20 @@
 				<description></description>
 			</item>
 			<item>
+				<title>GitOps Platform</title>
+				<link>https://devtools.directory/stacks/gitops-platform/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/gitops-platform/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Go Microservices</title>
+				<link>https://devtools.directory/stacks/go-microservices/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/go-microservices/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>JAMstack</title>
 				<link>https://devtools.directory/stacks/jamstack/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -33,10 +103,31 @@
 				<description></description>
 			</item>
 			<item>
+				<title>Kubernetes Platform Stack</title>
+				<link>https://devtools.directory/stacks/kubernetes-platform/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/kubernetes-platform/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Laravel Stack</title>
 				<link>https://devtools.directory/stacks/laravel/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/stacks/laravel/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>LEMP Stack</title>
+				<link>https://devtools.directory/stacks/lemp/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/lemp/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Local LLM Stack</title>
+				<link>https://devtools.directory/stacks/local-llm/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/local-llm/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -54,10 +145,87 @@
 				<description></description>
 			</item>
 			<item>
+				<title>Modern Data Stack</title>
+				<link>https://devtools.directory/stacks/data-engineering/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/data-engineering/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Next.js Stack</title>
 				<link>https://devtools.directory/stacks/nextjs/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/stacks/nextjs/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Open Observability Stack</title>
+				<link>https://devtools.directory/stacks/observability/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/observability/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python Data Science</title>
+				<link>https://devtools.directory/stacks/python-data-science/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/python-data-science/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>React Native Stack</title>
+				<link>https://devtools.directory/stacks/react-native/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/react-native/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ruby on Rails Stack</title>
+				<link>https://devtools.directory/stacks/rails/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/rails/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Rust Web Stack</title>
+				<link>https://devtools.directory/stacks/rust-axum/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/rust-axum/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Spring Boot Stack</title>
+				<link>https://devtools.directory/stacks/spring-boot/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/spring-boot/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>SvelteKit Stack</title>
+				<link>https://devtools.directory/stacks/sveltekit/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/sveltekit/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>T3 Stack</title>
+				<link>https://devtools.directory/stacks/t3/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/t3/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tauri Desktop Apps</title>
+				<link>https://devtools.directory/stacks/tauri-desktop/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/tauri-desktop/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Terminal Power Setup</title>
+				<link>https://devtools.directory/stacks/terminal-power-setup/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/stacks/terminal-power-setup/</guid>
 				<description></description>
 			</item>
 	</channel>

@@ -16,700 +16,770 @@
 				<link>https://devtools.directory/languages/abap/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/abap/</guid>
-				<description>&lt;p&gt;ABAP (Advanced Business Application Programming) runs inside the SAP NetWeaver application server and powers the business logic of SAP ERP, S/4HANA, and related enterprise systems. With an installed base spanning most large enterprises worldwide, there are millions of lines of ABAP in production. Modern ABAP supports object-oriented programming, RESTful APIs, and cloud deployment.&lt;/p&gt;</description>
+				<description>&lt;p&gt;ABAP (Advanced Business Application Programming) runs inside the SAP NetWeaver application server and powers the business logic of SAP ERP, S/4HANA, and related enterprise systems. With an installed base spanning most large enterprises worldwide, there are millions of lines of ABAP in production. Modern ABAP supports object-oriented programming, RESTful APIs, and cloud deployment.&lt;/p&gt;&#xA;&lt;p&gt;Modern ABAP has moved toward a cloud-friendly style, with the RESTful Application Programming Model, ABAP Cloud, and Eclipse-based tooling replacing the old SAP GUI workflow. Demand for ABAP developers stays steady wherever SAP runs, though the skills are tied to one vendor&amp;rsquo;s platform, so think of it as a career specialty more than a general-purpose language.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/actionscript/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/actionscript/</guid>
-				<description>&lt;p&gt;ActionScript 3 powered the Flash ecosystem that dominated interactive web content, online games, and video delivery before HTML5. Its class system and event model influenced early JavaScript frameworks. Adobe AIR allowed ActionScript to build cross-platform desktop applications. Flash&amp;rsquo;s end-of-life in 2020 has made ActionScript legacy, but large codebases and game libraries survive in emulation.&lt;/p&gt;</description>
+				<description>&lt;p&gt;ActionScript 3 powered the Flash ecosystem that dominated interactive web content, online games, and video delivery before HTML5. Its class system and event model influenced early JavaScript frameworks. Adobe AIR allowed ActionScript to build cross-platform desktop applications. Flash&amp;rsquo;s end-of-life in 2020 has made ActionScript legacy, but large codebases and game libraries survive in emulation.&lt;/p&gt;&#xA;&lt;p&gt;Adobe ended support for Flash Player at the end of 2020, and browsers removed it, which left ActionScript mostly in legacy projects and in Adobe AIR applications. Preservation efforts such as the Ruffle emulator keep old games and animations playable. You would learn it today only to maintain or rescue existing Flash content.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/ada/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/ada/</guid>
-				<description>&lt;p&gt;Ada was designed to be readable, verifiable, and correct — features that matter when software controls aircraft, missiles, or train signalling systems. Its strong typing, range constraints, and tasking model prevent entire categories of bugs at compile time. SPARK, a formally verifiable subset of Ada, is used to prove software correctness in safety-critical domains.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Ada was designed to be readable, verifiable, and correct, features that matter when software controls aircraft, missiles, or train signalling systems. Its strong typing, range constraints, and tasking model prevent entire categories of bugs at compile time. SPARK, a formally verifiable subset of Ada, is used to prove software correctness in safety-critical domains.&lt;/p&gt;&#xA;&lt;p&gt;Ada is still chosen where failure is expensive, including avionics, railway signalling, and space systems. The SPARK subset adds formal verification, so you can prove properties such as the absence of runtime errors, and the GNAT toolchain is available as free software. Interest has grown again as the industry looks for safer systems languages.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/agda/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/agda/</guid>
-				<description>&lt;p&gt;Agda is both a proof assistant and a programming language — proofs are programs and programs are proofs. It is used in academic research to formalise mathematics (the HoTT book was typeset using Agda proofs) and to verify correctness of algorithms and protocols. Its interactive editor mode in Emacs allows filling in proof holes incrementally.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Agda is both a proof assistant and a programming language, proofs are programs and programs are proofs. It is used in academic research to formalise mathematics (the HoTT book was typeset using Agda proofs) and to verify correctness of algorithms and protocols. Its interactive editor mode in Emacs allows filling in proof holes incrementally.&lt;/p&gt;&#xA;&lt;p&gt;Agda&amp;rsquo;s interactive editing mode, usually run in Emacs, lets you leave holes in a proof and fill them step by step with the compiler&amp;rsquo;s help. It is mostly used for research and teaching in type theory, with books like Programming Language Foundations in Agda as an entry point. Do not expect to build production services with it.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/apex/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/apex/</guid>
-				<description>&lt;p&gt;Apex runs in a multi-tenant cloud environment inside Salesforce and enforces strict governor limits on CPU time, heap, and DML operations to protect shared infrastructure. It is used to write triggers, batch jobs, web services, and complex business workflows on the Salesforce platform. Knowledge of Apex is essential for Salesforce developers and administrators.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Apex runs in a multi-tenant cloud environment inside Salesforce and enforces strict governor limits on CPU time, heap, and DML operations to protect shared infrastructure. It is used to write triggers, batch jobs, web services, and complex business workflows on the Salesforce platform. Knowledge of Apex is essential for Salesforce developers and administrators.&lt;/p&gt;&#xA;&lt;p&gt;Apex code runs under governor limits and must reach 75 percent test coverage before it can be deployed to production, which shapes how Salesforce developers write bulk-safe logic. It integrates with SOQL queries and triggers, and it sits next to Lightning Web Components on the front end. Skills are valuable inside the Salesforce ecosystem but do not transfer far outside it.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/apl/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/apl/</guid>
-				<description>&lt;p&gt;APL&amp;rsquo;s symbol-based notation allows entire algorithms to be expressed in a single line by composing operations over arrays. Developed by Kenneth Iverson, it pioneered array-oriented programming and influenced languages from MATLAB to Julia. Its direct descendants J and K are used extensively in high-frequency trading for their terseness and performance.&lt;/p&gt;</description>
+				<description>&lt;p&gt;APL&amp;rsquo;s symbol-based notation allows entire algorithms to be expressed in a single line by composing operations over arrays. Developed by Kenneth Iverson, it pioneered array-oriented programming and influenced languages from MATLAB to Julia. Its direct descendants J and K are used extensively in high-frequency trading for their terseness and performance.&lt;/p&gt;&#xA;&lt;p&gt;APL needs special characters, which is why it once required custom keyboards, though modern editors and the Dyalog implementation make it easier to type. Its ideas show up in NumPy, J, K, and the array-oriented thinking behind some financial databases. Learning it is a good way to stretch how you think about data, even if you never use it at work.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/assembly/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/assembly/</guid>
-				<description>&lt;p&gt;Assembly language maps one-to-one to CPU instructions, giving complete control over registers, memory, and hardware. While rarely used for full applications today, it remains essential for boot loaders, hardware drivers, crypto primitives, and performance-critical hot paths. Popular assemblers include NASM (x86), GAS (GNU), and LLVM&amp;rsquo;s integrated assembler.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Assembly language maps one-to-one to CPU instructions, giving complete control over registers, memory, and hardware. While rarely used for full applications today, it remains essential for boot loaders, hardware drivers, crypto primitives, and performance-critical hot paths. Popular assemblers include NASM (x86), GAS (GNU), and LLVM&amp;rsquo;s integrated assembler.&lt;/p&gt;&#xA;&lt;p&gt;Each processor family has its own assembly, whether x86-64, ARM, or RISC-V, so code is not portable between them. People write it for firmware, bootloaders, performance hot spots, and reverse engineering, and reading compiler output is a skill that helps with debugging and security work. Most developers only need to read it, not write it.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/awk/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/awk/</guid>
-				<description>&lt;p&gt;AWK processes text files line by line, matching each line against patterns and executing corresponding actions. A one-liner can sum a column, filter rows, reformat CSV, or extract fields from log files. gawk (GNU AWK) extends the original with network I/O, arrays, and Unicode. AWK is available on every Unix-like system and remains invaluable for data wrangling in pipelines.&lt;/p&gt;</description>
+				<description>&lt;p&gt;AWK processes text files line by line, matching each line against patterns and executing corresponding actions. A one-liner can sum a column, filter rows, reformat CSV, or extract fields from log files. gawk (GNU AWK) extends the original with network I/O, arrays, and Unicode. AWK is available on every Unix-like system and remains invaluable for data wrangling in pipelines.&lt;/p&gt;&#xA;&lt;p&gt;Awk is installed almost everywhere, which makes it handy for quick text processing on servers and in shell pipelines. It is best for column-oriented data and one-off transformations. Once a script grows beyond a page, Python or Perl will be easier to maintain, and tools like jq and Miller handle JSON and CSV more cleanly.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/ballerina/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/ballerina/</guid>
-				<description>&lt;p&gt;Ballerina treats network communication as a first-class concern — services, clients, and data formats (JSON, XML, CSV) are built into the type system. Its graphical sequence diagram view is automatically generated from code, making service interactions visible. It targets integration and API development as a higher-level alternative to Java or Go microservices.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Ballerina treats network communication as a first-class concern, services, clients, and data formats (JSON, XML, CSV) are built into the type system. Its graphical sequence diagram view is automatically generated from code, making service interactions visible. It targets integration and API development as a higher-level alternative to Java or Go microservices.&lt;/p&gt;&#xA;&lt;p&gt;Ballerina is developed by WSO2 and targets integration work, such as connecting APIs, transforming data, and building cloud services. It compiles to the JVM and can generate sequence diagrams from code. The ecosystem is small compared with mainstream languages, so it mainly appeals to teams already using the WSO2 stack.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/bash/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/bash/</guid>
-				<description>&lt;p&gt;Bash is the lingua franca of Unix automation — cron jobs, deployment scripts, CI pipelines, and dotfiles are almost universally written in it. Despite quirky syntax, its ubiquity on every Linux server and macOS machine makes it an essential tool for every developer.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Bash is the lingua franca of Unix automation, cron jobs, deployment scripts, CI pipelines, and dotfiles are almost universally written in it. Despite quirky syntax, its ubiquity on every Linux server and macOS machine makes it an essential tool for every developer.&lt;/p&gt;&#xA;&lt;p&gt;Bash is the default login shell on many Linux systems, and macOS ships an old version because of licensing, which is why portable scripts avoid newer features. Use &lt;code&gt;set -euo pipefail&lt;/code&gt;, quote your variables, and run ShellCheck. When a script needs real data structures or error handling, switch to Python or Go instead of fighting the shell.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/c/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/c/</guid>
-				<description>&lt;p&gt;C was designed to write Unix and has since become the lingua franca of systems programming. Nearly every operating system kernel, embedded microcontroller, and runtime (including Python and Ruby) has C at its core. Its manual memory model and minimal runtime overhead make it irreplaceable for performance-critical software.&lt;/p&gt;</description>
+				<description>&lt;p&gt;C was designed to write Unix and has since become the lingua franca of systems programming. Nearly every operating system kernel, embedded microcontroller, and runtime (including Python and Ruby) has C at its core. Its manual memory model and minimal runtime overhead make it irreplaceable for performance-critical software.&lt;/p&gt;&#xA;&lt;p&gt;Because C gives direct control over memory, it also makes it easy to create buffer overflows and other bugs, which is why sanitizers, static analysis, and careful review are standard practice. Operating systems, databases, and embedded devices still lean on it heavily. Rust and Zig are the modern alternatives, but C&amp;rsquo;s portability and the sheer amount of existing code keep it relevant.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/carbon/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/carbon/</guid>
-				<description>&lt;p&gt;Carbon is designed as a successor to C++ rather than a rewrite-from-scratch language, offering bidirectional C++ interop so teams can migrate incrementally. It addresses C++&amp;rsquo;s legacy technical debt — complex syntax, undefined behaviour, and slow compile times — while targeting the same performance-critical use cases. As of 2024 it is still pre-1.0 and under active development.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Carbon is designed as a successor to C++ rather than a rewrite-from-scratch language, offering bidirectional C++ interop so teams can migrate incrementally. It addresses C++&amp;rsquo;s legacy technical debt, complex syntax, undefined behaviour, and slow compile times, while targeting the same performance-critical use cases. As of 2024 it is still pre-1.0 and under active development.&lt;/p&gt;&#xA;&lt;p&gt;Carbon is an experimental project from Google engineers, and it is not ready for production use. Its roadmap focuses on easy migration from C++ code rather than starting over, with the goal of a safer, simpler language that can call existing libraries. Follow it if you work in a large C++ codebase and are watching for successors.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/chapel/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/chapel/</guid>
-				<description>&lt;p&gt;Chapel was designed at Cray to make parallel computing productive without sacrificing performance. Its unified memory model, domain maps, and forall loops enable the same code to scale from a laptop to a supercomputer. Chapel has been used to build large-scale data analytics tools and genomics pipelines that run on thousands of nodes.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Chapel was designed at Cray to make parallel computing productive without sacrificing performance. Its unified memory model, domain maps, and forall loops enable the same code to scale from a laptop to a supercomputer. Chapel has been used to build large-scale data analytics tools and genomics pipelines that run on thousands of nodes.&lt;/p&gt;&#xA;&lt;p&gt;Chapel is developed at Cray, now part of HPE, and is used in high-performance computing research, including the Arkouda data analysis project. It lets you express parallelism at several levels in one language, from multicore laptops to supercomputers. Outside HPC, few teams will need it, but it is a good case study in parallel language design.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/clean/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/clean/</guid>
-				<description>&lt;p&gt;Clean is a lazily-evaluated, purely functional language similar to Haskell, but with uniqueness types instead of monads for handling state and I/O. Uniqueness types allow safe in-place mutation of values when it can be proved only one reference exists. Clean compiles to highly efficient native code and influenced the linear and affine type systems in Rust and other languages.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Clean is a lazily-evaluated, purely functional language similar to Haskell, but with uniqueness types instead of monads for handling state and I/O. Uniqueness types allow safe in-place mutation of values when it can be proved only one reference exists. Clean compiles to highly efficient native code and influenced the linear and affine type systems in Rust and other languages.&lt;/p&gt;&#xA;&lt;p&gt;Clean comes from Radboud University in the Netherlands and is related to Haskell, though it solves effects with uniqueness types. It has a small community and an integrated development environment that is unusual among functional languages. Most people meet it through its history, since it influenced the way later languages handle state.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/clojure/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/clojure/</guid>
-				<description>&lt;p&gt;Clojure brings Lisp&amp;rsquo;s power to the JVM with persistent immutable data structures, software transactional memory, and a culture of interactive REPL-driven development. ClojureScript compiles to JavaScript for frontend use. Its emphasis on simplicity and data-oriented programming has made it influential in the functional programming community and successful at companies like Nubank.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Clojure brings Lisp&amp;rsquo;s power to the JVM with persistent immutable data structures, software transactional memory, and a culture of interactive REPL-driven development. ClojureScript compiles to JavaScript for frontend use. Its emphasis on simplicity and data-oriented programming has made it influential in the functional programming community and successful at companies like Nubank.&lt;/p&gt;&#xA;&lt;p&gt;Clojure&amp;rsquo;s data-oriented style treats maps, vectors, and sets as the main building blocks, and the REPL is central to daily work. It is used in production at companies such as Nubank, and ClojureScript brings the same ideas to the browser. The learning curve involves both Lisp syntax and the functional mindset, but many users stay for years.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/cobol/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/cobol/</guid>
-				<description>&lt;p&gt;COBOL was designed to be readable by non-programmers and to process business records at scale. Roughly 95% of ATM transactions and the majority of banking core systems worldwide still run on COBOL. Billions of lines of COBOL code run on IBM mainframes, and skilled COBOL developers remain in high demand.&lt;/p&gt;</description>
+				<description>&lt;p&gt;COBOL was designed to be readable by non-programmers and to process business records at scale. Roughly 95% of ATM transactions and the majority of banking core systems worldwide still run on COBOL. Billions of lines of COBOL code run on IBM mainframes, and skilled COBOL developers remain in high demand.&lt;/p&gt;&#xA;&lt;p&gt;Banks, insurers, and governments still run huge COBOL codebases on mainframes, and finding people who can maintain them is an ongoing challenge. Modernization projects wrap COBOL services with APIs or translate them gradually. GnuCOBOL provides a free compiler if you want to learn it, and the language is more approachable than its reputation suggests.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/coffeescript/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/coffeescript/</guid>
-				<description>&lt;p&gt;CoffeeScript pioneered many features — arrow functions, destructuring, classes, string interpolation — years before they appeared in ES6. While largely superseded by modern JavaScript and TypeScript, it influenced the entire JavaScript ecosystem&amp;rsquo;s evolution and introduced a generation of developers to cleaner syntax.&lt;/p&gt;</description>
+				<description>&lt;p&gt;CoffeeScript pioneered many features, arrow functions, destructuring, classes, string interpolation, years before they appeared in ES6. While largely superseded by modern JavaScript and TypeScript, it influenced the entire JavaScript ecosystem&amp;rsquo;s evolution and introduced a generation of developers to cleaner syntax.&lt;/p&gt;&#xA;&lt;p&gt;CoffeeScript&amp;rsquo;s influence is large, since many of its ideas were folded into ES2015 and later. The project still receives releases, but few new projects start with it because plain modern JavaScript and TypeScript cover the same ground. You will encounter it mostly in older Rails applications and legacy front-end code.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/common-lisp/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/common-lisp/</guid>
-				<description>&lt;p&gt;Common Lisp was standardised by ANSI in 1994 and remains one of the most powerful general-purpose languages. Its macro system operates on the abstract syntax tree, enabling language-level abstractions impossible in other languages. SBCL produces highly optimised native code. Common Lisp was the dominant AI language of the 1980s and is still used in production at companies like Grammarly.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Common Lisp was standardised by ANSI in 1994 and remains one of the most powerful general-purpose languages. Its macro system operates on the abstract syntax tree, enabling language-level abstractions impossible in other languages. SBCL produces highly optimised native code. Common Lisp was the dominant AI language of the 1980s and is still used in production at companies like Grammarly.&lt;/p&gt;&#xA;&lt;p&gt;SBCL is the most popular open-source implementation and produces fast native code, with Quicklisp as the package manager. The condition system and CLOS give it capabilities that many newer languages lack, and interactive development with SLIME or Sly in Emacs is a distinctive experience. It has a small, dedicated community and a large body of mature libraries.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/coq/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/coq/</guid>
-				<description>&lt;p&gt;Coq is one of the most widely used proof assistants in computer science. The CompCert formally verified C compiler was proved correct in Coq, as was the seL4 microkernel. Coq proofs are checked by a small trusted kernel, making it applicable to safety-critical certification. Coq is now renamed Rocq following a 2024 community decision.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Coq is one of the most widely used proof assistants in computer science. The CompCert formally verified C compiler was proved correct in Coq, as was the seL4 microkernel. Coq proofs are checked by a small trusted kernel, making it applicable to safety-critical certification. Coq is now renamed Rocq following a 2024 community decision.&lt;/p&gt;&#xA;&lt;p&gt;The project is now called Rocq, though many materials still use the name Coq. Proofs are written with tactics that build up terms checked by a small trusted kernel, and the Software Foundations books are the standard way to learn. It is a serious tool for verification research, with a steep learning curve.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/cpp/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/cpp/</guid>
-				<description>&lt;p&gt;C++ adds zero-cost abstractions, templates, and RAII to C while retaining full control over memory and hardware. It powers game engines (Unreal, Unity&amp;rsquo;s runtime), browsers (Chrome, Firefox), databases (MySQL, MongoDB), and any software where raw throughput matters. Modern C++20/23 continues to evolve the language toward safer, more expressive code.&lt;/p&gt;</description>
+				<description>&lt;p&gt;C++ adds zero-cost abstractions, templates, and RAII to C while retaining full control over memory and hardware. It powers game engines (Unreal, Unity&amp;rsquo;s runtime), browsers (Chrome, Firefox), databases (MySQL, MongoDB), and any software where raw throughput matters. Modern C++20/23 continues to evolve the language toward safer, more expressive code.&lt;/p&gt;&#xA;&lt;p&gt;Recent standards added modules, concepts, ranges, and coroutines, and C++ continues to evolve through a three-year release cycle. It remains the main choice for game engines, browsers, and high-frequency trading, but memory safety concerns have pushed some teams to Rust for new code. Learning modern C++ practices matters more than learning every legacy feature.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/crystal/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/crystal/</guid>
-				<description>&lt;p&gt;Crystal gives Ruby developers a familiar syntax with static type checking and LLVM-backed native compilation. Type inference keeps code clean while eliminating entire categories of runtime errors. Its built-in concurrency primitives (fibers and channels) and zero-overhead C bindings make it suitable for high-performance web services and systems tooling.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Crystal gives Ruby developers a familiar syntax with static type checking and LLVM-backed native compilation. Type inference keeps code clean while eliminating entire categories of runtime errors. Its built-in concurrency primitives (fibers and channels) and zero-overhead C bindings make it suitable for high-performance web services and systems tooling.&lt;/p&gt;&#xA;&lt;p&gt;Crystal&amp;rsquo;s compiler uses type inference so most code looks untyped, and it provides macros and a concurrency model based on fibers. Frameworks like Kemal and Lucky target web development. The community is small and compile times can be long on large projects, so it fits teams who love Ruby&amp;rsquo;s feel and want native speed.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/csharp/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/csharp/</guid>
-				<description>&lt;p&gt;C# combines Java-style object orientation with modern language features like pattern matching, records, nullable reference types, and async/await. On .NET 8+ it compiles to native via AOT for performance-sensitive workloads. Unity&amp;rsquo;s adoption of C# for game scripting makes it one of the most widely used game development languages.&lt;/p&gt;</description>
+				<description>&lt;p&gt;C# combines Java-style object orientation with modern language features like pattern matching, records, nullable reference types, and async/await. On .NET 8+ it compiles to native via AOT for performance-sensitive workloads. Unity&amp;rsquo;s adoption of C# for game scripting makes it one of the most widely used game development languages.&lt;/p&gt;&#xA;&lt;p&gt;C# powers enterprise applications on .NET, game development in Unity, and web apps through ASP.NET Core and Blazor. The language gets a new version each year with features like records, pattern matching, and top-level programs, and it is open source and cross-platform. It is a solid, productive choice with strong tooling in Visual Studio and Rider.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/css/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/css/</guid>
+				<description>&lt;p&gt;CSS describes how HTML looks: colors, spacing, fonts, positioning, and motion. It has existed since 1996, and for many years layout was its notorious weakness. Flexbox and Grid changed that, and today you can build complex, responsive layouts without hacks.&lt;/p&gt;&#xA;&lt;p&gt;Recent additions have made it far more capable. Container queries let components respond to their own size, nesting removes some need for preprocessors, &lt;code&gt;:has()&lt;/code&gt; selects parents based on their children, cascade layers tame specificity fights, and view transitions animate between pages. Custom properties provide runtime theming, which is how dark mode is usually done.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/cython/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/cython/</guid>
+				<description>&lt;p&gt;Cython takes Python code, lets you add C type declarations, and compiles it to C that Python can import as a module. Where a tight numerical loop might run a hundred times faster, the rest of your program remains ordinary Python. It also makes wrapping C and C++ libraries straightforward.&lt;/p&gt;&#xA;&lt;p&gt;Large parts of scientific Python, including pandas, scikit-learn, and SciPy, use it for their performance-critical code.&lt;/p&gt;&#xA;&lt;p&gt;Newer options compete. Rust with PyO3, Numba, and the Mojo language approach the same problem from different angles, and recent CPython versions have gotten faster on their own. Reach for Cython when you have a measured hot spot or need to bind existing C code.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/d/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/d/</guid>
-				<description>&lt;p&gt;D was designed by Walter Bright to address C++&amp;rsquo;s complexity while retaining its performance characteristics. It supports both garbage-collected and manual memory management, has a sophisticated template metaprogramming system, and includes built-in unit testing and contract programming. The Dub package manager and DMD compiler make the development experience approachable.&lt;/p&gt;</description>
+				<description>&lt;p&gt;D was designed by Walter Bright to address C++&amp;rsquo;s complexity while retaining its performance characteristics. It supports both garbage-collected and manual memory management, has a sophisticated template metaprogramming system, and includes built-in unit testing and contract programming. The Dub package manager and DMD compiler make the development experience approachable.&lt;/p&gt;&#xA;&lt;p&gt;D offers templates, compile-time function execution, and fast compilation, but it never reached the adoption of C++ or Rust. A small community maintains the compilers and libraries, and a few companies use it in production. It is worth a look if you want C++-like power with less ceremony.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/dart/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/dart/</guid>
-				<description>&lt;p&gt;Dart compiles to native ARM code for mobile and desktop, and to JavaScript for the web. Flutter&amp;rsquo;s adoption of Dart as its primary language has driven significant growth in the Dart ecosystem. Sound null safety, hot reload, and a fast ahead-of-time compiler make it well-suited for UI-heavy applications.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Dart compiles to native ARM code for mobile and desktop, and to JavaScript for the web. Flutter&amp;rsquo;s adoption of Dart as its primary language has driven significant growth in the Dart ecosystem. Sound null safety, hot reload, and a fast ahead-of-time compiler make it well-suited for UI-heavy applications.&lt;/p&gt;&#xA;&lt;p&gt;Dart has gained momentum mainly through Flutter, and version 3 added records, pattern matching, and sound null safety. Its hot reload makes interface development quick. Server-side Dart exists but is rare, so most people learn it for building Flutter apps across mobile, web, and desktop.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/delphi/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/delphi/</guid>
-				<description>&lt;p&gt;Delphi combines Object Pascal with a visual component library for rapid native application development. It compiles to native binaries for Windows, macOS, iOS, Android, and Linux from a single codebase. Despite low visibility in open-source communities, it has a large installed base in healthcare, finance, and logistics applications, many of which have run continuously for decades.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Delphi combines Object Pascal with a visual component library for rapid native application development. It compiles to native binaries for Windows, macOS, iOS, Android, and Linux from a single codebase. Despite low visibility in open-source communities, it has a large installed base in healthcare, finance, and logistics applications, many of which have run continuously for decades.&lt;/p&gt;&#xA;&lt;p&gt;Delphi is still used for line-of-business desktop applications, particularly in Europe, and the Community Edition is free for small projects. Lazarus offers an open-source alternative with a similar component model. If you inherit a Delphi codebase, expect solid performance and strongly typed components, along with a smaller job market than in its heyday.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/eiffel/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/eiffel/</guid>
-				<description>&lt;p&gt;Eiffel introduced Design by Contract as a first-class language feature — methods declare preconditions they expect, postconditions they guarantee, and class invariants that must always hold. Violations are caught at runtime with precise diagnostics. Its concepts directly influenced the &lt;code&gt;assert&lt;/code&gt; and &lt;code&gt;ensure&lt;/code&gt; patterns in many languages and formal methods research.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Eiffel introduced Design by Contract as a first-class language feature, methods declare preconditions they expect, postconditions they guarantee, and class invariants that must always hold. Violations are caught at runtime with precise diagnostics. Its concepts directly influenced the &lt;code&gt;assert&lt;/code&gt; and &lt;code&gt;ensure&lt;/code&gt; patterns in many languages and formal methods research.&lt;/p&gt;&#xA;&lt;p&gt;Bertrand Meyer&amp;rsquo;s design by contract idea spread to many languages through assertions and libraries, even though Eiffel itself stayed niche. The language includes tools for automated proof of contracts and for seamless concurrency in SCOOP. It is mainly studied for its approach to software correctness.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/elixir/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/elixir/</guid>
-				<description>&lt;p&gt;Elixir runs on the BEAM virtual machine, inheriting Erlang&amp;rsquo;s proven model for building systems that handle millions of concurrent connections with sub-millisecond latency. The Phoenix framework and LiveView have made Elixir popular for real-time web applications. Its actor model, lightweight processes, and supervision trees make it uniquely suited for building reliable distributed systems.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Elixir runs on the BEAM virtual machine, inheriting Erlang&amp;rsquo;s proven model for building systems that handle millions of concurrent connections with sub-millisecond latency. The Phoenix framework and LiveView have made Elixir popular for real-time web applications. Its actor model, lightweight processes, and supervision trees make it uniquely suited for building reliable distributed systems.&lt;/p&gt;&#xA;&lt;p&gt;Elixir benefits from decades of Erlang&amp;rsquo;s reliability while offering friendlier syntax and tooling. Phoenix LiveView lets you build interactive interfaces with server-rendered updates, and Nx brings numerical computing and machine learning. The team is working on a gradual type system, and the community is welcoming and focused on building maintainable, highly concurrent systems.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/elm/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/elm/</guid>
-				<description>&lt;p&gt;Elm&amp;rsquo;s strict functional model means every value is immutable and every function is pure — the compiler catches all type errors before runtime, famously producing no runtime exceptions in production applications. Its Elm Architecture (Model-Update-View) pattern influenced Redux and many modern state management solutions.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Elm&amp;rsquo;s strict functional model means every value is immutable and every function is pure, the compiler catches all type errors before runtime, famously producing no runtime exceptions in production applications. Its Elm Architecture (Model-Update-View) pattern influenced Redux and many modern state management solutions.&lt;/p&gt;&#xA;&lt;p&gt;Elm influenced front-end architecture, since the Redux pattern borrows from The Elm Architecture. Development has slowed in recent years and the last major release was in 2019, so the ecosystem is small. Teams that use it often report very few runtime errors, and it remains a pleasant way to learn typed functional UI programming.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/erlang/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/erlang/</guid>
-				<description>&lt;p&gt;Erlang was built by Ericsson to power telephone switches that could not go down. Its actor model, supervision trees, and hot code reloading enable systems with &amp;ldquo;nine nines&amp;rdquo; (99.9999999%) uptime. WhatsApp ran on Erlang and scaled to 2 million concurrent connections per server. Elixir inherits the BEAM VM and all its reliability guarantees.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Erlang was built by Ericsson to power telephone switches that could not go down. Its actor model, supervision trees, and hot code reloading enable systems with &amp;ldquo;nine nines&amp;rdquo; (99.9999999%) uptime. WhatsApp ran on Erlang and scaled to 2 million concurrent connections per server. Elixir inherits the BEAM VM and all its reliability guarantees.&lt;/p&gt;&#xA;&lt;p&gt;Erlang&amp;rsquo;s processes are lightweight and isolated, so a failure in one does not take down the rest, and OTP supplies patterns such as supervisors for building self-healing systems. WhatsApp, RabbitMQ, and many telecom systems rely on it. Its syntax feels unusual at first, and Elixir offers a more modern way to use the same runtime.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/factor/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/factor/</guid>
-				<description>&lt;p&gt;Factor is a modern concatenative language where all computation operates on a data stack and programs are built by composing named words. It features an image-based development environment, a JIT compiler, and a comprehensive standard library covering web, crypto, and parsing. Its quotation-based higher-order functions make functional patterns natural and concise.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Factor is a modern concatenative language where all computation operates on a data stack and programs are built by composing named words. It features an image-based development environment, a JIT compiler, and a comprehensive standard library covering web, crypto, and parsing. Its quotation-based higher-order functions make functional patterns natural and concise.&lt;/p&gt;&#xA;&lt;p&gt;Factor&amp;rsquo;s interactive environment lets you inspect and modify a running program, and its standard library is surprisingly broad for a small project. Programming in a stack-based style requires a different way of thinking about code. It is a fun language for exploring concatenative ideas.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/fennel/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/fennel/</guid>
-				<description>&lt;p&gt;Fennel compiles to Lua with no runtime overhead — the output is idiomatic Lua code. It adds destructuring, pattern matching, and a hygienic macro system to Lua&amp;rsquo;s platform. It is popular in the Neovim plugin ecosystem, game development with LÖVE, and anywhere Lua is already embedded. Fennel configuration is used by many Neovim users as an alternative to Lua.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Fennel compiles to Lua with no runtime overhead, the output is idiomatic Lua code. It adds destructuring, pattern matching, and a hygienic macro system to Lua&amp;rsquo;s platform. It is popular in the Neovim plugin ecosystem, game development with LÖVE, and anywhere Lua is already embedded. Fennel configuration is used by many Neovim users as an alternative to Lua.&lt;/p&gt;&#xA;&lt;p&gt;Fennel is popular for configuring Neovim and for games built with LÖVE, since it produces plain Lua that runs anywhere Lua does. You get macros, pattern matching, and a Lisp syntax with no runtime cost. It is a good choice if you like Lisp but need to stay inside the Lua ecosystem.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/forth/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/forth/</guid>
-				<description>&lt;p&gt;Forth is built around a data stack and a return stack — all operations push and pop values. Its self-hosting compiler can be implemented in under 1000 words of machine code, making it popular for bootstrapping systems with minimal resources. OpenFirmware (used in Sun, Apple PowerPC, and OLPC machines) is implemented in Forth, as are many embedded microcontroller environments.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Forth is built around a data stack and a return stack, all operations push and pop values. Its self-hosting compiler can be implemented in under 1000 words of machine code, making it popular for bootstrapping systems with minimal resources. OpenFirmware (used in Sun, Apple PowerPC, and OLPC machines) is implemented in Forth, as are many embedded microcontroller environments.&lt;/p&gt;&#xA;&lt;p&gt;Forth was designed for tiny computers, and it has run on satellites, boot firmware, and microcontrollers. You build programs by defining small words that combine on a stack, so the language grows with your problem. Many programmers write their own Forth to learn how languages work, since a minimal one is surprisingly small.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/fortran/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/fortran/</guid>
-				<description>&lt;p&gt;Fortran (Formula Translation) was the first language to demonstrate that high-level code could match hand-written assembly in performance. It remains in active use for climate models, computational fluid dynamics, quantum chemistry codes, and any domain where numerical performance is paramount. Modern Fortran (2018+) supports coarrays, object-orientation, and interoperability with C.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Fortran (Formula Translation) was the first language to demonstrate that high-level code could match hand-written assembly in performance. It remains in active use for climate models, computational fluid dynamics, quantum chemistry codes, and any domain where numerical performance is paramount. Modern Fortran (2018+) supports coarrays, object-orientation, and interoperability with C.&lt;/p&gt;&#xA;&lt;p&gt;Modern Fortran, standardized as 2018 and 2023, includes array syntax, modules, and coarrays for parallel programming. Decades of numerical libraries such as LAPACK and BLAS were written in it, so scientists continue to use it for weather, physics, and engineering codes. Tooling is improving, with the Fortran Package Manager and the LFortran compiler.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/fsharp/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/fsharp/</guid>
-				<description>&lt;p&gt;F# brings OCaml-style functional programming to the .NET ecosystem. Its algebraic data types, pattern matching, and type inference result in concise, correct code with minimal boilerplate. It is widely used in financial services (Jet.com, Kaggle), scientific computing, and anywhere data transformation pipelines benefit from immutable types.&lt;/p&gt;</description>
+				<description>&lt;p&gt;F# brings OCaml-style functional programming to the .NET ecosystem. Its algebraic data types, pattern matching, and type inference result in concise, correct code with minimal boilerplate. It is widely used in financial services (Jet.com, Kaggle), scientific computing, and anywhere data transformation pipelines benefit from immutable types.&lt;/p&gt;&#xA;&lt;p&gt;F# is part of the .NET SDK and interoperates with C# libraries. It is used in finance, data analysis, and domain modeling, where its type system helps encode business rules. Fable compiles it to JavaScript and other targets. Its community is smaller than C#&amp;rsquo;s, though it is known for producing concise, reliable code.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/gdscript/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/gdscript/</guid>
+				<description>&lt;p&gt;GDScript exists because Godot&amp;rsquo;s designers wanted a language shaped around game development. Indentation-based syntax looks like Python, but the language knows about nodes, signals, and scenes, so attaching a script to a character and reacting to input takes a few lines.&lt;/p&gt;&#xA;&lt;p&gt;Optional type hints enable better autocomplete and some speed-ups, and the editor gives immediate feedback, hot reloading, and a built-in debugger. Many beginners learn programming through it.&lt;/p&gt;&#xA;&lt;p&gt;It only runs inside Godot, so the skills transfer less than general-purpose languages do. Godot also supports C# and C++ for people who prefer them or need more performance. For most 2D games and prototypes, GDScript is the fastest way to get something playable.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/gleam/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/gleam/</guid>
-				<description>&lt;p&gt;Gleam brings static typing to the BEAM VM — the runtime behind Erlang and Elixir — without sacrificing interoperability with the existing ecosystem. Its friendly error messages, algebraic data types, and pattern matching make concurrent, fault-tolerant systems accessible to developers coming from typed languages like Rust or TypeScript.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Gleam brings static typing to the BEAM VM, the runtime behind Erlang and Elixir, without sacrificing interoperability with the existing ecosystem. Its friendly error messages, algebraic data types, and pattern matching make concurrent, fault-tolerant systems accessible to developers coming from typed languages like Rust or TypeScript.&lt;/p&gt;&#xA;&lt;p&gt;Gleam reached version 1.0 in 2024 and compiles to either Erlang or JavaScript, so you can use it on the BEAM or in the browser. The compiler is known for kind, clear error messages, and the language deliberately keeps features small. It is young but growing quickly among people who want types on the BEAM.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/go/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/go/</guid>
-				<description>&lt;p&gt;Go was designed at Google to be fast to compile, easy to read, and excellent at handling concurrency. It powers Docker, Kubernetes, and many cloud-native tools.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Go was designed at Google to be fast to compile, easy to read, and excellent at handling concurrency. It powers Docker, Kubernetes, and many cloud-native tools.&lt;/p&gt;&#xA;&lt;p&gt;Go&amp;rsquo;s standard library covers networking, HTTP, and JSON well enough that many services need few dependencies. Generics arrived in version 1.18, and the tooling for formatting, testing, and profiling is built in. Error handling is verbose by design, which some people dislike. It is a strong choice for backend services, command-line tools, and infrastructure.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/grain/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/grain/</guid>
-				<description>&lt;p&gt;Grain compiles to WebAssembly as a first-class target, making it suitable for browser plugins, serverless functions, and edge computing. Its type system with automatic memory management and immutable-by-default values makes it safe for untrusted execution environments. Grain&amp;rsquo;s syntax draws from ML and Rust, targeting developers who want functional safety in Wasm contexts.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Grain compiles to WebAssembly as a first-class target, making it suitable for browser plugins, serverless functions, and edge computing. Its type system with automatic memory management and immutable-by-default values makes it safe for untrusted execution environments. Grain&amp;rsquo;s syntax draws from ML and Rust, targeting developers who want functional safety in Wasm contexts.&lt;/p&gt;&#xA;&lt;p&gt;Grain targets WebAssembly directly, with an ML-style syntax, type inference, and a standard library written for the Wasm environment. It is a good way to learn how a language can be designed around a specific compile target. The ecosystem is tiny, so treat it as an experiment.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/groovy/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/groovy/</guid>
-				<description>&lt;p&gt;Groovy&amp;rsquo;s seamless Java interoperability and concise syntax made it the language of choice for Gradle build scripts and Jenkins pipeline definitions. Its closure support and dynamic capabilities enable expressive DSLs. The Grails web framework brought Groovy to full-stack web development.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Groovy&amp;rsquo;s seamless Java interoperability and concise syntax made it the language of choice for Gradle build scripts and Jenkins pipeline definitions. Its closure support and dynamic capabilities enable expressive DSLs. The Grails web framework brought Groovy to full-stack web development.&lt;/p&gt;&#xA;&lt;p&gt;Groovy remains common in Jenkins pipelines and older Gradle builds, though Gradle now encourages the Kotlin DSL. The Spock testing framework is a notable highlight of the Groovy ecosystem. It runs on the JVM and can mix with Java code, which makes it useful for scripting in Java shops.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/hack/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/hack/</guid>
-				<description>&lt;p&gt;Hack was developed at Facebook to bring static typing to a PHP codebase with hundreds of millions of lines. It runs on HHVM and adds generics, nullable types, lambdas, and async/await to PHP&amp;rsquo;s model. The gradual type system allows incremental migration of existing PHP code.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Hack was developed at Facebook to bring static typing to a PHP codebase with hundreds of millions of lines. It runs on HHVM and adds generics, nullable types, lambdas, and async/await to PHP&amp;rsquo;s model. The gradual type system allows incremental migration of existing PHP code.&lt;/p&gt;&#xA;&lt;p&gt;Hack is open source, but in practice it is used almost exclusively at Meta, since HHVM dropped support for plain PHP in 2019. It offers features like async functions and a strong type system that PHP developers later saw reflected in PHP 8. Most developers only need to know its history.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/haskell/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/haskell/</guid>
-				<description>&lt;p&gt;Haskell enforces pure functional programming — functions have no side effects unless explicitly typed that way — enabling the compiler to make strong guarantees about code correctness. Its type system, including type classes and higher-kinded types, has influenced languages from Rust to Scala. It is widely used in compilers, formal verification, and quantitative finance.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Haskell enforces pure functional programming, functions have no side effects unless explicitly typed that way, enabling the compiler to make strong guarantees about code correctness. Its type system, including type classes and higher-kinded types, has influenced languages from Rust to Scala. It is widely used in compilers, formal verification, and quantitative finance.&lt;/p&gt;&#xA;&lt;p&gt;Haskell&amp;rsquo;s laziness and purity shape how you design programs, and its type classes and monads give strong abstractions for effects. GHC is a powerful compiler with many extensions, and Cabal and Stack manage projects. It is used at companies such as Meta and in finance, and it has influenced many other languages.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/haxe/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/haxe/</guid>
+				<description>&lt;p&gt;Haxe is a cross-platform language created by Nicolas Cannasse. One program can compile to JavaScript for the browser, C++ for native, JVM bytecode, Python, Lua, and more, with a strong type system and macros that run at compile time.&lt;/p&gt;&#xA;&lt;p&gt;It found its home in games and interactive media. Frameworks like Heaps, OpenFL, and Kha use it, and popular titles such as Dead Cells and Papers, Please were built with it.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/hcl/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/hcl/</guid>
-				<description>&lt;p&gt;HCL is designed to be readable by humans and parseable by machines, striking a balance between JSON&amp;rsquo;s machine-friendliness and YAML&amp;rsquo;s human-friendliness. It is the language of Terraform and Packer, where it describes cloud resources, providers, and modules. Its expression language, functions, and for-loops make it capable of non-trivial infrastructure logic.&lt;/p&gt;</description>
+				<description>&lt;p&gt;HCL is designed to be readable by humans and parseable by machines, striking a balance between JSON&amp;rsquo;s machine-friendliness and YAML&amp;rsquo;s human-friendliness. It is the language of Terraform and Packer, where it describes cloud resources, providers, and modules. Its expression language, functions, and for-loops make it capable of non-trivial infrastructure logic.&lt;/p&gt;&#xA;&lt;p&gt;HCL supports expressions, loops with &lt;code&gt;for_each&lt;/code&gt;, and dynamic blocks, which are enough for most infrastructure descriptions. It is limited as a general language, which is deliberate. If you work with Terraform, OpenTofu, Vault, or Nomad, you will use HCL, and you can generate it from tools like Terragrunt.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/html/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/html/</guid>
+				<description>&lt;p&gt;HTML is the skeleton of every web page. Tim Berners-Lee created it at CERN in the early 1990s, and today it is a living standard maintained by the WHATWG, which browser vendors collaborate on. Elements such as headings, links, forms, and images tell the browser what each part of a document is, and CSS and JavaScript then style and animate them.&lt;/p&gt;&#xA;&lt;p&gt;Writing good HTML is more than closing tags. Semantic elements like &lt;code&gt;nav&lt;/code&gt;, &lt;code&gt;main&lt;/code&gt;, &lt;code&gt;button&lt;/code&gt;, and &lt;code&gt;label&lt;/code&gt; give screen readers, search engines, and browsers built-in behavior you would otherwise have to rebuild with scripts. Many accessibility problems come from using generic &lt;code&gt;div&lt;/code&gt; elements where a proper element exists.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/idris/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/idris/</guid>
-				<description>&lt;p&gt;Idris extends the Curry-Howard correspondence to its logical conclusion — a dependent type system where the distinction between programs and proofs dissolves. You can write a type that says &amp;ldquo;this function returns a sorted list&amp;rdquo; and the compiler will enforce it. Idris 2 is built on Quantitative Type Theory and compiles to native code via Chez Scheme.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Idris extends the Curry-Howard correspondence to its logical conclusion, a dependent type system where the distinction between programs and proofs dissolves. You can write a type that says &amp;ldquo;this function returns a sorted list&amp;rdquo; and the compiler will enforce it. Idris 2 is built on Quantitative Type Theory and compiles to native code via Chez Scheme.&lt;/p&gt;&#xA;&lt;p&gt;Idris 2 uses quantitative type theory to track how often values are used, which opens up resource-safe programming. The book Type-Driven Development with Idris introduced many people to the style. It is mostly a research and teaching language, but a good window into dependent types.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/io/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/io/</guid>
-				<description>&lt;p&gt;Io was designed as a thought experiment in minimalism — the entire language is built from objects that pass messages to each other. There are no classes, only prototypes. Coroutines and actors are built in. Steve Dekorte created Io as an exploration of the smallest syntax that could support a complete programming model, influencing several later languages.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Io was designed as a thought experiment in minimalism, the entire language is built from objects that pass messages to each other. There are no classes, only prototypes. Coroutines and actors are built in. Steve Dekorte created Io as an exploration of the smallest syntax that could support a complete programming model, influencing several later languages.&lt;/p&gt;&#xA;&lt;p&gt;Io is tiny, with a small core and everything expressed as message sends, which makes it a delight to explore. Development has been quiet for years, so it is not suitable for new production work. Bruce Tate&amp;rsquo;s Seven Languages in Seven Weeks introduced it to many readers.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/j/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/j/</guid>
-				<description>&lt;p&gt;J is Kenneth Iverson&amp;rsquo;s redesign of APL using ASCII characters instead of special symbols. Like APL, it operates natively on arrays — a single expression can process an entire dataset. Tacit (point-free) programming style allows composing verbs without naming arguments. J is used in quantitative finance and mathematical research where dense, exact notation matters.&lt;/p&gt;</description>
+				<description>&lt;p&gt;J is Kenneth Iverson&amp;rsquo;s redesign of APL using ASCII characters instead of special symbols. Like APL, it operates natively on arrays, a single expression can process an entire dataset. Tacit (point-free) programming style allows composing verbs without naming arguments. J is used in quantitative finance and mathematical research where dense, exact notation matters.&lt;/p&gt;&#xA;&lt;p&gt;J is extremely terse, and programs are often a handful of characters, which makes them hard for newcomers to read. The implementation is free and open source under the GPL. It rewards people who want to think in terms of whole-array operations and tacit programming.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/janet/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/janet/</guid>
-				<description>&lt;p&gt;Janet is a Lisp that compiles to bytecode and is easy to embed in C applications. Its persistent data structures, coroutines, and macro system make it expressive for scripting and configuration. The entire runtime fits in a few hundred KB, making it suitable for resource-constrained environments. It is used as the build system DSL for jpm (Janet&amp;rsquo;s package manager).&lt;/p&gt;</description>
+				<description>&lt;p&gt;Janet is a Lisp that compiles to bytecode and is easy to embed in C applications. Its persistent data structures, coroutines, and macro system make it expressive for scripting and configuration. The entire runtime fits in a few hundred KB, making it suitable for resource-constrained environments. It is used as the build system DSL for jpm (Janet&amp;rsquo;s package manager).&lt;/p&gt;&#xA;&lt;p&gt;Janet includes parsing expression grammars in its core library, which makes writing small parsers easy, and it can be embedded in a C program with a single file. The community has produced good learning material, including the book Janet for Mortals. It suits people who like small, hackable languages.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/java/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/java/</guid>
-				<description>&lt;p&gt;Java&amp;rsquo;s JVM compiles once and runs anywhere, making it the backbone of enterprise software, Android apps, and distributed systems like Hadoop and Kafka. Its strong typing, mature ecosystem, and vast library of frameworks (Spring, Jakarta EE) keep it one of the most deployed languages in the world.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Java&amp;rsquo;s JVM compiles once and runs anywhere, making it the backbone of enterprise software, Android apps, and distributed systems like Hadoop and Kafka. Its strong typing, mature ecosystem, and vast library of frameworks (Spring, Jakarta EE) keep it one of the most deployed languages in the world.&lt;/p&gt;&#xA;&lt;p&gt;Recent versions added records, sealed classes, pattern matching, and virtual threads, which modernized the language considerably. The JVM ecosystem includes Spring, Gradle, Maven, and an enormous library catalog. Long-term support releases such as Java 21 are common in enterprises. It remains one of the most employable languages.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/javascript/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/javascript/</guid>
-				<description>&lt;p&gt;JavaScript is the only language that runs natively in web browsers, making it the universal language of the web. With Node.js it also powers backends, CLIs, and desktop apps.&lt;/p&gt;</description>
+				<description>&lt;p&gt;JavaScript is the only language that runs natively in web browsers, making it the universal language of the web. With Node.js it also powers backends, CLIs, and desktop apps.&lt;/p&gt;&#xA;&lt;p&gt;JavaScript evolves through yearly ECMAScript releases, and the tooling around it, such as bundlers, linters, and runtimes like Node.js, Deno, and Bun, changes quickly. TypeScript adds static types that most professional projects now use. Learn the language itself well, including closures, promises, and modules, before chasing frameworks.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/julia/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/julia/</guid>
-				<description>&lt;p&gt;Julia uses LLVM-based JIT compilation to achieve performance competitive with C for numerical workloads, while retaining Python-like syntax and interactivity. Multiple dispatch is a first-class language feature rather than an afterthought. It is widely adopted in computational biology, climate modelling, quantum computing research, and high-performance numerical simulation.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Julia uses LLVM-based JIT compilation to achieve performance competitive with C for numerical workloads, while retaining Python-like syntax and interactivity. Multiple dispatch is a first-class language feature rather than an afterthought. It is widely adopted in computational biology, climate modelling, quantum computing research, and high-performance numerical simulation.&lt;/p&gt;&#xA;&lt;p&gt;Julia solves the &amp;ldquo;two language problem&amp;rdquo; by allowing scientists to prototype and run production-speed code in the same language. Its multiple dispatch makes generic numerical libraries natural, and notebooks like Pluto are popular. Startup latency has improved but is still noticeable, and the ecosystem is smaller than Python&amp;rsquo;s.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/koka/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/koka/</guid>
-				<description>&lt;p&gt;Koka&amp;rsquo;s type system tracks all side effects — exceptions, state, I/O, concurrency — as first-class row-typed effect labels. Algebraic effect handlers provide a structured way to implement custom control flow, coroutines, and exception systems. Koka pioneered Reuse Analysis, a compile-time technique for in-place mutation of functional data structures that Lean 4 and other languages have adopted.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Koka&amp;rsquo;s type system tracks all side effects, exceptions, state, I/O, concurrency, as first-class row-typed effect labels. Algebraic effect handlers provide a structured way to implement custom control flow, coroutines, and exception systems. Koka pioneered Reuse Analysis, a compile-time technique for in-place mutation of functional data structures that Lean 4 and other languages have adopted.&lt;/p&gt;&#xA;&lt;p&gt;Koka is a research language from Microsoft Research, led by Daan Leijen. It is a good place to see algebraic effects and handlers in a practical form, an idea that has influenced work in other languages. It is not aimed at production use.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/kotlin/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/kotlin/</guid>
-				<description>&lt;p&gt;Kotlin is fully interoperable with Java but eliminates much of its boilerplate — data classes, extension functions, null safety, and coroutines are all first-class. Google made it the preferred language for Android in 2019. Kotlin Multiplatform now allows sharing business logic across Android, iOS, and the web from a single codebase.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Kotlin is fully interoperable with Java but eliminates much of its boilerplate, data classes, extension functions, null safety, and coroutines are all first-class. Google made it the preferred language for Android in 2019. Kotlin Multiplatform now allows sharing business logic across Android, iOS, and the web from a single codebase.&lt;/p&gt;&#xA;&lt;p&gt;Google made Kotlin the preferred language for Android, and Kotlin Multiplatform lets teams share code across Android, iOS, desktop, and server. Coroutines provide structured concurrency, and Ktor and Spring both support it well. Gradle build scripts can also be written in Kotlin. It is a pleasant, pragmatic language.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/latex/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/latex/</guid>
+				<description>&lt;p&gt;LaTeX lets you write a document as plain text with commands, and it produces beautifully typeset output, especially for mathematics. Leslie Lamport built it on Donald Knuth&amp;rsquo;s TeX in the 1980s, and it remains the norm for academic papers in computer science, physics, and mathematics, along with theses and technical books.&lt;/p&gt;&#xA;&lt;p&gt;Because sources are text, they work with Git, and bibliographies, cross-references, and tables of contents are generated automatically. Overleaf offers a browser-based editor with collaboration, which removed most of the installation hassle.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/lean/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/lean/</guid>
-				<description>&lt;p&gt;Lean 4 is both a proof assistant and a full-featured functional programming language with dependent types. The Mathlib library contains tens of thousands of formalised mathematical results. Projects like the Liquid Tensor Experiment demonstrated that professional mathematicians can use Lean to formalise cutting-edge research, driving significant growth in its community.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Lean 4 is both a proof assistant and a full-featured functional programming language with dependent types. The Mathlib library contains tens of thousands of formalised mathematical results. Projects like the Liquid Tensor Experiment demonstrated that professional mathematicians can use Lean to formalise cutting-edge research, driving significant growth in its community.&lt;/p&gt;&#xA;&lt;p&gt;Lean has a vibrant community of mathematicians who build Mathlib, a huge library of formalized mathematics, and it is also used for verifying software and in AI research on automated theorem proving. The Lean FRO, a nonprofit, supports its development. You can program in it as well as prove theorems.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/lobster/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/lobster/</guid>
-				<description>&lt;p&gt;Lobster combines a Python-like syntax with a sophisticated static type system that infers types flow-sensitively and tracks object lifetimes without a garbage collector. It compiles to C++ or WASM for deployment and is designed as a safe scripting layer for games. Its coroutine support and vector operations make it expressive for game AI and procedural generation.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Lobster combines a Python-like syntax with a sophisticated static type system that infers types flow-sensitively and tracks object lifetimes without a garbage collector. It compiles to C++ or WASM for deployment and is designed as a safe scripting layer for games. Its coroutine support and vector operations make it expressive for game AI and procedural generation.&lt;/p&gt;&#xA;&lt;p&gt;Lobster was created by Wouter van Oortmerssen, who also made FlatBuffers, and it is designed for game programming. Its compile-time memory management avoids both a garbage collector and manual freeing. The community is tiny, and the language is best seen as an interesting experiment.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/lua/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/lua/</guid>
-				<description>&lt;p&gt;Lua was designed to be small, fast, and easy to embed in larger applications. It powers game scripting in engines like Corona, Defold, and Roblox, configuration in tools like Neovim and Redis, and plugin systems in dozens of applications. LuaJIT&amp;rsquo;s tracing compiler makes it one of the fastest dynamic languages available.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Lua was designed to be small, fast, and easy to embed in larger applications. It powers game scripting in engines like Corona, Defold, and Roblox, configuration in tools like Neovim and Redis, and plugin systems in dozens of applications. LuaJIT&amp;rsquo;s tracing compiler makes it one of the fastest dynamic languages available.&lt;/p&gt;&#xA;&lt;p&gt;Lua is easy to embed, with a small standard library and a clean C API, which is why it appears in games, network software, and editors. LuaJIT is extremely fast, and Roblox uses its own variant called Luau. Arrays start at index one, a detail that surprises newcomers. It is a good scripting layer for your own applications.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/matlab/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/matlab/</guid>
-				<description>&lt;p&gt;MATLAB combines a matrix-centric language with a rich toolbox ecosystem covering signal processing, control systems, machine learning, and image processing. It is deeply embedded in academia and engineering workflows at aerospace, automotive, and electronics companies worldwide. GNU Octave provides a largely compatible open-source alternative.&lt;/p&gt;</description>
+				<description>&lt;p&gt;MATLAB combines a matrix-centric language with a rich toolbox ecosystem covering signal processing, control systems, machine learning, and image processing. It is deeply embedded in academia and engineering workflows at aerospace, automotive, and electronics companies worldwide. GNU Octave provides a largely compatible open-source alternative.&lt;/p&gt;&#xA;&lt;p&gt;MATLAB remains common in engineering education and industries such as aerospace and automotive, with Simulink for modeling systems. It is proprietary and expensive outside academia, and many users are moving to Python with NumPy and SciPy or to free alternatives like Octave. Its integrated environment is still polished.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/mercury/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/mercury/</guid>
-				<description>&lt;p&gt;Mercury combines Prolog&amp;rsquo;s logic programming model with a strict static type system, determinism annotations, and compilation to efficient native code. The mode system tracks whether variables are inputs or outputs, eliminating the non-determinism pitfalls of Prolog. It is used in research and in the Aditi deductive database system.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Mercury combines Prolog&amp;rsquo;s logic programming model with a strict static type system, determinism annotations, and compilation to efficient native code. The mode system tracks whether variables are inputs or outputs, eliminating the non-determinism pitfalls of Prolog. It is used in research and in the Aditi deductive database system.&lt;/p&gt;&#xA;&lt;p&gt;Mercury&amp;rsquo;s compiler uses mode and determinism analysis to generate fast code from declarative programs. It powers the Prince document formatter. The language is stable and well documented but has a small community, so it is mostly of interest to people curious about logic programming with static types.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/modula2/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/modula2/</guid>
-				<description>&lt;p&gt;Modula-2 was designed by Niklaus Wirth as a systems programming language addressing Pascal&amp;rsquo;s limitations. Its module system — separate interface and implementation units with explicit imports — directly influenced the module systems of Ada, Oberon, and indirectly Java packages and C++ namespaces. It was used to write operating systems and embedded software in the 1980s.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Modula-2 was designed by Niklaus Wirth as a systems programming language addressing Pascal&amp;rsquo;s limitations. Its module system, separate interface and implementation units with explicit imports, directly influenced the module systems of Ada, Oberon, and indirectly Java packages and C++ namespaces. It was used to write operating systems and embedded software in the 1980s.&lt;/p&gt;&#xA;&lt;p&gt;Modula-2 introduced modules to the Pascal family and influenced later languages such as Ada and Oberon. GNU Modula-2 was added to GCC, so you can still compile it with a mainstream toolchain. It is mostly studied for its historical importance.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/mojo/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/mojo/</guid>
-				<description>&lt;p&gt;Mojo is designed to be a superset of Python that can compile to hardware-specific code via MLIR, achieving performance competitive with C++ and CUDA while retaining Python syntax. It targets AI and machine learning engineers who want GPU-level performance without leaving the Python ecosystem. Developed by the team behind LLVM and Swift.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Mojo is designed to be a superset of Python that can compile to hardware-specific code via MLIR, achieving performance competitive with C++ and CUDA while retaining Python syntax. It targets AI and machine learning engineers who want GPU-level performance without leaving the Python ecosystem. Developed by the team behind LLVM and Swift.&lt;/p&gt;&#xA;&lt;p&gt;Mojo comes from Modular, led by Chris Lattner, who also created Swift and LLVM. The goal is Python-like code that runs on CPUs and GPUs with systems-level speed, and parts of the standard library have been open sourced. It is young and changing, so check its status before relying on it for production work.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/nim/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/nim/</guid>
-				<description>&lt;p&gt;Nim compiles to C, C++, or JavaScript and produces binaries competitive with hand-written C. Its macro system enables compile-time code generation without preprocessor hacks. Nim occupies a sweet spot between the expressiveness of Python and the performance of C, making it appealing for systems tooling, game development, and embedded scripting.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Nim compiles to C, C++, or JavaScript and produces binaries competitive with hand-written C. Its macro system enables compile-time code generation without preprocessor hacks. Nim occupies a sweet spot between the expressiveness of Python and the performance of C, making it appealing for systems tooling, game development, and embedded scripting.&lt;/p&gt;&#xA;&lt;p&gt;Nim offers a range of memory management strategies, including ARC and ORC, and its macros can reshape code at compile time. It can produce small, fast executables and interoperate with C libraries easily. The community is modest, which means fewer libraries than larger ecosystems.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/nix/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/nix/</guid>
-				<description>&lt;p&gt;The Nix language is a lazily-evaluated, purely functional expression language used to describe packages, their dependencies, and system configurations. Everything in Nix is an expression that evaluates to a derivation — a precise, reproducible build specification. NixOS uses it to describe an entire Linux system, enabling atomic upgrades and rollbacks.&lt;/p&gt;</description>
+				<description>&lt;p&gt;The Nix language is a lazily-evaluated, purely functional expression language used to describe packages, their dependencies, and system configurations. Everything in Nix is an expression that evaluates to a derivation, a precise, reproducible build specification. NixOS uses it to describe an entire Linux system, enabling atomic upgrades and rollbacks.&lt;/p&gt;&#xA;&lt;p&gt;Nix expressions describe packages and system configurations, and the language is the reason many people struggle at first, since errors can be hard to trace. Flakes add a more standard way to pin and share configurations. If you use the Nix package manager or NixOS, you will eventually read and write it.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/objective-c/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/objective-c/</guid>
-				<description>&lt;p&gt;Objective-C was the dominant language for Apple platform development for over 30 years. Its dynamic message-passing runtime powers Cocoa and UIKit, and a vast body of iOS and macOS libraries are still written in it. Apple introduced Swift in 2014 as its successor, but Objective-C codebases remain widespread and the two languages interoperate seamlessly.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Objective-C was the dominant language for Apple platform development for over 30 years. Its dynamic message-passing runtime powers Cocoa and UIKit, and a vast body of iOS and macOS libraries are still written in it. Apple introduced Swift in 2014 as its successor, but Objective-C codebases remain widespread and the two languages interoperate seamlessly.&lt;/p&gt;&#xA;&lt;p&gt;New Apple development has moved to Swift, but Objective-C remains in a large amount of existing code and in some low-level frameworks. Automatic reference counting removed most manual memory management. You may need it to maintain older iOS and macOS apps or to read the history of Apple&amp;rsquo;s APIs.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/ocaml/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/ocaml/</guid>
-				<description>&lt;p&gt;OCaml&amp;rsquo;s Hindley-Milner type system catches entire classes of bugs at compile time while its module system enables large-scale software architecture. It was the language of choice at Jane Street (financial trading) and inspired Rust&amp;rsquo;s ownership model. The Reason/ReScript dialects bring OCaml&amp;rsquo;s type system to JavaScript development.&lt;/p&gt;</description>
+				<description>&lt;p&gt;OCaml&amp;rsquo;s Hindley-Milner type system catches entire classes of bugs at compile time while its module system enables large-scale software architecture. It was the language of choice at Jane Street (financial trading) and inspired Rust&amp;rsquo;s ownership model. The Reason/ReScript dialects bring OCaml&amp;rsquo;s type system to JavaScript development.&lt;/p&gt;&#xA;&lt;p&gt;OCaml 5 added multicore support and effect handlers, and the Dune build system and opam package manager have modernized its tooling. Jane Street uses it extensively, and the Rocq prover and many compilers are written in it. It offers an excellent balance between functional purity and practicality.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/odin/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/odin/</guid>
-				<description>&lt;p&gt;Odin was designed with game development and systems programming in mind — explicit allocators, context-based memory management, and a clear, readable syntax without C&amp;rsquo;s historical baggage. It compiles via LLVM and supports multiple calling conventions for C interop. The Odin compiler itself, a game engine, and several tools are written in Odin.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Odin was designed with game development and systems programming in mind, explicit allocators, context-based memory management, and a clear, readable syntax without C&amp;rsquo;s historical baggage. It compiles via LLVM and supports multiple calling conventions for C interop. The Odin compiler itself, a game engine, and several tools are written in Odin.&lt;/p&gt;&#xA;&lt;p&gt;Odin has built-in support for data-oriented design, such as array programming and structure-of-arrays layouts, and has no hidden control flow. JangaFX uses it in commercial tools. It is a small but active language for people who find C too limiting and Rust too complex for their taste.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/pascal/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/pascal/</guid>
-				<description>&lt;p&gt;Pascal was designed by Niklaus Wirth as a clean, teachable language that enforced structured programming. It was the dominant language in computer science education through the 1980s and early 1990s. Free Pascal and Lazarus keep it alive as a cross-platform compiled language; Delphi (Object Pascal) is Pascal&amp;rsquo;s commercial descendant still in active use.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Pascal was designed by Niklaus Wirth as a clean, teachable language that enforced structured programming. It was the dominant language in computer science education through the 1980s and early 1990s. Free Pascal and Lazarus keep it alive as a cross-platform compiled language; Delphi (Object Pascal) is Pascal&amp;rsquo;s commercial descendant still in active use.&lt;/p&gt;&#xA;&lt;p&gt;Free Pascal and the Lazarus IDE keep the language alive for desktop applications, and Delphi continues to serve commercial users. Many older programmers learned structured programming in it. It is rarely chosen for new web or backend work today.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/perl/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/perl/</guid>
-				<description>&lt;p&gt;Perl&amp;rsquo;s &amp;ldquo;there&amp;rsquo;s more than one way to do it&amp;rdquo; philosophy and unmatched regular expression integration made it the dominant glue language of the early web. It remains heavily used in bioinformatics (BioPerl), legacy systems administration, and anywhere dense text transformation is required. CPAN, Perl&amp;rsquo;s package repository, contains over 200,000 modules.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Perl&amp;rsquo;s &amp;ldquo;there&amp;rsquo;s more than one way to do it&amp;rdquo; philosophy and unmatched regular expression integration made it the dominant glue language of the early web. It remains heavily used in bioinformatics (BioPerl), legacy systems administration, and anywhere dense text transformation is required. CPAN, Perl&amp;rsquo;s package repository, contains over 200,000 modules.&lt;/p&gt;&#xA;&lt;p&gt;Perl 5 is still maintained and used for system administration, text processing, and bioinformatics, with CPAN offering a huge library of modules. Newer projects usually choose Python or Go. Perl&amp;rsquo;s strong regular expression support remains a standard others copy.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/php/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/php/</guid>
-				<description>&lt;p&gt;PHP runs on the majority of web servers and is the foundation of WordPress, Drupal, and many CMSes. Modern PHP (8.x) has a mature type system, JIT compilation, and a thriving ecosystem via Composer.&lt;/p&gt;</description>
+				<description>&lt;p&gt;PHP runs on the majority of web servers and is the foundation of WordPress, Drupal, and many CMSes. Modern PHP (8.x) has a mature type system, JIT compilation, and a thriving ecosystem via Composer.&lt;/p&gt;&#xA;&lt;p&gt;PHP 8 added attributes, enums, readonly properties, and a JIT compiler, and modern frameworks like Laravel and Symfony encourage clean architecture. Composer manages packages. Its reputation lags behind its current quality, and it still runs a large share of the web, from WordPress to custom applications.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/pony/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/pony/</guid>
-				<description>&lt;p&gt;Pony&amp;rsquo;s reference capability system encodes aliasing and mutability at the type level, making data races and deadlocks impossible by construction — not just unlikely, but unrepresentable. Its actor model uses work-stealing for efficient concurrency without locks. Pony compiles to native code via LLVM and is used in research into safe high-performance concurrent systems.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Pony&amp;rsquo;s reference capability system encodes aliasing and mutability at the type level, making data races and deadlocks impossible by construction, not just unlikely, but unrepresentable. Its actor model uses work-stealing for efficient concurrency without locks. Pony compiles to native code via LLVM and is used in research into safe high-performance concurrent systems.&lt;/p&gt;&#xA;&lt;p&gt;Pony&amp;rsquo;s reference capabilities can express safe sharing between actors, and the runtime uses garbage collection per actor without stopping the world. It was used for high-performance streaming systems. The community is small and the language is still evolving.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/powershell/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/powershell/</guid>
-				<description>&lt;p&gt;PowerShell treats everything as a .NET object — pipelines pass structured objects rather than plain text, making complex system administration tasks concise and composable. PowerShell Core 6+ is fully cross-platform. It is the primary automation language for Azure, Active Directory, and Windows infrastructure management.&lt;/p&gt;</description>
+				<description>&lt;p&gt;PowerShell treats everything as a .NET object, pipelines pass structured objects rather than plain text, making complex system administration tasks concise and composable. PowerShell Core 6+ is fully cross-platform. It is the primary automation language for Azure, Active Directory, and Windows infrastructure management.&lt;/p&gt;&#xA;&lt;p&gt;PowerShell 7 is open source and cross-platform, so you can use it on Linux and macOS as well as Windows. It is the standard for Windows administration and Azure automation, and its object pipeline avoids much of the text parsing that shell scripts need. It is verbose, which makes scripts self-explanatory.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/prolog/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/prolog/</guid>
-				<description>&lt;p&gt;Prolog executes by unifying terms and performing depth-first search with backtracking — the runtime figures out &lt;em&gt;how&lt;/em&gt; to satisfy a query from a set of declared facts and rules. It was central to the Japanese Fifth Generation Computer project and is still used in natural language processing, theorem proving, and expert systems.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Prolog executes by unifying terms and performing depth-first search with backtracking, the runtime figures out &lt;em&gt;how&lt;/em&gt; to satisfy a query from a set of declared facts and rules. It was central to the Japanese Fifth Generation Computer project and is still used in natural language processing, theorem proving, and expert systems.&lt;/p&gt;&#xA;&lt;p&gt;SWI-Prolog is the most widely used free implementation, with good libraries and tooling. Prolog is used for constraint solving, natural language parsing, and teaching logic programming. Its way of thinking is different, and mastering cuts and performance takes practice.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/purescript/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/purescript/</guid>
-				<description>&lt;p&gt;PureScript brings Haskell&amp;rsquo;s type system to JavaScript compilation — row polymorphism, type classes, higher-kinded types, and strict evaluation. Unlike Elm it makes no simplifying concessions, giving developers the full power of a Haskell-like type system for frontend code. It is used in production at SlamData, Awake Security, and other companies valuing correctness.&lt;/p&gt;</description>
+				<description>&lt;p&gt;PureScript brings Haskell&amp;rsquo;s type system to JavaScript compilation, row polymorphism, type classes, higher-kinded types, and strict evaluation. Unlike Elm it makes no simplifying concessions, giving developers the full power of a Haskell-like type system for frontend code. It is used in production at SlamData, Awake Security, and other companies valuing correctness.&lt;/p&gt;&#xA;&lt;p&gt;PureScript has a thoughtful ecosystem with libraries like Halogen for UIs, and Spago for project management. It generates clean JavaScript and can run on Node.js and the browser. TypeScript&amp;rsquo;s improvements have drawn many developers away, but it remains attractive for those who want strong functional typing.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/python/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/python/</guid>
-				<description>&lt;p&gt;Python&amp;rsquo;s readable syntax and vast standard library make it the go-to language for data science, machine learning, scripting, and web backends. It consistently ranks as the world&amp;rsquo;s most popular language.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Python&amp;rsquo;s readable syntax and vast standard library make it the go-to language for data science, machine learning, scripting, and web backends. It consistently ranks as the world&amp;rsquo;s most popular language.&lt;/p&gt;&#xA;&lt;p&gt;Recent versions have added better error messages, faster execution, and an optional free-threaded build that removes the global interpreter lock. Type hints are widely used, and tools like uv and Ruff have modernized project management. Python is a first choice for AI and data work and a friendly first language.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/r/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/r/</guid>
-				<description>&lt;p&gt;R was built by statisticians for statistics and remains the dominant language in academia, biostatistics, and quantitative research. The tidyverse ecosystem (ggplot2, dplyr, tidyr) provides a coherent, expressive grammar for data manipulation and visualisation. R Shiny enables interactive web-based dashboards from pure R code.&lt;/p&gt;</description>
+				<description>&lt;p&gt;R was built by statisticians for statistics and remains the dominant language in academia, biostatistics, and quantitative research. The tidyverse ecosystem (ggplot2, dplyr, tidyr) provides a coherent, expressive grammar for data manipulation and visualisation. R Shiny enables interactive web-based dashboards from pure R code.&lt;/p&gt;&#xA;&lt;p&gt;R is strong in visualization with ggplot2, interactive apps with Shiny, and genomics through Bioconductor. Posit, formerly RStudio, supports much of the ecosystem. Python competes for many data tasks, but R&amp;rsquo;s statistical packages and community in academia keep it valuable.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/racket/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/racket/</guid>
-				<description>&lt;p&gt;Racket&amp;rsquo;s defining feature is its language tower — you can define new languages with custom syntax and semantics within the same ecosystem, using &lt;code&gt;#lang&lt;/code&gt; directives. It is the platform behind &lt;em&gt;How to Design Programs&lt;/em&gt;, one of the most influential programming curricula. Typed Racket adds a gradual type system, and it is widely used in programming language research.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Racket&amp;rsquo;s defining feature is its language tower, you can define new languages with custom syntax and semantics within the same ecosystem, using &lt;code&gt;#lang&lt;/code&gt; directives. It is the platform behind &lt;em&gt;How to Design Programs&lt;/em&gt;, one of the most influential programming curricula. Typed Racket adds a gradual type system, and it is widely used in programming language research.&lt;/p&gt;&#xA;&lt;p&gt;Racket is widely used for teaching, thanks to the book How to Design Programs and the DrRacket environment. Its language-oriented programming lets you build languages for specific tasks. The implementation now runs on Chez Scheme, which improved performance.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/raku/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/raku/</guid>
+				<description>&lt;p&gt;Raku began in 2000 as the redesign of Perl and took fifteen years to ship as Perl 6. In 2019 it was renamed to Raku to make clear that it is a separate language. It keeps Perl&amp;rsquo;s love of expressive text processing and adds a modern feature set, including gradual typing, junctions, lazy lists, and first-class grammars for parsing.&lt;/p&gt;&#xA;&lt;p&gt;Grammars are a standout: you write a parser as a declarative set of rules inside the language, which makes it unusually good at tasks like parsing log formats or DSLs. Its Unicode handling is among the best of any language.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/rebol/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/rebol/</guid>
-				<description>&lt;p&gt;Rebol&amp;rsquo;s central concept is that code is data and data is code — its flexible value types and lack of reserved words allow defining domain-specific dialects within the same parser. Red, an open-source successor, adds native compilation and a GUI toolkit. Carl Sassenrath designed Rebol after working on the Amiga OS; its ideas influenced several modern DSL-oriented languages.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Rebol&amp;rsquo;s central concept is that code is data and data is code, its flexible value types and lack of reserved words allow defining domain-specific dialects within the same parser. Red, an open-source successor, adds native compilation and a GUI toolkit. Carl Sassenrath designed Rebol after working on the Amiga OS; its ideas influenced several modern DSL-oriented languages.&lt;/p&gt;&#xA;&lt;p&gt;Rebol is rarely used today, though its ideas live on in the Red language and in the way some people think about data formats. The interpreter is open source. It is mostly a curiosity for people interested in language design.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/rescript/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/rescript/</guid>
-				<description>&lt;p&gt;ReScript combines OCaml&amp;rsquo;s sound type system with a JavaScript-friendly syntax, producing readable and performant JavaScript output. Its type inference is fast and complete — zero &lt;code&gt;any&lt;/code&gt;, zero runtime type errors. It has first-class React bindings and is used by teams at Meta and in the broader OCaml/Reason community.&lt;/p&gt;</description>
+				<description>&lt;p&gt;ReScript combines OCaml&amp;rsquo;s sound type system with a JavaScript-friendly syntax, producing readable and performant JavaScript output. Its type inference is fast and complete, zero &lt;code&gt;any&lt;/code&gt;, zero runtime type errors. It has first-class React bindings and is used by teams at Meta and in the broader OCaml/Reason community.&lt;/p&gt;&#xA;&lt;p&gt;ReScript evolved from ReasonML and focuses on compiling quickly to clean JavaScript. It has bindings for React and a typed approach to interoperability with JavaScript. Its community is small but dedicated, and it appeals to those who want OCaml&amp;rsquo;s soundness without leaving the JS ecosystem.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/rexx/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/rexx/</guid>
-				<description>&lt;p&gt;REXX (Restructured Extended Executor) was designed with readability as its primary goal — it reads like pseudocode. It remains the native scripting language for IBM z/OS mainframes and is used for automating JCL, TSO/ISPF interfaces, and batch processing. NetRexx compiles REXX to the JVM; Open Object REXX adds OOP capabilities.&lt;/p&gt;</description>
+				<description>&lt;p&gt;REXX (Restructured Extended Executor) was designed with readability as its primary goal, it reads like pseudocode. It remains the native scripting language for IBM z/OS mainframes and is used for automating JCL, TSO/ISPF interfaces, and batch processing. NetRexx compiles REXX to the JVM; Open Object REXX adds OOP capabilities.&lt;/p&gt;&#xA;&lt;p&gt;Rexx is still used on IBM mainframes for scripting, and open-source interpreters like Regina run on many platforms. Its simple syntax is easy to read. Most users encounter it in z/OS shops rather than elsewhere.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/roc/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/roc/</guid>
-				<description>&lt;p&gt;Roc is designed to be fast, friendly, and correct — no null values, no runtime exceptions, and a type system that catches errors before they reach production. It uses algebraic effects for managing side effects and compiles via LLVM to native code. Roc&amp;rsquo;s platform model cleanly separates pure logic from effect-ful platform code, making business logic fully portable.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Roc is designed to be fast, friendly, and correct, no null values, no runtime exceptions, and a type system that catches errors before they reach production. It uses algebraic effects for managing side effects and compiles via LLVM to native code. Roc&amp;rsquo;s platform model cleanly separates pure logic from effect-ful platform code, making business logic fully portable.&lt;/p&gt;&#xA;&lt;p&gt;Roc is in active development and has not yet reached a stable release. It separates the language from &amp;ldquo;platforms&amp;rdquo; that define how a program interacts with the outside world. Richard Feldman leads it, and the design is worth watching if you like Elm.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/ruby/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/ruby/</guid>
-				<description>&lt;p&gt;Ruby&amp;rsquo;s clean syntax and powerful metaprogramming capabilities made it the language that popularised convention-over-configuration with Ruby on Rails. It remains widely used for web applications, developer tooling, and automation scripts. The YJIT compiler introduced in Ruby 3.1 significantly improved runtime performance.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Ruby&amp;rsquo;s clean syntax and powerful metaprogramming capabilities made it the language that popularised convention-over-configuration with Ruby on Rails. It remains widely used for web applications, developer tooling, and automation scripts. The YJIT compiler introduced in Ruby 3.1 significantly improved runtime performance.&lt;/p&gt;&#xA;&lt;p&gt;Ruby 3 improved performance with the YJIT compiler, and type checkers like Sorbet and RBS support gradual typing. Rails remains the main reason many people learn it, and the community values readable code and developer happiness. Its job market is smaller than before but stable.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/rust/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/rust/</guid>
-				<description>&lt;p&gt;Rust&amp;rsquo;s ownership model guarantees memory safety at compile time — no null pointers, no data races, no garbage collector. It&amp;rsquo;s the language behind many modern CLI tools, WebAssembly runtimes, and systems software.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Rust&amp;rsquo;s ownership model guarantees memory safety at compile time, no null pointers, no data races, no garbage collector. It&amp;rsquo;s the language behind many modern CLI tools, WebAssembly runtimes, and systems software.&lt;/p&gt;&#xA;&lt;p&gt;Rust is now used in the Linux kernel, Android, Windows, and many cloud services. It has a steep learning curve because of ownership, and compile times can be long, but the tooling with Cargo, Clippy, and rust-analyzer is excellent. It is a strong choice for systems, command-line tools, and WebAssembly.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/sas/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/sas/</guid>
-				<description>&lt;p&gt;SAS combines a procedural programming language with integrated statistical procedures for data management and analysis. It holds a dominant position in pharmaceutical clinical trials, banking risk analysis, and government statistics — sectors where regulatory requirements mandate validated, reproducible analysis environments. The SAS data step and PROC SQL remain foundational for millions of analysts.&lt;/p&gt;</description>
+				<description>&lt;p&gt;SAS combines a procedural programming language with integrated statistical procedures for data management and analysis. It holds a dominant position in pharmaceutical clinical trials, banking risk analysis, and government statistics, sectors where regulatory requirements mandate validated, reproducible analysis environments. The SAS data step and PROC SQL remain foundational for millions of analysts.&lt;/p&gt;&#xA;&lt;p&gt;SAS has deep roots in clinical trials and regulated industries, where validated software is required. It is proprietary and expensive, and many organizations are adding R and Python to their stack. Knowing it helps if you work in pharma, insurance, or government analytics.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/scala/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/scala/</guid>
-				<description>&lt;p&gt;Scala unifies object-oriented and functional programming on the JVM, with a powerful type system and expressive syntax. It became the dominant language for big data pipelines through Apache Spark and is used in high-throughput backend services at Twitter, LinkedIn, and Databricks. Scala 3 introduced significant improvements to the type system and syntax clarity.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Scala unifies object-oriented and functional programming on the JVM, with a powerful type system and expressive syntax. It became the dominant language for big data pipelines through Apache Spark and is used in high-throughput backend services at Twitter, LinkedIn, and Databricks. Scala 3 introduced significant improvements to the type system and syntax clarity.&lt;/p&gt;&#xA;&lt;p&gt;Scala 3 simplified the language with clearer syntax for common features, and Scala CLI makes scripting easier. It is used for data processing with Apache Spark and for backend services with libraries like Cats and ZIO. Compile times and a split community are known drawbacks.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/scheme/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/scheme/</guid>
-				<description>&lt;p&gt;Scheme distilled Lisp to a minimal core — first-class functions, proper tail calls, hygienic macros, and continuations — without sacrificing power. It is the language of &lt;em&gt;Structure and Interpretation of Computer Programs&lt;/em&gt; (SICP), one of the most influential programming textbooks. R7RS is the current standard; implementations include Guile, Chez Scheme, and MIT Scheme.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Scheme distilled Lisp to a minimal core, first-class functions, proper tail calls, hygienic macros, and continuations, without sacrificing power. It is the language of &lt;em&gt;Structure and Interpretation of Computer Programs&lt;/em&gt; (SICP), one of the most influential programming textbooks. R7RS is the current standard; implementations include Guile, Chez Scheme, and MIT Scheme.&lt;/p&gt;&#xA;&lt;p&gt;Standard versions such as R7RS define a small core, and implementations like Guile, Chicken, and Racket extend it. Scheme is best known as the language of SICP. Its minimalism makes it a good vehicle for learning how programming languages work.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/scratch/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/scratch/</guid>
+				<description>&lt;p&gt;In Scratch, you build programs by snapping together colored blocks that represent events, loops, and conditions, so syntax errors cannot happen. Characters called sprites move around a stage, respond to keys, and play sounds, which means a first project can be a small game within the hour.&lt;/p&gt;&#xA;&lt;p&gt;Millions of young learners have used it, and its online community lets them share and remix each other&amp;rsquo;s work. Many programmers cite it as their first exposure to ideas like variables, loops, and parallel scripts.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/self/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/self/</guid>
-				<description>&lt;p&gt;Self pioneered prototype-based OOP, where objects are cloned and modified rather than instantiated from classes — an approach JavaScript later adopted. The Self VM pioneered adaptive optimisation and polymorphic inline caching, JIT techniques that became the foundation of modern JavaScript engines like V8 and SpiderMonkey. It remains an influential research language.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Self pioneered prototype-based OOP, where objects are cloned and modified rather than instantiated from classes, an approach JavaScript later adopted. The Self VM pioneered adaptive optimisation and polymorphic inline caching, JIT techniques that became the foundation of modern JavaScript engines like V8 and SpiderMonkey. It remains an influential research language.&lt;/p&gt;&#xA;&lt;p&gt;Self&amp;rsquo;s research on dynamic optimization influenced the design of modern virtual machines, including HotSpot for Java and V8 for JavaScript. Its Morphic user interface shaped later graphical environments. It is rarely used today, but its ideas are everywhere.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/simula/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/simula/</guid>
-				<description>&lt;p&gt;Simula was created by Ole-Johan Dahl and Kristen Nygaard at the Norwegian Computing Center to simulate discrete-event systems. It introduced the class concept, object instantiation, and inheritance — every OOP language from C++ to Java descends from Simula&amp;rsquo;s ideas. Bjarne Stroustrup cited Simula as the primary inspiration for C++.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Simula was created by Ole-Johan Dahl and Kristen Nygaard at the Norwegian Computing Center to simulate discrete-event systems. It introduced the class concept, object instantiation, and inheritance, every OOP language from C++ to Java descends from Simula&amp;rsquo;s ideas. Bjarne Stroustrup cited Simula as the primary inspiration for C++.&lt;/p&gt;&#xA;&lt;p&gt;Simula 67 introduced classes, objects, inheritance, and virtual methods, and it directly inspired Smalltalk and C++. Dahl and Nygaard received the Turing Award for this work. Nobody writes new Simula today, but studying it shows where object-oriented programming came from.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/smalltalk/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/smalltalk/</guid>
-				<description>&lt;p&gt;Smalltalk pioneered the concepts of objects, message passing, garbage collection, and the live IDE environment where you modify running code. Every modern OOP language owes conceptual debt to Smalltalk. Pharo and Squeak keep the tradition alive, and Smalltalk remains widely used in finance and insurance at companies like JP Morgan.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Smalltalk pioneered the concepts of objects, message passing, garbage collection, and the live IDE environment where you modify running code. Every modern OOP language owes conceptual debt to Smalltalk. Pharo and Squeak keep the tradition alive, and Smalltalk remains widely used in finance and insurance at companies like JP Morgan.&lt;/p&gt;&#xA;&lt;p&gt;Modern implementations include Pharo and Squeak, which keep the live image environment alive for education and research. Smalltalk influenced Ruby, Objective-C, and the design of IDEs. Developers who have used it often say that nothing else feels as immediate.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/solidity/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/solidity/</guid>
-				<description>&lt;p&gt;Solidity compiles to EVM bytecode that runs on the Ethereum network and every EVM-compatible chain. Its syntax draws from JavaScript and C++, and it includes concepts specific to blockchain like &lt;code&gt;payable&lt;/code&gt; functions, &lt;code&gt;msg.sender&lt;/code&gt;, and &lt;code&gt;require&lt;/code&gt; guards for access control. Security auditing is critical — bugs in deployed contracts are often irreversible.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Solidity compiles to EVM bytecode that runs on the Ethereum network and every EVM-compatible chain. Its syntax draws from JavaScript and C++, and it includes concepts specific to blockchain like &lt;code&gt;payable&lt;/code&gt; functions, &lt;code&gt;msg.sender&lt;/code&gt;, and &lt;code&gt;require&lt;/code&gt; guards for access control. Security auditing is critical, bugs in deployed contracts are often irreversible.&lt;/p&gt;&#xA;&lt;p&gt;Smart contracts hold real money, so security is the main concern, with problems like reentrancy and integer handling needing careful attention. Tools such as Foundry and Hardhat are used for testing, and audits are standard practice. Learn about gas costs and immutability before deploying anything valuable.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/sql/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/sql/</guid>
-				<description>&lt;p&gt;SQL (Structured Query Language) is the standard interface to relational databases including PostgreSQL, MySQL, SQLite, and SQL Server. Its declarative style lets developers describe &lt;em&gt;what&lt;/em&gt; data they need rather than &lt;em&gt;how&lt;/em&gt; to retrieve it. SQL dialects power everything from OLTP transactions to analytical data warehouses like BigQuery, Snowflake, and Redshift.&lt;/p&gt;</description>
+				<description>&lt;p&gt;SQL (Structured Query Language) is the standard interface to relational databases including PostgreSQL, MySQL, SQLite, and SQL Server. Its declarative style lets developers describe &lt;em&gt;what&lt;/em&gt; data they need rather than &lt;em&gt;how&lt;/em&gt; to retrieve it. SQL dialects power everything from OLTP transactions to analytical data warehouses like BigQuery, Snowflake, and Redshift.&lt;/p&gt;&#xA;&lt;p&gt;SQL has a standard, but each database has its own dialect, so queries may need small changes between systems. Window functions and common table expressions make complex analysis possible in a single query. Time spent learning indexes and reading query plans pays off in every job that touches data.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/squirrel/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/squirrel/</guid>
-				<description>&lt;p&gt;Squirrel was designed as a scripting layer for the Source game engine at Valve and is used in Left 4 Dead, Portal 2, and Dota 2 for game logic, AI, and level scripting. Its C-like syntax, class system, and generator support make it approachable for game designers. It is also used in vehicle firmware (Tesla) and IoT scripting environments.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Squirrel was designed as a scripting layer for the Source game engine at Valve and is used in Left 4 Dead, Portal 2, and Dota 2 for game logic, AI, and level scripting. Its C-like syntax, class system, and generator support make it approachable for game designers. It is also used in vehicle firmware (Tesla) and IoT scripting environments.&lt;/p&gt;&#xA;&lt;p&gt;Squirrel is lightweight and easy to embed, which made it attractive for game studios. Valve&amp;rsquo;s Source engine games use it for scripting. Its syntax will feel familiar to JavaScript and C developers, though it has a modest community outside games.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/standard-ml/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/standard-ml/</guid>
-				<description>&lt;p&gt;Standard ML was the first language to be formally specified with a mathematical semantics. Its Hindley-Milner type inference, module system, and pattern matching influenced Haskell, OCaml, F#, Rust, and Swift. MLton produces highly optimised native code; SML/NJ provides an interactive environment. It is widely used in compilers courses and PL research.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Standard ML was the first language to be formally specified with a mathematical semantics. Its Hindley-Milner type inference, module system, and pattern matching influenced Haskell, OCaml, F#, Rust, and Swift. MLton produces highly optimised native code; SML/NJ provides an interactive environment. It is widely used in compilers courses and PL research.&lt;/p&gt;&#xA;&lt;p&gt;Standard ML&amp;rsquo;s formal definition makes it a favorite for teaching and for programming language research. The Isabelle theorem prover is implemented in it, and MLton is a whole-program optimizing compiler. It influenced OCaml, F#, and Rust&amp;rsquo;s type system.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/swift/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/swift/</guid>
-				<description>&lt;p&gt;Swift was built to be faster and safer than Objective-C while remaining expressive and modern. Its optionals eliminate null pointer errors at compile time, and its protocol-oriented design encourages composable code. Beyond Apple platforms, Swift on Server (Vapor) is gaining adoption for high-performance HTTP services.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Swift was built to be faster and safer than Objective-C while remaining expressive and modern. Its optionals eliminate null pointer errors at compile time, and its protocol-oriented design encourages composable code. Beyond Apple platforms, Swift on Server (Vapor) is gaining adoption for high-performance HTTP services.&lt;/p&gt;&#xA;&lt;p&gt;Swift 6 introduced strict concurrency checking to catch data races at compile time, and SwiftUI offers a declarative way to build interfaces across Apple platforms. It also runs on Linux and Windows, with server frameworks like Vapor. If you build for Apple devices, Swift is the language to learn.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/tcl/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/tcl/</guid>
-				<description>&lt;p&gt;Tcl (Tool Command Language) paired with the Tk GUI toolkit was the first accessible cross-platform GUI toolkit for Unix, Windows, and macOS. It remains the scripting language embedded in electronic design automation tools (Cadence, Synopsys, Xilinx Vivado) and network devices. Expect, a Tcl extension, is the standard for automating interactive programs.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Tcl (Tool Command Language) paired with the Tk GUI toolkit was the first accessible cross-platform GUI toolkit for Unix, Windows, and macOS. It remains the scripting language embedded in electronic design automation tools (Cadence, Synopsys, Xilinx Vivado) and network devices. Expect, a Tcl extension, is the standard for automating interactive programs.&lt;/p&gt;&#xA;&lt;p&gt;Tcl is still used in electronic design automation and testing tools, and SQLite began life as a Tcl extension. Its syntax treats everything as a string, which is simple and sometimes surprising. Most new projects choose other languages.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/typescript/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/typescript/</guid>
-				<description>&lt;p&gt;TypeScript is a typed superset of JavaScript developed by Microsoft. It compiles to plain JavaScript and adds interfaces, generics, and a powerful type system that makes large applications maintainable.&lt;/p&gt;</description>
+				<description>&lt;p&gt;TypeScript is a typed superset of JavaScript developed by Microsoft. It compiles to plain JavaScript and adds interfaces, generics, and a powerful type system that makes large applications maintainable.&lt;/p&gt;&#xA;&lt;p&gt;TypeScript has become the default for serious JavaScript projects, and its type system is powerful enough to describe complex libraries. Microsoft is rewriting the compiler in Go to make builds much faster. Node can now run simple TypeScript directly by removing types, which simplifies scripts.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/typst/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/typst/</guid>
+				<description>&lt;p&gt;Typst is a fresh take on document preparation. Its markup is closer to Markdown than to LaTeX, with headings written as &lt;code&gt;= Title&lt;/code&gt; and math as &lt;code&gt;$x^2$&lt;/code&gt;, and it has a real scripting language for variables, functions, and loops inside documents. The compiler is written in Rust and updates a preview in milliseconds as you type.&lt;/p&gt;&#xA;&lt;p&gt;There is a free open-source compiler and a collaborative web app, and the community has produced templates for papers, CVs, and slides.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/unison/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/unison/</guid>
-				<description>&lt;p&gt;Unison stores code by the hash of its abstract syntax tree rather than by name — renaming a function never breaks anything. This content-addressed model enables Unison Cloud, where functions are deployed to distributed nodes by their hash. Its ability type system tracks effects (IO, exceptions, state) as a first-class feature.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Unison stores code by the hash of its abstract syntax tree rather than by name, renaming a function never breaks anything. This content-addressed model enables Unison Cloud, where functions are deployed to distributed nodes by their hash. Its ability type system tracks effects (IO, exceptions, state) as a first-class feature.&lt;/p&gt;&#xA;&lt;p&gt;Unison&amp;rsquo;s approach makes it possible to ship code across a network without version conflicts, since functions are identified by hash. The company behind it also runs Unison Cloud for deploying services. It is an intriguing idea in an early stage.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/v/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/v/</guid>
-				<description>&lt;p&gt;V (Vlang) compiles to C for portability and produces small native binaries without a garbage collector. It draws heavily on Go&amp;rsquo;s syntax and philosophy while adding features like sum types, optional types, and compile-time memory safety checks. The compiler itself is written in V and compiles in under a second.&lt;/p&gt;</description>
+				<description>&lt;p&gt;V (Vlang) compiles to C for portability and produces small native binaries without a garbage collector. It draws heavily on Go&amp;rsquo;s syntax and philosophy while adding features like sum types, optional types, and compile-time memory safety checks. The compiler itself is written in V and compiles in under a second.&lt;/p&gt;&#xA;&lt;p&gt;V is a young language that attracted attention with ambitious claims during its early development, and some were disputed by the community. It continues to evolve and has a small but active following. Treat it as an experiment.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/vale/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/vale/</guid>
-				<description>&lt;p&gt;Vale achieves memory safety through generational references — every allocation has a generation number, and pointer reads check the generation at runtime, catching use-after-free without requiring a borrow checker. This trades a small runtime overhead for dramatically simpler code compared to Rust. Vale is pre-1.0 and targeting game development and systems programming as primary domains.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Vale achieves memory safety through generational references, every allocation has a generation number, and pointer reads check the generation at runtime, catching use-after-free without requiring a borrow checker. This trades a small runtime overhead for dramatically simpler code compared to Rust. Vale is pre-1.0 and targeting game development and systems programming as primary domains.&lt;/p&gt;&#xA;&lt;p&gt;Vale is a research-driven language by Evan Ovadia that explores memory safety without a borrow checker. Its ideas on generational references and regions are being studied by other language designers. It is not ready for production.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/vba/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/vba/</guid>
-				<description>&lt;p&gt;VBA is embedded in every copy of Microsoft Office and remains the primary tool for automating complex Excel spreadsheets, Word document generation, and Access database workflows in enterprise environments. Despite its age, it processes billions of dollars in financial calculations daily through Excel macros that have run untouched for decades.&lt;/p&gt;</description>
+				<description>&lt;p&gt;VBA is embedded in every copy of Microsoft Office and remains the primary tool for automating complex Excel spreadsheets, Word document generation, and Access database workflows in enterprise environments. Despite its age, it processes billions of dollars in financial calculations daily through Excel macros that have run untouched for decades.&lt;/p&gt;&#xA;&lt;p&gt;VBA remains widespread in finance and operations because so many business processes live in Excel. Microsoft is steering new work toward Office Scripts and Python in Excel, but old macros keep running. Be careful with macro security, since malicious macros are a common attack vector.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/verilog/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/verilog/</guid>
-				<description>&lt;p&gt;Verilog describes digital hardware at the register-transfer level — circuits are described as modules with inputs, outputs, and logic that executes concurrently. It is used to design CPUs, FPGAs, ASICs, and every other digital chip. SystemVerilog extends Verilog with object-oriented features for testbench development.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Verilog describes digital hardware at the register-transfer level, circuits are described as modules with inputs, outputs, and logic that executes concurrently. It is used to design CPUs, FPGAs, ASICs, and every other digital chip. SystemVerilog extends Verilog with object-oriented features for testbench development.&lt;/p&gt;&#xA;&lt;p&gt;SystemVerilog extended Verilog with verification features and is the main language for chip design and testing in industry. Open-source tools like Verilator and Icarus Verilog let you simulate designs without expensive licenses. It describes hardware, so your mindset must shift from sequential programs to parallel circuits.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/vhdl/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/vhdl/</guid>
-				<description>&lt;p&gt;VHDL (VHSIC Hardware Description Language) was developed under a US Department of Defense initiative and is strongly typed compared to Verilog. Its verbosity makes intent explicit, which suits safety-critical military and aerospace applications. GHDL provides an open-source VHDL simulator; commercial tools from Xilinx and Intel/Altera support both Verilog and VHDL.&lt;/p&gt;</description>
+				<description>&lt;p&gt;VHDL (VHSIC Hardware Description Language) was developed under a US Department of Defense initiative and is strongly typed compared to Verilog. Its verbosity makes intent explicit, which suits safety-critical military and aerospace applications. GHDL provides an open-source VHDL simulator; commercial tools from Xilinx and Intel/Altera support both Verilog and VHDL.&lt;/p&gt;&#xA;&lt;p&gt;VHDL is common in aerospace, defense, and European industry. GHDL provides an open-source simulator, and the language&amp;rsquo;s strictness helps catch mistakes early. Many FPGA engineers know both VHDL and Verilog.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/visual-basic/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/visual-basic/</guid>
-				<description>&lt;p&gt;Visual Basic&amp;rsquo;s drag-and-drop form designer and approachable syntax made Windows application development accessible to non-specialists. VB.NET is the modern evolution running on .NET, fully interoperable with C#. Despite being eclipsed by C#, there are billions of lines of VB.NET in enterprise applications and Office add-ins that continue to run in production.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Visual Basic&amp;rsquo;s drag-and-drop form designer and approachable syntax made Windows application development accessible to non-specialists. VB.NET is the modern evolution running on .NET, fully interoperable with C#. Despite being eclipsed by C#, there are billions of lines of VB.NET in enterprise applications and Office add-ins that continue to run in production.&lt;/p&gt;&#xA;&lt;p&gt;Microsoft stopped adding major features to Visual Basic .NET in 2020, so it is maintained but not evolving. Classic VB6 reached end of support long ago, though it still runs in some legacy systems. New .NET projects use C# or F# instead.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/languages/webassembly/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/languages/webassembly/</guid>
+				<description>&lt;p&gt;WebAssembly, or Wasm, is a compact binary format that browsers can execute at close to native speed. You do not usually write it by hand. Instead, you compile Rust, C, C++, Go, or other languages to it and load the module from JavaScript, which is how tools like Figma, Google Earth, and SQLite in the browser run heavy code on the web.&lt;/p&gt;&#xA;&lt;p&gt;Outside the browser it has become a portable, sandboxed way to run code. Runtimes like Wasmtime and WasmEdge execute modules with only the capabilities you grant through WASI, which makes Wasm appealing for plugins, edge functions, and running untrusted or agent-generated code safely.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/wren/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/wren/</guid>
-				<description>&lt;p&gt;Wren is designed to be embedded in applications as a scripting layer — the core interpreter fits in a single C file. Its class-based OOP and concurrency via fibers are approachable for game designers and end users. Bob Nystrom, the author of &lt;em&gt;Crafting Interpreters&lt;/em&gt;, wrote Wren, and the book documents many of the implementation techniques used in it.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Wren is designed to be embedded in applications as a scripting layer, the core interpreter fits in a single C file. Its class-based OOP and concurrency via fibers are approachable for game designers and end users. Bob Nystrom, the author of &lt;em&gt;Crafting Interpreters&lt;/em&gt;, wrote Wren, and the book documents many of the implementation techniques used in it.&lt;/p&gt;&#xA;&lt;p&gt;Wren was created by Bob Nystrom, who wrote Crafting Interpreters, and its small, readable implementation makes it a good study subject. It uses fibers for concurrency and has a class-based object model. It is intended for embedding in games and tools.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
 				<link>https://devtools.directory/languages/zig/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/languages/zig/</guid>
-				<description>&lt;p&gt;Zig targets the same use cases as C — operating systems, embedded firmware, compilers — but with a design that eliminates undefined behaviour, makes allocations explicit, and provides powerful &lt;code&gt;comptime&lt;/code&gt; metaprogramming without macros or templates. Zig can cross-compile C/C++ projects and is used as a drop-in C toolchain by projects like Bun and TigerBeetle.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Zig targets the same use cases as C, operating systems, embedded firmware, compilers, but with a design that eliminates undefined behaviour, makes allocations explicit, and provides powerful &lt;code&gt;comptime&lt;/code&gt; metaprogramming without macros or templates. Zig can cross-compile C/C++ projects and is used as a drop-in C toolchain by projects like Bun and TigerBeetle.&lt;/p&gt;&#xA;&lt;p&gt;Zig&amp;rsquo;s comptime feature replaces macros and generics with ordinary code run at compile time, and &lt;code&gt;zig cc&lt;/code&gt; offers easy cross-compilation for C projects. Bun, TigerBeetle, and Ghostty are written in it. It has not reached 1.0, so expect breaking changes between releases.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

@@ -13,10 +13,283 @@
 			<atom:link href="https://devtools.directory/books/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
+				<link>https://devtools.directory/books/accelerate/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/accelerate/</guid>
+				<description>&lt;p&gt;Accelerate presents years of survey research on software delivery. Its main result is that four measures, deployment frequency, lead time for changes, change failure rate, and time to restore service, predict organizational performance, and that fast delivery and stability go together rather than trading off.&lt;/p&gt;&#xA;&lt;p&gt;The book also identifies technical and cultural capabilities that drive those metrics, such as trunk-based development, continuous integration, and generative team culture.&lt;/p&gt;&#xA;&lt;p&gt;The metrics are often misused as targets for individuals, which defeats their purpose. Use them to see where your system slows down. The research continues through the annual DORA reports, which include AI adoption in recent years.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/ai-engineering/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/ai-engineering/</guid>
+				<description>&lt;p&gt;Chip Huyen&amp;rsquo;s book focuses on the practical side of building products with large models: how to evaluate outputs, design prompts, retrieve context, fine-tune when it makes sense, and run systems in production. It spends real time on evaluation, which is where many teams struggle.&lt;/p&gt;&#xA;&lt;p&gt;Because it is organized around principles instead of specific model versions, it ages better than most AI books. It draws on her experience at Nvidia, Netflix, and her work on machine learning systems.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/art-of-unix-programming/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/art-of-unix-programming/</guid>
+				<description>&lt;p&gt;Raymond collects the cultural and design lessons of Unix: do one thing well, write programs that work together, use text streams as the universal interface. He illustrates them with case studies and discusses when the rules apply and when they do not.&lt;/p&gt;&#xA;&lt;p&gt;The full text is free online, and the ideas explain much about tools like grep, jq, and the shell pipelines this directory lists.&lt;/p&gt;&#xA;&lt;p&gt;The author&amp;rsquo;s opinions on some matters are strong and have not aged evenly, but the design principles are worth knowing. They inform how modern command-line tools, including coding agents, are meant to compose.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/build-a-large-language-model/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/build-a-large-language-model/</guid>
+				<description>&lt;p&gt;Raschka builds a small GPT-like model line by line in PyTorch. You implement tokenization, embeddings, self-attention, the transformer blocks, a training loop, and then fine-tune for classification and instruction following. Because everything is code you write yourself, the mechanics stop being magic.&lt;/p&gt;&#xA;&lt;p&gt;The accompanying GitHub repository has runnable notebooks, and the models are small enough to train on a laptop.&lt;/p&gt;&#xA;&lt;p&gt;It will not make you capable of training frontier systems, but it gives a grounded understanding of what models do. Karpathy&amp;rsquo;s video series covers similar ground, and the two work well together.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/building-microservices/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/building-microservices/</guid>
+				<description>&lt;p&gt;Newman covers decomposing systems, communication styles, data ownership, deployment, testing, and observability for microservices. He is open about the costs, and a recurring theme is that you should only adopt microservices if you have reasons that justify the complexity.&lt;/p&gt;&#xA;&lt;p&gt;The second edition updates for containers, Kubernetes, and serverless, and adds chapters on resiliency and security.&lt;/p&gt;&#xA;&lt;p&gt;It is useful both for teams moving toward microservices and for those wondering whether to. Read it together with Designing Data-Intensive Applications for the theoretical background.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/c-programming-language/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/c-programming-language/</guid>
+				<description>&lt;p&gt;K&amp;amp;R is celebrated for its brevity. In under three hundred pages it teaches C, from basic types to pointers and the standard library, with exercises that remain instructive. Ritchie created C, so the explanations come from the source.&lt;/p&gt;&#xA;&lt;p&gt;It is for the ANSI C of 1988, so it lacks features from later standards, and some practices are unsafe by modern standards.&lt;/p&gt;&#xA;&lt;p&gt;Read it to understand what C is and why Unix and so many systems are shaped as they are. For current practice, supplement it with a recent book on secure C programming and learn to use sanitizers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/clean-architecture/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/clean-architecture/</guid>
+				<description>&lt;p&gt;Clean Architecture argues that the core business rules should not depend on databases, web frameworks, or user interfaces. Dependencies point inward, and details such as storage and delivery mechanisms are plug-ins. It restates the SOLID principles and gives guidance on component cohesion and coupling.&lt;/p&gt;&#xA;&lt;p&gt;The diagram of concentric circles became widely copied in tutorials.&lt;/p&gt;&#xA;&lt;p&gt;Strict application of the layers can produce a lot of indirection, especially in small projects. Take the central lesson, keep your domain logic testable and independent of infrastructure, and apply the structure in proportion to your problem.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/clean-code/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/clean-code/</guid>
+				<description>&lt;p&gt;Clean Code made readability a mainstream concern. Its core advice is easy to agree with: name things clearly, keep functions small, avoid surprising side effects, and write tests that document behavior. Many teams still quote it in code reviews.&lt;/p&gt;&#xA;&lt;p&gt;It is also controversial. Some of its rules, such as extremely tiny functions and the dislike of comments, can lead to code that is harder to follow, and its examples are in Java. Read it as a collection of opinions from an experienced developer, not as law.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/code-complete/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/code-complete/</guid>
+				<description>&lt;p&gt;Code Complete is a long, evidence-driven tour of the craft of writing software. McConnell covers variable naming, control structures, defensive programming, debugging, and refactoring, and cites studies for many of his claims, which was unusual when it appeared.&lt;/p&gt;&#xA;&lt;p&gt;The second edition is from 2004 and some specifics, such as tools and languages, have aged. The underlying lessons about managing complexity and writing for the reader have not.&lt;/p&gt;&#xA;&lt;p&gt;At roughly 900 pages it works better as a reference than a straight read. Dip into the chapters on routines, defensive programming, and the personal character of a programmer. It remains a good book for developers who want depth beyond tutorials.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/computer-systems-programmers-perspective/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/computer-systems-programmers-perspective/</guid>
+				<description>&lt;p&gt;CS:APP, as it is known, shows how the code you write turns into running programs. It covers data representation, x86-64 assembly, the memory hierarchy, linking, virtual memory, system-level I/O, networking, and concurrent programming, all with C as the language of study.&lt;/p&gt;&#xA;&lt;p&gt;The famous labs, including the bomb lab and the malloc lab, turn the ideas into memorable exercises, and many universities base a course on it.&lt;/p&gt;&#xA;&lt;p&gt;It makes you a better programmer in any language, because you understand caches, stacks, and what the compiler does. It is demanding, and worth the effort for anyone who wants to understand performance and bugs at depth.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/crafting-interpreters/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/crafting-interpreters/</guid>
+				<description>&lt;p&gt;Nystrom takes you through building a language called Lox twice: first a tree-walking interpreter in Java, then a bytecode virtual machine in C. Along the way you write a scanner, parser, resolver, garbage collector, and more, with friendly explanations and illustrations.&lt;/p&gt;&#xA;&lt;p&gt;The whole book is free on its website, and the writing is funny and clear, making a subject that intimidates many people feel approachable.&lt;/p&gt;&#xA;&lt;p&gt;It teaches you far more than how to make a language. Understanding parsing and execution helps with debugging, tooling, and reading source code of runtimes. If you can write a simple program, you can follow it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/database-internals/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/database-internals/</guid>
+				<description>&lt;p&gt;Database Internals explains what happens below the SQL layer. The first part covers storage: B-trees, log-structured merge trees, page caches, and recovery. The second covers distributed systems: failure detection, leader election, replication, and consensus algorithms like Raft and Paxos.&lt;/p&gt;&#xA;&lt;p&gt;It is technical but organized, with diagrams and references to real systems.&lt;/p&gt;&#xA;&lt;p&gt;Readers who enjoyed Designing Data-Intensive Applications and want to go deeper often pick it up next. It is especially helpful if you need to choose between databases or tune one under load.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/design-patterns/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/design-patterns/</guid>
+				<description>&lt;p&gt;The Gang of Four book catalogs recurring solutions such as Observer, Strategy, Factory, and Decorator, each with intent, structure, and trade-offs. It gave programmers names for ideas they were already using, which made design discussions faster.&lt;/p&gt;&#xA;&lt;p&gt;It is rooted in 1990s C++ and Smalltalk, and some patterns exist because of language limitations that modern languages solve with functions, enums, or built-in features. Overusing patterns creates needless complexity.&lt;/p&gt;&#xA;&lt;p&gt;Read it to understand the vocabulary and the reasoning, then apply patterns only when a real problem calls for one. Head First Design Patterns is a gentler introduction if the original feels dry.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/designing-data-intensive-applications/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/designing-data-intensive-applications/</guid>
+				<description>&lt;p&gt;Kleppmann&amp;rsquo;s book walks through the ideas under every modern data system: storage engines, replication, partitioning, transactions, consistency, and stream processing. Instead of describing products, it explains the problems they solve and the failure modes you will meet, so the knowledge outlasts any particular database.&lt;/p&gt;&#xA;&lt;p&gt;It is dense but readable, with diagrams and real examples from systems like Kafka, Postgres, and Cassandra. Many engineers say it changed how they design backends and how they interview.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/designing-machine-learning-systems/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/designing-machine-learning-systems/</guid>
+				<description>&lt;p&gt;This book treats machine learning as a systems problem. Huyen covers data engineering, feature stores, model evaluation, deployment patterns, monitoring for drift, and the organizational side of shipping models.&lt;/p&gt;&#xA;&lt;p&gt;It is full of practical advice drawn from industry, and it helps readers avoid the common mistake of focusing on algorithms while ignoring data and operations.&lt;/p&gt;&#xA;&lt;p&gt;It predates the surge in large language models, so supplement it with her later book, AI Engineering. The principles on monitoring and iteration still apply to any model in production.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/domain-driven-design/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/domain-driven-design/</guid>
+				<description>&lt;p&gt;Eric Evans argues that software for complex businesses should be organized around the domain itself, with developers and domain experts sharing a ubiquitous language. The book introduces entities, value objects, aggregates, repositories, and bounded contexts to keep models coherent.&lt;/p&gt;&#xA;&lt;p&gt;It is long, abstract, and sometimes hard going, and the tactical patterns are the most imitated and most misused parts. The strategic ideas, such as bounded contexts, matter more for microservices.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/effective-java/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/effective-java/</guid>
+				<description>&lt;p&gt;Joshua Bloch&amp;rsquo;s book is a collection of items, each a focused piece of advice, such as prefer static factory methods, minimize mutability, and favor composition over inheritance. He explains the reasoning with code that shows the pitfalls.&lt;/p&gt;&#xA;&lt;p&gt;The third edition covers Java 7, 8, and 9 features, including lambdas, streams, and modules.&lt;/p&gt;&#xA;&lt;p&gt;Newer Java versions introduced records, sealed classes, and virtual threads, which change some advice, so combine the book with current language documentation. Its reasoning about API design applies to any language.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/eloquent-javascript/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/eloquent-javascript/</guid>
+				<description>&lt;p&gt;Eloquent JavaScript teaches programming through the language, covering values, functions, data structures, and error handling before moving into the browser and Node.js. Haverbeke writes with care, and the exercises, along with in-browser code sandboxes, make it interactive.&lt;/p&gt;&#xA;&lt;p&gt;It goes further than most beginner books, with chapters on asynchronous programming, a platformer game, and a pixel editor project, and includes a project on building a programming language.&lt;/p&gt;&#xA;&lt;p&gt;The fourth edition updates the language features and removes dated content, and the whole book is free online. It is dense for absolute beginners. Combine it with practice on a site like Exercism for best results.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/fluent-python/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/fluent-python/</guid>
+				<description>&lt;p&gt;Fluent Python is for people who already write Python and want to write it the way the language intends. Ramalho explains the data model, special methods, iterators, generators, decorators, metaclasses, and async, with examples that show why Python features exist.&lt;/p&gt;&#xA;&lt;p&gt;The second edition updates the book for modern Python, adding type hints, pattern matching, and &lt;code&gt;asyncio&lt;/code&gt; coverage.&lt;/p&gt;&#xA;&lt;p&gt;It is long and rewards slow reading and experimentation. After it, you will read the standard library and other people&amp;rsquo;s code with more confidence. It pairs well with the official docs and with Effective Python for tips.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/go-programming-language/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/go-programming-language/</guid>
+				<description>&lt;p&gt;Donovan and Kernighan wrote the book with the same clarity as the classic K&amp;amp;R text. It teaches Go&amp;rsquo;s types, functions, methods, interfaces, goroutines, and channels through short programs, and its treatment of concurrency is particularly good.&lt;/p&gt;&#xA;&lt;p&gt;It targets programmers who already know another language, so it moves quickly.&lt;/p&gt;&#xA;&lt;p&gt;It was written for Go 1.5, so it predates modules and generics, and you should supplement it with the official tour and documentation for those. The core language chapters remain an excellent foundation.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/grokking-algorithms/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/grokking-algorithms/</guid>
+				<description>&lt;p&gt;Grokking Algorithms explains binary search, sorting, graphs, and dynamic programming with hand-drawn illustrations and small Python examples. The tone is conversational, and the math is kept light, which makes it a comfortable first book on the subject.&lt;/p&gt;&#xA;&lt;p&gt;It covers topics like breadth-first search, Dijkstra&amp;rsquo;s algorithm, and greedy approaches well enough to prepare you for introductory interviews.&lt;/p&gt;&#xA;&lt;p&gt;It is not a replacement for a rigorous text such as CLRS, and some advanced topics are only touched on. Use it to build intuition first, then deepen with a more formal source and practice problems.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/hands-on-machine-learning/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/hands-on-machine-learning/</guid>
+				<description>&lt;p&gt;Géron&amp;rsquo;s book is the standard hands-on text for learning machine learning in Python. The first part covers classical methods with scikit-learn, such as regression, trees, ensembles, and clustering. The second moves to neural networks with Keras and TensorFlow, including CNNs, RNNs, and transformers.&lt;/p&gt;&#xA;&lt;p&gt;Every chapter includes runnable notebooks, and the end-of-chapter exercises build real skill.&lt;/p&gt;&#xA;&lt;p&gt;The third edition updates the tools and adds new material. PyTorch users may prefer other resources for the deep learning part, though the first half applies regardless. It is a reliable path from basic Python to training useful models.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/high-performance-browser-networking/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/high-performance-browser-networking/</guid>
+				<description>&lt;p&gt;Grigorik, a web performance engineer at Google, covers the networking stack that every web request travels through: latency and bandwidth, TCP and TLS handshakes, HTTP/1.1 and HTTP/2, WebSockets, and WebRTC. Understanding these layers explains why some optimizations matter and others do not.&lt;/p&gt;&#xA;&lt;p&gt;The book is free on the author&amp;rsquo;s site.&lt;/p&gt;&#xA;&lt;p&gt;It was written in 2013, so HTTP/3 and QUIC are not covered in depth, but the fundamentals remain correct. It is great reading if you want to move beyond folklore about page speed and reason from first principles.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/introduction-to-algorithms/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/introduction-to-algorithms/</guid>
+				<description>&lt;p&gt;CLRS is the reference on algorithms: sorting, graphs, dynamic programming, greedy methods, and complexity, with proofs and pseudocode. It has been the standard university textbook since 1990, and the fourth edition added topics like bipartite matching and online algorithms.&lt;/p&gt;&#xA;&lt;p&gt;It is a reference, rather than a book to read start to finish for fun. The mathematical rigor is its strength and its barrier.&lt;/p&gt;&#xA;&lt;p&gt;For interview preparation or a gentler start, Grokking Algorithms is easier. If you want to understand why an algorithm works, and not just how to implement it, CLRS is where to look. Use it alongside implementation practice.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/linux-command-line/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/linux-command-line/</guid>
+				<description>&lt;p&gt;Shotts&amp;rsquo; book builds comfort with the terminal in four parts: learning the shell, configuration and the environment, common tasks and tools, and writing shell scripts. It explains pipes, redirection, permissions, processes, and text tools like grep and sed in clear language.&lt;/p&gt;&#xA;&lt;p&gt;A free PDF is available from the author&amp;rsquo;s site, and a printed edition exists.&lt;/p&gt;&#xA;&lt;p&gt;If you are new to development or moving from Windows, it is a solid, patient starting point. Follow it with practice and the manual pages, and later explore modern tools like ripgrep and fzf that complement the classics.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/managers-path/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/managers-path/</guid>
+				<description>&lt;p&gt;Fournier lays out the engineering management ladder, beginning with mentoring and tech leading and continuing through managing people, managing managers, and executive roles. Each chapter explains what is expected at that level and the common ways people fail.&lt;/p&gt;&#xA;&lt;p&gt;It is practical and grounded in her time at Rent the Runway and Goldman Sachs, and it addresses topics like one-on-ones, performance feedback, and hiring.&lt;/p&gt;&#xA;&lt;p&gt;It is useful even if you stay an individual contributor, because understanding your manager&amp;rsquo;s job helps you work with them. An Elegant Puzzle by Will Larson is a good companion on systems for running engineering organizations.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/mythical-man-month/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/mythical-man-month/</guid>
+				<description>&lt;p&gt;Fred Brooks wrote these essays after managing IBM&amp;rsquo;s OS/360 project. The title idea is that people and months are not interchangeable: work that needs communication cannot be split freely, so adding staff to a late project adds overhead before it adds output. He also introduced the &amp;ldquo;surgical team&amp;rdquo; and the argument for conceptual integrity in design.&lt;/p&gt;&#xA;&lt;p&gt;Written in 1975, it is startlingly current in what it says about estimation, second-system effects, and the difference between essential and accidental complexity.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/philosophy-of-software-design/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/philosophy-of-software-design/</guid>
+				<description>&lt;p&gt;Ousterhout, a Stanford professor and creator of Tcl and Raft, argues that complexity is the enemy and that good design reduces how much developers must keep in their heads. His key idea is the deep module: a simple interface hiding a lot of functionality, as opposed to many shallow classes that merely forward calls.&lt;/p&gt;&#xA;&lt;p&gt;The book is short and opinionated, and it pushes back on some advice from Clean Code, such as extremely small functions and avoiding comments. He gives concrete examples and design exercises from his class.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/phoenix-project/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/phoenix-project/</guid>
+				<description>&lt;p&gt;The Phoenix Project tells the story of Bill, an operations manager who is thrust into rescuing a failing company project. Through the story, it introduces The Three Ways of DevOps: flow, feedback, and continual learning, and illustrates concepts like work in progress limits and the cost of unplanned work.&lt;/p&gt;&#xA;&lt;p&gt;Because it is a novel, it is easy to hand to non-technical managers and executives, which is why it spread widely in large organizations.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
 				<link>https://devtools.directory/books/pragmatic-programmer/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://devtools.directory/books/pragmatic-programmer/</guid>
-				<description></description>
+				<description>&lt;p&gt;The Pragmatic Programmer is a collection of practical advice from Dave Thomas and Andy Hunt, first published in 1999, on how to approach software as a craft. Rather than teaching a language or framework, it offers habits: keep code easy to change, automate repetitive work, write tests, and take ownership of your decisions.&lt;/p&gt;&#xA;&lt;p&gt;The 20th anniversary edition updated the book for modern practice, with sections on security and working with evolving requirements. It covers topics like the DRY principle, tracer bullets, and taking responsibility for your work. Many developers reread it every few years, and it makes a good gift for a new hire.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/pro-git/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/pro-git/</guid>
+				<description>&lt;p&gt;Pro Git starts with the basics, such as commits, branches, and remotes, then moves through branching workflows, rebasing, and advanced topics like submodules, reflog, and hooks. The final chapters explain Git&amp;rsquo;s internals, the object database, and packfiles, which demystifies many puzzling behaviors.&lt;/p&gt;&#xA;&lt;p&gt;The book is free online under a Creative Commons license and has been translated into many languages. It is published on the official Git website.&lt;/p&gt;&#xA;&lt;p&gt;You can read it in pieces as questions arise. Knowing how Git actually stores history makes recovering from mistakes much less stressful, and it helps when working with agents that run Git commands for you.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/refactoring/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/refactoring/</guid>
+				<description>&lt;p&gt;Refactoring defined a vocabulary every developer uses: extract function, move field, replace conditional with polymorphism. Fowler presents each as a small, safe step with a motivation, mechanics, and an example, so you can improve a design gradually while tests stay green.&lt;/p&gt;&#xA;&lt;p&gt;The second edition modernized examples to JavaScript and added new refactorings, and the first part explains when and why to refactor.&lt;/p&gt;&#xA;&lt;p&gt;It is best used as a reference, and it is a good companion to Working Effectively with Legacy Code when you inherit a mess. The key idea is not any single transformation but the habit of making many tiny, tested changes instead of risky rewrites.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/release-it/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/release-it/</guid>
+				<description>&lt;p&gt;Nygard tells war stories about systems that failed in production and extracts patterns that would have prevented them: timeouts, circuit breakers, bulkheads, and backpressure. Each failure comes from real incidents, which makes the lessons stick.&lt;/p&gt;&#xA;&lt;p&gt;The second edition updates the material for cloud and microservices and adds chapters on deployment and chaos engineering.&lt;/p&gt;&#xA;&lt;p&gt;If you have ever been paged because one slow dependency took down everything, you will recognize these cases. Read it before your first big launch. Libraries like Polly and resilience4j implement many of its patterns.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/rust-programming-language/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/rust-programming-language/</guid>
+				<description>&lt;p&gt;Known as &amp;ldquo;the book,&amp;rdquo; this is the official introduction to Rust. It explains ownership and borrowing, the concepts that make Rust different, in a patient tone, then moves through structs, enums, error handling, generics, traits, lifetimes, closures, concurrency, and a few projects.&lt;/p&gt;&#xA;&lt;p&gt;It is maintained alongside the language and updated with each edition, so it stays current, and it is free online. Rustlings exercises complement it with hands-on practice.&lt;/p&gt;&#xA;&lt;p&gt;Expect to fight the borrow checker for a while, and that is part of learning. When you finish, Rust by Example and Programming Rust by Blandy and Orendorff go deeper.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/sicp/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/sicp/</guid>
+				<description>&lt;p&gt;SICP teaches programming as the art of building abstractions. Through Scheme, it moves from procedures and data structures to higher-order functions, state, streams, and finally writing a metacircular interpreter and a compiler. The experience is as much about thinking as about code.&lt;/p&gt;&#xA;&lt;p&gt;The full text is free online from MIT Press, and video lectures from the 1980s are available too. JavaScript and Python adaptations exist for those who find Scheme off-putting.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/site-reliability-engineering/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/site-reliability-engineering/</guid>
+				<description>&lt;p&gt;This collection of essays by Google engineers describes how they keep services running at enormous scale. It introduced ideas that spread through the industry, including service level objectives, error budgets, blameless postmortems, and treating operations as a software problem.&lt;/p&gt;&#xA;&lt;p&gt;It is available free on the web, along with follow-up volumes such as The Site Reliability Workbook, which is more practical.&lt;/p&gt;&#xA;&lt;p&gt;The book describes Google&amp;rsquo;s context, so not every practice fits a small team. Focus on the principles, particularly SLOs and incident handling, and adapt them. It remains the foundation for most conversations about reliability.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/staff-engineer/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/staff-engineer/</guid>
+				<description>&lt;p&gt;Staff Engineer is aimed at senior engineers who wonder what comes after. Larson, drawing on interviews with many staff-plus engineers, describes the role&amp;rsquo;s archetypes, such as tech lead, architect, solver, and right hand, and how to find sponsors and choose projects.&lt;/p&gt;&#xA;&lt;p&gt;It is candid that the job looks different at every company, and offers frameworks rather than rules.&lt;/p&gt;&#xA;&lt;p&gt;It pairs well with the website staffeng.com, which collects more stories. Read it if you are weighing a move toward broader technical influence, or if you manage people who are.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/understanding-distributed-systems/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/understanding-distributed-systems/</guid>
+				<description>&lt;p&gt;Vitillo&amp;rsquo;s book is a compact, approachable tour of distributed systems for engineers building web services. It begins with communication and coordination, then covers scalability patterns such as partitioning and caching, resiliency techniques, and operations.&lt;/p&gt;&#xA;&lt;p&gt;Chapters are short and focused, with clear diagrams, so it works well as a first book before Designing Data-Intensive Applications.&lt;/p&gt;&#xA;&lt;p&gt;It does not go as deep on theory as academic texts. Think of it as a map of the territory, with enough detail to make good decisions and know what to study next.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/working-effectively-with-legacy-code/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/working-effectively-with-legacy-code/</guid>
+				<description>&lt;p&gt;Feathers defines legacy code as code without tests, and offers methods for getting such code under control. Concepts such as seams, characterization tests, and sprout methods let you change behavior without rewriting everything first.&lt;/p&gt;&#xA;&lt;p&gt;The examples span Java, C++, and C#, but the techniques apply anywhere. It is a catalog of tactical moves for the situations you will face in real jobs.&lt;/p&gt;&#xA;&lt;p&gt;It is demanding and sometimes repetitive, but few books address maintenance so directly. Reach for it when you must change something risky in an old system and have nothing to protect you.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://devtools.directory/books/you-dont-know-js-yet/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://devtools.directory/books/you-dont-know-js-yet/</guid>
+				<description>&lt;p&gt;This series digs into the parts of JavaScript that developers use daily without fully understanding. The second edition covers scope and closures, objects and classes, types and grammar, and more, in a conversational style that argues with common folklore.&lt;/p&gt;&#xA;&lt;p&gt;It is free to read in the GitHub repository, with print versions available.&lt;/p&gt;&#xA;&lt;p&gt;Simpson has strong opinions, and not all of them are mainstream, so read critically. The books are for people who already write JavaScript and want to know why it behaves the way it does.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
