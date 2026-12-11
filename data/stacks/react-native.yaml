@@ -1,0 +1,29 @@
+name: React Native Stack
+slug: react-native
+rank: 72
+description: "Cross-platform mobile apps in TypeScript with React Native and Expo, backed by Supabase or Firebase."
+long_description: |
+  React Native lets web developers build native iOS and Android apps with React. Expo smooths the rough edges with a managed toolchain, over-the-air updates, and cloud builds, and has become the recommended way to start.
+
+  For the backend, Supabase offers Postgres with auth and storage, while Firebase suits teams who prefer Google's ecosystem. Native modules can be added when you outgrow Expo's defaults, and Flutter is the main alternative if you prefer a single rendering engine.
+
+  - **React Native and Expo** for the app
+  - **TypeScript** throughout
+  - **Supabase or Firebase** for auth and data
+  - **EAS** for builds and updates
+
+color: "#087ea4"
+tools:
+  - supabase
+  - firebase
+  - fastlane
+related_stacks:
+  - flutter
+language: typescript
+frameworks: [react-native, expo, react]
+
+tags:
+  - mobile
+  - typescript
+  - ios
+  - android

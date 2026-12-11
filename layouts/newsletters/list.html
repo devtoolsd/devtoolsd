@@ -1,6 +1,5 @@
 {{ define "main" }}
-{{ $newsletters := where .Site.RegularPages "Section" "newsletters" }}
-{{ $newsletters  = sort $newsletters "Params.name" "asc" }}
+{{ $newsletters := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "newsletters") }}
 
 {{/* Collect filter values */}}
 {{ $allFreqs   := slice }}

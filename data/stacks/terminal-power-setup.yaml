@@ -1,0 +1,41 @@
+name: Terminal Power Setup
+slug: terminal-power-setup
+rank: 56
+description: "A fast, keyboard-driven terminal environment: Ghostty or WezTerm, tmux or Zellij, Neovim, and the modern command-line tools that replace old defaults."
+long_description: |
+  A good terminal setup removes small frictions that add up over a day. Ghostty or WezTerm render quickly, tmux or Zellij keep sessions alive, and Starship shows context in the prompt. Ripgrep, fd, fzf, bat, eza, and zoxide replace slower defaults with faster, friendlier versions.
+
+  Neovim or Zed covers editing, lazygit simplifies Git, and delta makes diffs readable. Manage language versions with mise and per-project environments with direnv. Keep your dotfiles in a repository so a new machine takes minutes to set up.
+
+  - **Terminal and multiplexer**: Ghostty, WezTerm, tmux, Zellij
+  - **Search and navigation**: ripgrep, fd, fzf, zoxide
+  - **Viewing**: bat, eza, delta
+  - **Editing and Git**: Neovim, lazygit
+  - **Environments**: mise and direnv
+color: "#c678dd"
+tools:
+  - ghostty
+  - wezterm
+  - tmux
+  - zellij
+  - neovim
+  - starship
+  - fzf
+  - ripgrep
+  - fd
+  - bat
+  - eza
+  - zoxide
+  - lazygit
+  - delta
+  - jq
+  - mise
+  - direnv
+related_stacks:
+  - ai-coding-setup
+
+tags:
+  - terminal
+  - cli
+  - productivity
+  - dotfiles

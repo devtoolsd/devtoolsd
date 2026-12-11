@@ -1,8 +1,9 @@
 ---
 name: Keras
 slug: keras
+rank: 76
 language: python
-description: High-level deep learning API — simple model building with backends for TensorFlow, PyTorch, and JAX.
+description: High-level deep learning API, simple model building with backends for TensorFlow, PyTorch, and JAX.
 logo: https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg
 website: https://keras.io
 github: keras-team/keras
@@ -15,9 +16,9 @@ tags: [ml, deep-learning, neural-networks, python, tensorflow, multi-backend]
 related_frameworks: [tensorflow, pytorch, jax]
 features:
   - "Sequential and Functional API for quick model prototyping"
-  - "Backend-agnostic — run on TensorFlow, PyTorch, or JAX"
+  - "Backend-agnostic: run on TensorFlow, PyTorch, or JAX"
   - "Built-in layers: Dense, Conv2D, LSTM, Transformer, Attention"
-  - "Callbacks — EarlyStopping, ModelCheckpoint, TensorBoard"
+  - "Callbacks: EarlyStopping, ModelCheckpoint, TensorBoard"
   - "`model.fit()` training loop handles batching, validation, and epochs"
   - "Keras Tuner for hyperparameter search"
   - "Export to TF SavedModel, ONNX, or TFLite"
@@ -26,7 +27,7 @@ install:
   pip: "pip install keras tensorflow"
 ---
 
-Keras provides an intuitive API for building neural networks with `Sequential` models, functional API, and subclassing. Keras 3 is backend-agnostic — the same model code runs on TensorFlow, PyTorch, or JAX. As TensorFlow's official high-level API it is the first framework most practitioners encounter when learning deep learning, offering a much gentler learning curve than raw PyTorch.
+Keras provides an intuitive API for building neural networks with `Sequential` models, functional API, and subclassing. Keras 3 is backend-agnostic, the same model code runs on TensorFlow, PyTorch, or JAX. As TensorFlow's official high-level API it is the first framework most practitioners encounter when learning deep learning, offering a much gentler learning curve than raw PyTorch.
 
 ## Quick start
 
@@ -77,4 +78,4 @@ model.save('mnist_model.keras')
 
 ## When to use
 
-Keras is the recommended starting point for deep learning — its simple API gets you from idea to trained model in minutes. Keras 3's multi-backend support means you write once and can switch between TensorFlow and PyTorch. For production deployment at scale, you'll often move from Keras to lower-level PyTorch for fine-grained control or use TF Serving via the Keras SavedModel. For very large models (LLMs), use HuggingFace Transformers which wraps PyTorch/TF.
+Keras is the recommended starting point for deep learning, its simple API gets you from idea to trained model in minutes. Keras 3's multi-backend support means you write once and can switch between TensorFlow and PyTorch. For production deployment at scale, you'll often move from Keras to lower-level PyTorch for fine-grained control or use TF Serving via the Keras SavedModel. For very large models (LLMs), use HuggingFace Transformers which wraps PyTorch/TF.

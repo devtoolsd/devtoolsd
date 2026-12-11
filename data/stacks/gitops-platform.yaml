@@ -1,0 +1,35 @@
+name: GitOps Platform
+slug: gitops-platform
+rank: 64
+description: "Infrastructure and applications described in Git and reconciled by controllers: OpenTofu, Argo CD or Flux, Helm, Crossplane, Kyverno, and Cilium."
+long_description: |
+  In a GitOps setup the desired state lives in a repository, and a controller such as Argo CD or Flux keeps the cluster matching it. Changes arrive as pull requests, which gives you review, history, and easy rollback.
+
+  OpenTofu or Terraform provisions the cloud resources, Crossplane can expose them as Kubernetes objects, and Helm packages applications. Kyverno enforces policy, Cilium handles networking, and Istio adds a service mesh if you need one. Each added layer has an operating cost, so adopt them as problems appear.
+
+  - **Provisioning**: OpenTofu and Crossplane
+  - **Delivery**: Argo CD or Flux with Helm
+  - **Policy**: Kyverno
+  - **Networking**: Cilium and optionally Istio
+  - **Operations**: kubectl and k9s
+color: "#61afef"
+tools:
+  - opentofu
+  - argo-cd
+  - flux
+  - helm
+  - crossplane
+  - kyverno
+  - cilium
+  - istio
+  - kubectl
+  - k9s
+related_stacks:
+  - kubernetes-platform
+  - observability
+
+tags:
+  - gitops
+  - kubernetes
+  - platform-engineering
+  - infrastructure

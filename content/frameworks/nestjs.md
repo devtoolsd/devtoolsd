@@ -1,8 +1,9 @@
 ---
 name: NestJS
 slug: nestjs
+rank: 84
 language: typescript
-description: Progressive Node.js framework inspired by Angular — decorators, dependency injection, and modules for scalable server-side apps.
+description: Progressive Node.js framework inspired by Angular, decorators, dependency injection, and modules for scalable server-side apps.
 logo: https://upload.wikimedia.org/wikipedia/commons/a/a8/NestJS.svg
 website: https://nestjs.com
 github: nestjs/nest
@@ -16,10 +17,10 @@ related_frameworks: [express, fastify, koa]
 features:
   - "Module/Controller/Provider architecture for a consistent, scalable structure"
   - "Decorators and dependency injection inspired by Angular"
-  - "Runs on Express or Fastify — swap the HTTP adapter without rewriting logic"
+  - "Runs on Express or Fastify: swap the HTTP adapter without rewriting logic"
   - "Built-in support for REST, GraphQL, WebSockets, and microservice transports"
   - "Guards, interceptors, pipes, and filters for cross-cutting concerns"
-  - "First-class TypeScript — strict mode by default"
+  - "First-class TypeScript: strict mode by default"
   - "CLI for scaffolding modules, controllers, services, and more"
   - "Extensive documentation and enterprise backing (Trilon)"
 install:
@@ -27,7 +28,7 @@ install:
   npx: "npx @nestjs/cli new my-app"
 ---
 
-NestJS brings Angular's architecture to backend development — modules, controllers, providers, and guards give large teams a consistent structure across a large codebase. It can run on Express or Fastify underneath and supports REST, GraphQL, WebSockets, and microservice transports (Kafka, RabbitMQ, gRPC) out of the box. Its strong opinions about structure make it especially valuable when multiple engineers need to work on the same codebase without stepping on each other.
+NestJS brings Angular's architecture to backend development, modules, controllers, providers, and guards give large teams a consistent structure across a large codebase. It can run on Express or Fastify underneath and supports REST, GraphQL, WebSockets, and microservice transports (Kafka, RabbitMQ, gRPC) out of the box. Its strong opinions about structure make it especially valuable when multiple engineers need to work on the same codebase without stepping on each other.
 
 ## Quick start
 

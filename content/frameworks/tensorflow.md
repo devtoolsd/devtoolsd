@@ -1,8 +1,9 @@
 ---
 name: TensorFlow
 slug: tensorflow
+rank: 88
 language: python
-description: End-to-end open-source ML platform from Google — model building, training, deployment across CPU, GPU, TPU, and mobile.
+description: End-to-end open-source ML platform from Google, model building, training, deployment across CPU, GPU, TPU, and mobile.
 logo: https://upload.wikimedia.org/wikipedia/commons/2/2d/Tensorflow_logo.svg
 website: https://tensorflow.org
 github: tensorflow/tensorflow
@@ -14,14 +15,14 @@ tool_type: data
 tags: [ml, ai, deep-learning, neural-networks, gpu, python, google]
 related_frameworks: [pytorch, keras, jax]
 features:
-  - "Keras high-level API — define models in minutes with `Sequential` and `Model`"
+  - "Keras high-level API: define models in minutes with `Sequential` and `Model`"
   - "TensorFlow Serving for production model serving with REST and gRPC"
   - "TensorFlow Lite for mobile and embedded deployment (iOS, Android, Raspberry Pi)"
   - "TensorFlow.js for in-browser inference without a server"
   - "Distributed training across multiple GPUs and TPU pods"
   - "TensorBoard for training visualisation and hyperparameter tuning"
   - "SavedModel format for language-agnostic model export"
-  - "Full pipeline tools — TFX, TensorFlow Data Validation, TensorFlow Transform"
+  - "Full pipeline tools: TFX, TensorFlow Data Validation, TensorFlow Transform"
 install:
   pip: "pip install tensorflow"
   conda: "conda install -c conda-forge tensorflow"
@@ -69,4 +70,4 @@ model.save('mnist_model.keras')
 
 ## When to use
 
-TensorFlow is the right choice when production deployment is the primary concern — TF Serving, TFLite for mobile, and TFX pipelines are unmatched. Google's TPU infrastructure also runs TensorFlow natively. For research and experimentation, PyTorch has become the dominant choice due to its Pythonic API and HuggingFace ecosystem. If you're primarily using pretrained models (LLMs, vision transformers), PyTorch + HuggingFace Transformers is more practical.
+TensorFlow is the right choice when production deployment is the primary concern, TF Serving, TFLite for mobile, and TFX pipelines are unmatched. Google's TPU infrastructure also runs TensorFlow natively. For research and experimentation, PyTorch has become the dominant choice due to its Pythonic API and HuggingFace ecosystem. If you're primarily using pretrained models (LLMs, vision transformers), PyTorch + HuggingFace Transformers is more practical.

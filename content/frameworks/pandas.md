@@ -1,8 +1,9 @@
 ---
 name: Pandas
 slug: pandas
+rank: 94
 language: python
-description: Fast, flexible data analysis library — DataFrames, time series, and data wrangling for Python.
+description: Fast, flexible data analysis library, DataFrames, time series, and data wrangling for Python.
 logo: https://upload.wikimedia.org/wikipedia/commons/e/ed/Pandas_logo.svg
 website: https://pandas.pydata.org
 github: pandas-dev/pandas
@@ -14,7 +15,7 @@ tool_type: data
 tags: [data, data-science, dataframe, etl, analysis, python, wrangling]
 related_frameworks: [numpy, scikit-learn, polars]
 features:
-  - "DataFrame and Series — labelled, flexible data structures"
+  - "DataFrame and Series: labelled, flexible data structures"
   - "Read/write CSV, Excel, SQL, Parquet, JSON, and HDF5"
   - "GroupBy, merge, join, pivot_table for SQL-like data manipulation"
   - "Time series support with DatetimeIndex and resampling"
@@ -27,7 +28,7 @@ install:
   conda: "conda install pandas"
 ---
 
-Pandas is the foundation of Python data science — its DataFrame structure brings SQL-like operations (groupby, merge, pivot) and time series handling to Python. It reads and writes CSV, Excel, SQL, Parquet, and JSON. For larger datasets that don't fit in RAM or need better performance, Polars and Dask offer faster or distributed alternatives with a similar API.
+Pandas is the foundation of Python data science, its DataFrame structure brings SQL-like operations (groupby, merge, pivot) and time series handling to Python. It reads and writes CSV, Excel, SQL, Parquet, and JSON. For larger datasets that don't fit in RAM or need better performance, Polars and Dask offer faster or distributed alternatives with a similar API.
 
 ## Quick start
 

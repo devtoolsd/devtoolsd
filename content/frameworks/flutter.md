@@ -1,6 +1,7 @@
 ---
 name: Flutter
 slug: flutter
+rank: 92
 language: dart
 description: Google's UI toolkit for building natively compiled apps for mobile, web, and desktop from a single Dart codebase.
 logo: https://upload.wikimedia.org/wikipedia/commons/1/17/Google-flutter-logo.png
@@ -15,9 +16,9 @@ tags: [mobile, ios, android, cross-platform, dart, desktop, web, google]
 related_frameworks: [react-native, ionic]
 features:
   - "Single codebase for iOS, Android, web, macOS, Windows, and Linux"
-  - "Impeller graphics engine — renders every pixel directly, no native widgets"
+  - "Impeller graphics engine: renders every pixel directly, no native widgets"
   - "Hot reload and hot restart for instant UI feedback during development"
-  - "Rich widget library — Material Design and Cupertino (iOS-style) built in"
+  - "Rich widget library: Material Design and Cupertino (iOS-style) built in"
   - "Dart's strong typing and null safety for reliable codebases"
   - "Platform channels for calling native Swift/Kotlin code"
   - "Riverpod, Bloc, and Provider for state management"
@@ -26,7 +27,7 @@ install:
   flutter: "flutter create my_app && cd my_app && flutter run"
 ---
 
-Flutter renders UI with its own Impeller graphics engine rather than native widgets — every pixel is Flutter's, enabling pixel-perfect consistency across platforms. Hot reload, a rich widget library, and strong Dart tooling make it one of the fastest cross-platform UI development experiences. Flutter is used at Google, BMW, eBay, and thousands of apps on the App Store and Play Store.
+Flutter renders UI with its own Impeller graphics engine rather than native widgets, every pixel is Flutter's, enabling pixel-perfect consistency across platforms. Hot reload, a rich widget library, and strong Dart tooling make it one of the fastest cross-platform UI development experiences. Flutter is used at Google, BMW, eBay, and thousands of apps on the App Store and Play Store.
 
 ## Quick start
 

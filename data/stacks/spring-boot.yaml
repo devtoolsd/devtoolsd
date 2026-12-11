@@ -1,0 +1,31 @@
+name: Spring Boot Stack
+slug: spring-boot
+rank: 78
+description: "Enterprise Java and Kotlin services with Spring Boot, PostgreSQL, Kafka, and Kubernetes, the backbone of many large companies."
+long_description: |
+  Spring Boot packages the Spring ecosystem into a fast way to build production services. Starters wire up web servers, data access, security, and metrics, and Hibernate or Spring Data covers persistence. Java and Kotlin are both well supported.
+
+  Large organizations pair it with Kafka for events, PostgreSQL for data, and Kubernetes for deployment, with Maven or Gradle for builds. Native image compilation and virtual threads in recent Java versions improve startup and concurrency.
+
+  - **Spring Boot** with Spring Data and Security
+  - **PostgreSQL** with Hibernate
+  - **Kafka** for messaging
+  - **Maven or Gradle**
+  - **Docker and Kubernetes**
+
+color: "#98c379"
+tools:
+  - postgresql
+  - apache-kafka
+  - docker
+  - kubernetes
+  - maven
+  - gradle
+language: java
+frameworks: [spring-boot, hibernate, junit, mockito]
+
+tags:
+  - java
+  - kotlin
+  - enterprise
+  - microservices

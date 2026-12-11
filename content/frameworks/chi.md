@@ -1,8 +1,9 @@
 ---
 name: Chi
 slug: chi
+rank: 52
 language: go
-description: Lightweight, idiomatic Go router — composable middleware, 100% net/http compatibility, zero external dependencies.
+description: Lightweight, idiomatic Go router, composable middleware, 100% net/http compatibility, zero external dependencies.
 website: https://go-chi.io
 github: go-chi/chi
 year: 2015
@@ -13,8 +14,8 @@ tool_type: web
 tags: [backend, go, router, middleware, stdlib, idiomatic, minimal]
 related_frameworks: [gin, echo, fiber]
 features:
-  - "100% compatible with `net/http` — any `http.Handler` or `http.HandlerFunc` works"
-  - "Zero external dependencies — only uses Go standard library"
+  - "100% compatible with `net/http`: any `http.Handler` or `http.HandlerFunc` works"
+  - "Zero external dependencies: only uses Go standard library"
   - "Composable middleware groups via `r.Use()` and `r.Group()`"
   - "Context-based URL parameters via `chi.URLParam(r, \"id\")`"
   - "Route subrouters for modular application structure"
@@ -25,7 +26,7 @@ install:
   go: "go get github.com/go-chi/chi/v5"
 ---
 
-Chi is built entirely on Go's standard `net/http` interface — any existing `http.Handler` works without modification. Its composable middleware groups, context-based routing, and zero external dependencies make it the choice of developers who want Go's stdlib performance with cleaner routing ergonomics. Chi is particularly popular for building APIs that need to stay close to the standard library while scaling to larger codebases.
+Chi is built entirely on Go's standard `net/http` interface, any existing `http.Handler` works without modification. Its composable middleware groups, context-based routing, and zero external dependencies make it the choice of developers who want Go's stdlib performance with cleaner routing ergonomics. Chi is particularly popular for building APIs that need to stay close to the standard library while scaling to larger codebases.
 
 ## Quick start
 

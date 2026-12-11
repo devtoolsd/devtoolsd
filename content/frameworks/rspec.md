@@ -1,8 +1,9 @@
 ---
 name: RSpec
 slug: rspec
+rank: 68
 language: ruby
-description: Behaviour-driven development testing framework for Ruby — readable `describe/it/expect` DSL and the standard for Rails testing.
+description: Behaviour-driven development testing framework for Ruby, readable `describe/it/expect` DSL and the standard for Rails testing.
 website: https://rspec.info
 github: rspec/rspec
 year: 2005
@@ -13,12 +14,12 @@ tool_type: testing
 tags: [testing, ruby, bdd, rails, unit-testing, integration-testing]
 related_frameworks: [minitest]
 features:
-  - "Readable BDD DSL — `describe`, `context`, `it`, `expect` form a specification"
+  - "Readable BDD DSL: `describe`, `context`, `it`, `expect` form a specification"
   - "`let` and `subject` for lazy-evaluated, DRY test data"
   - "Shared examples for reusing test cases across multiple classes"
-  - "Custom matchers — extend `expect` with domain-specific matchers"
+  - "Custom matchers: extend `expect` with domain-specific matchers"
   - "Focused and pending tests with `fdescribe`, `fit`, `xdescribe`"
-  - "Mocking and stubbing via `rspec-mocks` — `allow`, `expect`, `double`"
+  - "Mocking and stubbing via `rspec-mocks`: `allow`, `expect`, `double`"
   - "Integration with Rails via `rspec-rails`"
   - "Works with FactoryBot and Capybara for complete test coverage"
 install:
@@ -85,4 +86,4 @@ end
 
 ## When to use
 
-RSpec is the standard for Ruby and Rails projects — most Rails codebases use it. Its BDD style produces tests that serve as living documentation. Minitest is a lighter alternative built into Ruby's standard library, preferred by some teams for simplicity. For new Rails projects, RSpec + FactoryBot + Capybara is the proven stack. If you're greenfielding a non-Rails Ruby project, Minitest's simpler setup may be preferable.
+RSpec is the standard for Ruby and Rails projects, most Rails codebases use it. Its BDD style produces tests that serve as living documentation. Minitest is a lighter alternative built into Ruby's standard library, preferred by some teams for simplicity. For new Rails projects, RSpec + FactoryBot + Capybara is the proven stack. If you're greenfielding a non-Rails Ruby project, Minitest's simpler setup may be preferable.

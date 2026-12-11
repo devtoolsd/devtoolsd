@@ -1,5 +1,6 @@
 name: Django Stack
 slug: django
+rank: 84
 description: Python web stack with Django, PostgreSQL, Redis, and Celery for background tasks. Batteries-included and production-proven.
 long_description: |
   Django is Python's "batteries-included" web framework. The standard production stack pairs Django with:
@@ -13,15 +14,15 @@ long_description: |
   Django REST Framework (DRF) is commonly added to build REST APIs.
 color: "#092E20"
 tools:
-  - django
-  - python
   - postgresql
   - redis
+  - nginx
+  - docker
 related_stacks:
   - fastapi
-  - flask
+  - rails
 language: python
-frameworks: [django]
+frameworks: [django, django-rest-framework, celery]
 
 tags:
   - python

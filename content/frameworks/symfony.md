@@ -1,8 +1,9 @@
 ---
 name: Symfony
 slug: symfony
+rank: 72
 language: php
-description: Enterprise-grade PHP framework — reusable components powering Laravel, Drupal, Magento, and countless other PHP projects.
+description: Enterprise-grade PHP framework, reusable components powering Laravel, Drupal, Magento, and countless other PHP projects.
 logo: https://upload.wikimedia.org/wikipedia/commons/6/60/Symfony2.svg
 website: https://symfony.com
 github: symfony/symfony
@@ -14,12 +15,12 @@ tool_type: web
 tags: [backend, php, enterprise, components, api, fullstack]
 related_frameworks: [laravel, codeigniter, slim]
 features:
-  - "Reusable standalone components — used by Laravel, Drupal, Magento, phpBB"
+  - "Reusable standalone components: used by Laravel, Drupal, Magento, phpBB"
   - "Dependency injection container with auto-wiring"
-  - "Flex recipe system — install bundles with `composer req` and auto-configure"
-  - "Doctrine ORM integration — the standard PHP ORM"
+  - "Flex recipe system: install bundles with `composer req` and auto-configure"
+  - "Doctrine ORM integration: the standard PHP ORM"
   - "Twig templating engine"
-  - "API Platform — REST and GraphQL API framework built on Symfony"
+  - "API Platform: REST and GraphQL API framework built on Symfony"
   - "Console component for CLI commands"
   - "Messenger component for async jobs and event buses"
 install:
@@ -27,7 +28,7 @@ install:
   symfony: "symfony new my-app --version=lts"
 ---
 
-Symfony is both a full-stack framework and a collection of standalone PHP components — HttpFoundation, Console, DependencyInjection, EventDispatcher — that form the plumbing of the PHP ecosystem. Laravel, Drupal, Magento, and phpBB are all built on Symfony components. Its long-term support (LTS) releases and strict backward compatibility make it the enterprise PHP choice.
+Symfony is both a full-stack framework and a collection of standalone PHP components, HttpFoundation, Console, DependencyInjection, EventDispatcher, that form the plumbing of the PHP ecosystem. Laravel, Drupal, Magento, and phpBB are all built on Symfony components. Its long-term support (LTS) releases and strict backward compatibility make it the enterprise PHP choice.
 
 ## Quick start
 
@@ -80,4 +81,4 @@ class PostController extends AbstractController
 
 ## When to use
 
-Symfony is the right choice for large PHP enterprise applications, complex APIs (via API Platform), and projects that need long-term stability and LTS support. Its component architecture makes it the foundation of the PHP ecosystem — knowing Symfony components gives you insight into Laravel, Drupal, and Sylius. For smaller projects, Laravel's developer experience is faster. For pure REST APIs, API Platform (Symfony-based) is the best PHP option.
+Symfony is the right choice for large PHP enterprise applications, complex APIs (via API Platform), and projects that need long-term stability and LTS support. Its component architecture makes it the foundation of the PHP ecosystem, knowing Symfony components gives you insight into Laravel, Drupal, and Sylius. For smaller projects, Laravel's developer experience is faster. For pure REST APIs, API Platform (Symfony-based) is the best PHP option.

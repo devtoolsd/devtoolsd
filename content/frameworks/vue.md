@@ -1,8 +1,9 @@
 ---
 name: Vue
 slug: vue
+rank: 93
 language: javascript
-description: Progressive JavaScript framework for building UIs — approachable, flexible, and incrementally adoptable.
+description: Progressive JavaScript framework for building UIs, approachable, flexible, and incrementally adoptable.
 logo: https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg
 website: https://vuejs.org
 github: vuejs/core
@@ -14,14 +15,14 @@ tool_type: web
 tags: [ui, frontend, spa, sfc, components, progressive]
 related_frameworks: [react, nuxt, svelte]
 features:
-  - "Single File Components (.vue) — template, script, and styles in one file"
+  - "Single File Components (.vue): template, script, and styles in one file"
   - "Composition API with `<script setup>` for clean, reusable logic"
-  - "Reactive system — `ref()` and `reactive()` for fine-grained reactivity"
-  - "Progressive adoption — drop a `<script>` tag or build a full SPA"
+  - "Reactive system: `ref()` and `reactive()` for fine-grained reactivity"
+  - "Progressive adoption: drop a `<script>` tag or build a full SPA"
   - "Scoped CSS, CSS Modules, and CSS-in-JS all supported"
   - "Built-in transitions and animation system"
   - "Official ecosystem: Vue Router, Pinia (state), Vite (build tool)"
-  - "TypeScript support built in — no extra config needed"
+  - "TypeScript support built in: no extra config needed"
 install:
   npm: "npm create vue@latest my-app"
   yarn: "yarn create vue my-app"

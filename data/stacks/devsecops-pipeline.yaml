@@ -1,0 +1,38 @@
+name: DevSecOps Pipeline
+slug: devsecops-pipeline
+rank: 70
+description: "Security checks built into delivery: static analysis, dependency and container scanning, secret detection, signing, and policy for infrastructure code."
+long_description: |
+  Security works best when it runs on every commit instead of once a quarter. Semgrep and SonarQube find bugs in code, Trivy and Snyk scan containers and dependencies, and Gitleaks catches secrets before they land in history. Checkov reviews Terraform and Kubernetes manifests for risky settings.
+
+  Supply chain controls come next: Syft produces a software bill of materials, Cosign signs images, and Dependabot or Renovate keep dependencies current. Store secrets in Vault or encrypt them with SOPS. Start by failing builds only on high severity findings, otherwise teams learn to ignore the noise.
+
+  - **Code**: Semgrep and SonarQube
+  - **Dependencies and images**: Trivy, Snyk, Dependabot, Renovate
+  - **Secrets**: Gitleaks, Vault, SOPS
+  - **Supply chain**: Syft SBOMs and Cosign signatures
+  - **Infrastructure**: Checkov
+color: "#e06c75"
+tools:
+  - github-actions
+  - semgrep
+  - sonarqube
+  - trivy
+  - snyk
+  - gitleaks
+  - syft
+  - cosign
+  - dependabot
+  - renovate
+  - vault
+  - checkov
+  - sops
+related_stacks:
+  - kubernetes-platform
+  - observability
+
+tags:
+  - security
+  - devsecops
+  - ci-cd
+  - supply-chain

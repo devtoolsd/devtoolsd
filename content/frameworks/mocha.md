@@ -1,8 +1,9 @@
 ---
 name: Mocha
 slug: mocha
+rank: 66
 language: javascript
-description: Flexible JavaScript test runner — browser and Node.js support, unopinionated about assertions and mocking.
+description: Flexible JavaScript test runner, browser and Node.js support, unopinionated about assertions and mocking.
 website: https://mochajs.org
 github: mochajs/mocha
 year: 2011
@@ -13,10 +14,10 @@ tool_type: testing
 tags: [testing, javascript, nodejs, bdd, tdd, browser, flexible]
 related_frameworks: [jest, vitest, chai]
 features:
-  - "BDD and TDD interfaces — `describe()`/`it()` or `suite()`/`test()`"
-  - "Unopinionated — pair with Chai, assert, or any assertion library"
-  - "Async support — Promises, async/await, and callbacks"
-  - "Flexible reporter system — spec, dot, tap, nyan, json, junit"
+  - "BDD and TDD interfaces: `describe()`/`it()` or `suite()`/`test()`"
+  - "Unopinionated: pair with Chai, assert, or any assertion library"
+  - "Async support: Promises, async/await, and callbacks"
+  - "Flexible reporter system: spec, dot, tap, nyan, json, junit"
   - "Browser test runner support"
   - "Retry flaky tests with `--retries`"
   - "Parallel test execution with `--parallel` flag"
@@ -26,7 +27,7 @@ install:
   yarn: "yarn add -D mocha chai"
 ---
 
-Mocha is a flexible test runner that doesn't include assertions or mocking — you pair it with Chai for assertions and Sinon for spies. This flexibility made it the dominant Node.js testing framework before Jest's rise. It remains widely used in projects that prefer modular testing toolchains, in browser environments, and in older codebases.
+Mocha is a flexible test runner that doesn't include assertions or mocking, you pair it with Chai for assertions and Sinon for spies. This flexibility made it the dominant Node.js testing framework before Jest's rise. It remains widely used in projects that prefer modular testing toolchains, in browser environments, and in older codebases.
 
 ## Quick start
 

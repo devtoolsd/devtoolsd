@@ -1,8 +1,9 @@
 ---
 name: PyTorch
 slug: pytorch
+rank: 95
 language: python
-description: Dynamic neural network framework from Meta — the dominant platform for ML research and increasingly for production.
+description: Dynamic neural network framework from Meta, the dominant platform for ML research and increasingly for production.
 logo: https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg
 website: https://pytorch.org
 github: pytorch/pytorch
@@ -14,20 +15,20 @@ tool_type: data
 tags: [ml, ai, deep-learning, research, gpu, python, meta, dynamic]
 related_frameworks: [tensorflow, keras, jax]
 features:
-  - "Dynamic computation graph — define-by-run, debug with standard Python tools"
-  - "Autograd — automatic differentiation for any computation graph"
-  - "CUDA acceleration — move tensors to GPU with `.to('cuda')`"
+  - "Dynamic computation graph: define-by-run, debug with standard Python tools"
+  - "Autograd: automatic differentiation for any computation graph"
+  - "CUDA acceleration: move tensors to GPU with `.to('cuda')`"
   - "`torch.nn` module system for building neural network layers"
   - "DataLoader and Dataset abstractions for efficient data pipelines"
   - "TorchScript for exporting models to production without Python"
   - "torch.compile (PyTorch 2.0) for significant speedups with no code changes"
-  - "Vast ecosystem — HuggingFace Transformers, Lightning, torchvision, torchaudio"
+  - "Vast ecosystem: HuggingFace Transformers, Lightning, torchvision, torchaudio"
 install:
   pip: "pip install torch torchvision torchaudio"
   conda: "conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia"
 ---
 
-PyTorch's dynamic computation graph ("define-by-run") makes debugging neural networks intuitive — you use standard Python control flow and `print()` statements. It became the dominant framework for ML research and, with TorchServe and `torch.compile`, is now widely used in production at Meta, Tesla, and OpenAI. Most modern LLMs (including GPT, LLaMA, and Mistral) are built and trained in PyTorch.
+PyTorch's dynamic computation graph ("define-by-run") makes debugging neural networks intuitive, you use standard Python control flow and `print()` statements. It became the dominant framework for ML research and, with TorchServe and `torch.compile`, is now widely used in production at Meta, Tesla, and OpenAI. Most modern LLMs (including GPT, LLaMA, and Mistral) are built and trained in PyTorch.
 
 ## Quick start
 

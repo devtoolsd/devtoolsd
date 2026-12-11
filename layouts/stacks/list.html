@@ -3,7 +3,7 @@
 {{ range $path, $data := hugo.Data.stacks }}
   {{ $stacks = $stacks | append $data }}
 {{ end }}
-{{ $stacks = sort $stacks "name" }}
+{{ $stacks = sort (sort $stacks "name" "asc") "rank" "desc" }}
 
 {{/* Collect filter values */}}
 {{ $allLangs  := slice }}

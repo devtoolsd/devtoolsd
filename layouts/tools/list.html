@@ -1,6 +1,5 @@
 {{ define "main" }}
-{{ $tools := where .Site.RegularPages "Section" "tools" }}
-{{ $tools = sort $tools "Params.name" "asc" }}
+{{ $tools := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "tools") }}
 
 {{/* Collect unique filter values */}}
 {{ $allCats := slice }}

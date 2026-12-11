@@ -1,0 +1,39 @@
+name: Kubernetes Platform Stack
+slug: kubernetes-platform
+rank: 80
+description: "A cloud-native platform: infrastructure as code, Kubernetes, GitOps delivery, networking, security scanning, and secrets."
+long_description: |
+  Platform teams commonly assemble the same set of pieces. Terraform or OpenTofu provisions the cluster, Helm packages applications, and Argo CD or Flux keeps the cluster in sync with Git. Cilium provides networking, and Prometheus and Grafana provide visibility.
+
+  Security is part of the pipeline: Trivy scans images, Cosign signs them, and Vault or SOPS manages secrets. The stack is powerful and carries real operational weight, so adopt it when you have the scale and the people to run it.
+
+  - **Terraform or OpenTofu** for infrastructure
+  - **Kubernetes, Helm, Argo CD** for delivery
+  - **Cilium** for networking
+  - **Prometheus and Grafana** for monitoring
+  - **Trivy, Cosign, Vault** for security
+
+color: "#61afef"
+tools:
+  - terraform
+  - opentofu
+  - kubernetes
+  - helm
+  - argo-cd
+  - flux
+  - cilium
+  - prometheus
+  - grafana
+  - trivy
+  - cosign
+  - vault
+related_stacks:
+  - observability
+language: go
+frameworks: []
+
+tags:
+  - kubernetes
+  - devops
+  - gitops
+  - platform

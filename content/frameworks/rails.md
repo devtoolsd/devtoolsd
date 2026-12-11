@@ -1,8 +1,9 @@
 ---
 name: Ruby on Rails
 slug: rails
+rank: 89
 language: ruby
-description: Full-stack web framework that popularised convention over configuration — MVC, ActiveRecord ORM, and developer productivity by default.
+description: Full-stack web framework that popularised convention over configuration, MVC, ActiveRecord ORM, and developer productivity by default.
 logo: https://upload.wikimedia.org/wikipedia/commons/6/62/Ruby_On_Rails_Logo.svg
 website: https://rubyonrails.org
 github: rails/rails
@@ -14,20 +15,20 @@ tool_type: web
 tags: [backend, fullstack, mvc, orm, ruby, web, productivity]
 related_frameworks: [sinatra, django, laravel]
 features:
-  - "Convention over configuration — sensible defaults for everything"
+  - "Convention over configuration: sensible defaults for everything"
   - "ActiveRecord ORM with migrations, validations, and associations"
   - "Scaffolding generates CRUD controllers, views, and models instantly"
   - "Action Cable for WebSockets and Hotwire for live page updates"
   - "Asset pipeline and import maps for JavaScript and CSS"
   - "Built-in testing with Minitest, fixtures, and system tests"
-  - "Strong security defaults — CSRF, SQL injection, XSS protection"
+  - "Strong security defaults: CSRF, SQL injection, XSS protection"
   - "Active Job, Action Mailer, and Active Storage included"
 install:
   gem: "gem install rails"
   bundler: "bundle add rails"
 ---
 
-Rails introduced convention over configuration and DRY principles to web development, enabling a full CRUD application in minutes. It powers Shopify, GitHub (historically), and Basecamp. Rails' opinionated defaults — ActiveRecord, Action Cable, Hotwire — cover everything from the database to real-time updates. Its `rails generate` scaffold command remains one of the most productive ways to bootstrap a new resource.
+Rails introduced convention over configuration and DRY principles to web development, enabling a full CRUD application in minutes. It powers Shopify, GitHub (historically), and Basecamp. Rails' opinionated defaults, ActiveRecord, Action Cable, Hotwire, cover everything from the database to real-time updates. Its `rails generate` scaffold command remains one of the most productive ways to bootstrap a new resource.
 
 ## Quick start
 

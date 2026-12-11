@@ -1,8 +1,9 @@
 ---
 name: Echo
 slug: echo
+rank: 58
 language: go
-description: High-performance, extensible Go web framework — minimalist API with automatic TLS, WebSocket support, and data binding.
+description: High-performance, extensible Go web framework, minimalist API with automatic TLS, WebSocket support, and data binding.
 website: https://echo.labstack.com
 github: labstack/echo
 year: 2015
@@ -13,9 +14,9 @@ tool_type: web
 tags: [backend, go, api, rest, websocket, minimalist, middleware]
 related_frameworks: [gin, fiber, chi]
 features:
-  - "Extensible middleware — built-in Logger, Recover, CORS, JWT, rate-limiter"
+  - "Extensible middleware: built-in Logger, Recover, CORS, JWT, rate-limiter"
   - "Automatic TLS via Let's Encrypt with `e.StartAutoTLS()`"
-  - "Data binding via struct tags — JSON, XML, form, query params"
+  - "Data binding via struct tags: JSON, XML, form, query params"
   - "WebSocket support built in"
   - "Route grouping with shared middleware"
   - "Custom context for adding request-scoped data"
@@ -25,7 +26,7 @@ install:
   go: "go get github.com/labstack/echo/v4"
 ---
 
-Echo sits between Gin's popularity and Fiber's performance — a clean, extensible API with auto TLS via Let's Encrypt, WebSocket support, and a straightforward middleware system. Its context-based API and data binding via struct tags make building REST APIs idiomatic in Go. Echo's automatic TLS feature is particularly convenient for small services that need HTTPS without managing certificates manually.
+Echo sits between Gin's popularity and Fiber's performance, a clean, extensible API with auto TLS via Let's Encrypt, WebSocket support, and a straightforward middleware system. Its context-based API and data binding via struct tags make building REST APIs idiomatic in Go. Echo's automatic TLS feature is particularly convenient for small services that need HTTPS without managing certificates manually.
 
 ## Quick start
 

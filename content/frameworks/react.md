@@ -1,6 +1,7 @@
 ---
 name: React
 slug: react
+rank: 100
 language: javascript
 description: Declarative UI library from Meta for building component-based web interfaces.
 logo: https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg
@@ -14,12 +15,12 @@ tool_type: web
 tags: [ui, frontend, spa, jsx, components, meta]
 related_frameworks: [nextjs, vue, svelte]
 features:
-  - "Component-based architecture — build encapsulated pieces, compose them into complex UIs"
+  - "Component-based architecture: build encapsulated pieces, compose them into complex UIs"
   - "Virtual DOM for efficient updates and reconciliation"
-  - "JSX — write HTML-like syntax directly inside JavaScript"
-  - "Hooks API — useState, useEffect, useContext, and custom hooks"
+  - "JSX: write HTML-like syntax directly inside JavaScript"
+  - "Hooks API: useState, useEffect, useContext, and custom hooks"
   - "Unidirectional data flow for predictable state management"
-  - "Rich ecosystem — React Router, TanStack Query, Zustand, Redux"
+  - "Rich ecosystem: React Router, TanStack Query, Zustand, Redux"
   - "Server Components and Suspense for streaming and async rendering"
   - "React Native reuses the same component model for mobile apps"
 install:
@@ -28,7 +29,7 @@ install:
   pnpm: "pnpm create vite my-app --template react"
 ---
 
-React introduced the component model to mainstream frontend development and remains the most widely used UI library in the world. Its declarative approach — describe what the UI should look like for a given state and let React figure out the DOM updates — replaced the imperative jQuery era. React underpins Next.js, Remix, Gatsby, and Expo, giving it an enormous ecosystem of tooling, patterns, and community support.
+React introduced the component model to mainstream frontend development and remains the most widely used UI library in the world. Its declarative approach, describe what the UI should look like for a given state and let React figure out the DOM updates, replaced the imperative jQuery era. React underpins Next.js, Remix, Gatsby, and Expo, giving it an enormous ecosystem of tooling, patterns, and community support.
 
 ## Quick start
 

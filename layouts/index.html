@@ -1,19 +1,19 @@
 {{ define "main" }}
-{{ $tools       := where .Site.RegularPages "Section" "tools" }}
-{{ $books       := where .Site.RegularPages "Section" "books" }}
-{{ $courses     := where .Site.RegularPages "Section" "courses" }}
-{{ $resources   := where .Site.RegularPages "Section" "resources" }}
-{{ $languages   := where .Site.RegularPages "Section" "languages" }}
-{{ $frameworks  := where .Site.RegularPages "Section" "frameworks" }}
-{{ $paths       := where .Site.RegularPages "Section" "paths" }}
-{{ $libraries   := where .Site.RegularPages "Section" "libraries" }}
-{{ $newsletters := where .Site.RegularPages "Section" "newsletters" }}
+{{ $tools       := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "tools") }}
+{{ $books       := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "books") }}
+{{ $courses     := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "courses") }}
+{{ $resources   := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "resources") }}
+{{ $languages   := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "languages") }}
+{{ $frameworks  := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "frameworks") }}
+{{ $paths       := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "paths") }}
+{{ $libraries   := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "libraries") }}
+{{ $newsletters := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "newsletters") }}
 
 {{ $stacks := slice }}
 {{ range $path, $data := hugo.Data.stacks }}
   {{ $stacks = $stacks | append $data }}
 {{ end }}
-{{ $stacks = sort $stacks "name" }}
+{{ $stacks = sort (sort $stacks "name" "asc") "rank" "desc" }}
 
 {{/* collect unique filter values from actual content */}}
 {{ $allTypes    := slice }}

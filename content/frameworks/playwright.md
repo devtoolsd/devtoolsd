@@ -1,8 +1,9 @@
 ---
 name: Playwright
 slug: playwright
+rank: 87
 language: typescript
-description: End-to-end browser testing framework from Microsoft — reliable, fast, and supports Chromium, Firefox, and WebKit.
+description: End-to-end browser testing framework from Microsoft, reliable, fast, and supports Chromium, Firefox, and WebKit.
 logo: https://playwright.dev/img/playwright-logo.svg
 website: https://playwright.dev
 github: microsoft/playwright
@@ -14,12 +15,12 @@ tool_type: testing
 tags: [testing, e2e, browser, automation, typescript, microsoft, cross-browser]
 related_frameworks: [cypress, selenium]
 features:
-  - "Supports Chromium, Firefox, and WebKit (Safari engine) — one test suite"
-  - "Auto-wait — no manual sleeps or waits for elements to be ready"
+  - "Supports Chromium, Firefox, and WebKit (Safari engine): one test suite"
+  - "Auto-wait: no manual sleeps or waits for elements to be ready"
   - "Parallel test execution across workers and browsers"
-  - "Codegen — record browser interactions and generate test code"
+  - "Codegen: record browser interactions and generate test code"
   - "Screenshots, videos, and trace viewer for debugging failures"
-  - "API testing mode — test HTTP endpoints without a browser"
+  - "API testing mode: test HTTP endpoints without a browser"
   - "Mobile viewport simulation for responsive testing"
   - "Playwright Test report with built-in retry and error analysis"
 install:
@@ -27,7 +28,7 @@ install:
   yarn: "yarn create playwright"
 ---
 
-Playwright auto-waits for elements to be ready before interacting, eliminating flaky tests caused by timing issues. It supports parallel test execution across Chromium, Firefox, and WebKit — including mobile viewports. Its codegen tool records browser interactions and generates test code, making it accessible to non-programmers. The Trace Viewer provides a full timeline of test execution for debugging.
+Playwright auto-waits for elements to be ready before interacting, eliminating flaky tests caused by timing issues. It supports parallel test execution across Chromium, Firefox, and WebKit, including mobile viewports. Its codegen tool records browser interactions and generates test code, making it accessible to non-programmers. The Trace Viewer provides a full timeline of test execution for debugging.
 
 ## Quick start
 

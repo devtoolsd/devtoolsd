@@ -1,0 +1,11 @@
+{{- /*
+  Sort a collection of pages by `rank` (1-100, higher = more important),
+  falling back to name A-Z for equal ranks. Pages with no rank sort last.
+
+  Usage: {{ $tools := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "tools") }}
+
+  Hugo's sort is stable, so sorting by name first and by rank second keeps the
+  alphabetical order inside every rank bucket.
+*/ -}}
+{{- $byName := sort . "Params.name" "asc" -}}
+{{- return (sort $byName "Params.rank" "desc") -}}

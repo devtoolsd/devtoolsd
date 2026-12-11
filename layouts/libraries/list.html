@@ -1,6 +1,5 @@
 {{ define "main" }}
-{{ $libs := where .Site.RegularPages "Section" "libraries" }}
-{{ $libs  = sort $libs "Params.name" "asc" }}
+{{ $libs := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "libraries") }}
 
 {{/* Collect unique filter values */}}
 {{ $allLangs := slice }}

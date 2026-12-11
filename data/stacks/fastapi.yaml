@@ -1,0 +1,33 @@
+name: FastAPI Stack
+slug: fastapi
+rank: 80
+description: "Modern Python APIs with FastAPI, Pydantic, SQLAlchemy, and PostgreSQL, run with uv and packaged in Docker."
+long_description: |
+  FastAPI turns Python type hints into validated requests and interactive documentation, which is why it became the default for new Python services. Pair it with SQLAlchemy for the database, Pydantic models at the edges, and Postgres as the system of record, with Redis where you need caching or queues.
+
+  Use uv to manage dependencies and Ruff for linting, test with pytest, and ship as a container. It is also the usual backend for AI features, since the same service can call model APIs and expose tools to agents.
+
+  - **FastAPI and Pydantic** for the API layer
+  - **SQLAlchemy** with Alembic migrations
+  - **PostgreSQL and Redis** for data and caching
+  - **uv, Ruff, pytest** for tooling
+  - **Docker** for deployment
+
+color: "#56b6c2"
+tools:
+  - postgresql
+  - redis
+  - docker
+  - uv
+  - ruff
+related_stacks:
+  - django
+  - ai-agents
+language: python
+frameworks: [fastapi, sqlalchemy, pytest, celery]
+
+tags:
+  - python
+  - api
+  - async
+  - rest

@@ -1,8 +1,9 @@
 ---
 name: Actix Web
 slug: actix-web
+rank: 70
 language: rust
-description: Powerful, high-performance Rust web framework — async-first, type-safe extractors, and consistently ranked among the world's fastest web servers.
+description: Powerful, high-performance Rust web framework, async-first, type-safe extractors, and consistently ranked among the world's fastest web servers.
 logo: https://actix.rs/img/logo.png
 website: https://actix.rs
 github: actix/actix-web
@@ -15,7 +16,7 @@ tags: [backend, rust, performance, async, api, rest, type-safe]
 related_frameworks: [axum, rocket]
 features:
   - "Consistently top-ranked in TechEmpower benchmarks"
-  - "Type-safe extractors — `web::Json<T>`, `web::Path<T>`, `web::Query<T>`"
+  - "Type-safe extractors: `web::Json<T>`, `web::Path<T>`, `web::Query<T>`"
   - "Middleware system with request/response transformation"
   - "Built-in WebSocket support via actor system"
   - "App state sharing via `web::Data<T>` with `Arc` under the hood"
@@ -26,7 +27,7 @@ install:
   cargo: "cargo add actix-web"
 ---
 
-Actix Web consistently tops the TechEmpower benchmarks. Its extractor pattern — `web::Json<T>`, `web::Path<T>`, `web::Query<T>` — provides zero-overhead type-safe request parsing. Actix's actor system underpins WebSocket handling and stateful connections. It is the most widely deployed Rust web framework in production.
+Actix Web consistently tops the TechEmpower benchmarks. Its extractor pattern, `web::Json<T>`, `web::Path<T>`, `web::Query<T>`, provides zero-overhead type-safe request parsing. Actix's actor system underpins WebSocket handling and stateful connections. It is the most widely deployed Rust web framework in production.
 
 ## Quick start
 
@@ -78,4 +79,4 @@ async fn main() -> std::io::Result<()> {
 
 ## When to use
 
-Actix Web is the choice when raw throughput is critical — high-volume APIs, proxies, or services where latency matters. Rust's ownership model guarantees memory safety without GC pauses. For a more ergonomic Rust API with Tower middleware compatibility, Axum is worth comparing. Both are production-ready; the choice is mainly ecosystem preference (Tower vs Actix actors).
+Actix Web is the choice when raw throughput is critical, high-volume APIs, proxies, or services where latency matters. Rust's ownership model guarantees memory safety without GC pauses. For a more ergonomic Rust API with Tower middleware compatibility, Axum is worth comparing. Both are production-ready; the choice is mainly ecosystem preference (Tower vs Actix actors).

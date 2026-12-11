@@ -1,8 +1,9 @@
 ---
 name: Gatsby
 slug: gatsby
+rank: 55
 language: javascript
-description: React-based static site generator with a GraphQL data layer — pioneered the JAMstack approach for content-heavy websites.
+description: React-based static site generator with a GraphQL data layer, pioneered the JAMstack approach for content-heavy websites.
 logo: https://upload.wikimedia.org/wikipedia/commons/d/d6/Gatsby.png
 website: https://gatsbyjs.com
 github: gatsbyjs/gatsby
@@ -14,11 +15,11 @@ tool_type: web
 tags: [static, react, graphql, jamstack, frontend, cms, performance]
 related_frameworks: [nextjs, astro, remix, react]
 features:
-  - "GraphQL data layer — query CMS, APIs, and files with a unified API"
+  - "GraphQL data layer: query CMS, APIs, and files with a unified API"
   - "Rich plugin ecosystem for images, PWA, CMS integrations"
-  - "Incremental builds — only rebuild pages that changed"
-  - "Gatsby Image — automatic lazy loading, WebP, and responsive sizes"
-  - "Partial hydration (Gatsby 5) — only hydrate components that need JS"
+  - "Incremental builds: only rebuild pages that changed"
+  - "Gatsby Image: automatic lazy loading, WebP, and responsive sizes"
+  - "Partial hydration (Gatsby 5): only hydrate components that need JS"
   - "Slice API for shared UI sections built once and inserted across pages"
   - "Works with Contentful, Sanity, WordPress, and most headless CMSes"
   - "Built-in PWA manifest and offline plugin"

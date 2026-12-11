@@ -1,6 +1,5 @@
 {{ define "main" }}
-{{ $resources := where .Site.RegularPages "Section" "resources" }}
-{{ $resources  = sort $resources "Params.name" "asc" }}
+{{ $resources := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "resources") }}
 
 {{/* Collect filter values */}}
 {{ $allTypes  := slice }}

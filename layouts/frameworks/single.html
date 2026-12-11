@@ -5,21 +5,21 @@
 {{ $langPage := .Site.GetPage (printf "/languages/%s/" $p.language) }}
 
 {{ $fwTools := slice }}
-{{ range where .Site.RegularPages "Section" "tools" }}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "tools") }}
   {{ if in .Params.frameworks $slug }}
     {{ $fwTools = $fwTools | append . }}
   {{ end }}
 {{ end }}
 
 {{ $fwBooks := slice }}
-{{ range where .Site.RegularPages "Section" "books" }}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "books") }}
   {{ if eq .Params.framework $slug }}
     {{ $fwBooks = $fwBooks | append . }}
   {{ end }}
 {{ end }}
 
 {{ $fwCourses := slice }}
-{{ range where .Site.RegularPages "Section" "courses" }}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "courses") }}
   {{ if eq .Params.framework $slug }}
     {{ $fwCourses = $fwCourses | append . }}
   {{ end }}
@@ -33,7 +33,7 @@
 {{ end }}
 
 {{ $fwLibs := slice }}
-{{ range where .Site.RegularPages "Section" "libraries" }}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "libraries") }}
   {{ if in .Params.frameworks $slug }}
     {{ $fwLibs = $fwLibs | append . }}
   {{ end }}
@@ -142,7 +142,7 @@
       {{ if $fwStacks }}
       <h2>// stacks using {{ $p.name }}</h2>
       <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-        {{ range $fwStacks }}
+        {{ range (sort (sort $fwStacks "name" "asc") "rank" "desc") }}
         <a href="{{ printf "/stacks/%s/" .slug | relURL }}" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
           {{ if .color }}<span style="width:8px;height:8px;border-radius:50%;background:{{ .color }};flex-shrink:0"></span>{{ end }}
           <span style="font-weight:600;font-size:0.875rem">{{ .name }}</span>

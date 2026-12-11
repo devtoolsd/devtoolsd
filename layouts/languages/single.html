@@ -2,7 +2,7 @@
 {{ $p    := .Params }}
 {{ $slug := .File.BaseFileName }}
 
-{{ $frameworks := where .Site.RegularPages "Section" "frameworks" }}
+{{ $frameworks := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "frameworks") }}
 {{ $langFW     := slice }}
 {{ range $frameworks }}
   {{ if eq .Params.language $slug }}
@@ -10,7 +10,7 @@
   {{ end }}
 {{ end }}
 
-{{ $tools    := where .Site.RegularPages "Section" "tools" }}
+{{ $tools    := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "tools") }}
 {{ $langTools := slice }}
 {{ range $tools }}
   {{ if eq .Params.language $slug }}
@@ -18,7 +18,7 @@
   {{ end }}
 {{ end }}
 
-{{ $libs     := where .Site.RegularPages "Section" "libraries" }}
+{{ $libs     := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "libraries") }}
 {{ $langLibs := slice }}
 {{ range $libs }}
   {{ if eq .Params.language $slug }}
@@ -26,7 +26,7 @@
   {{ end }}
 {{ end }}
 
-{{ $books   := where .Site.RegularPages "Section" "books" }}
+{{ $books   := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "books") }}
 {{ $langBooks := slice }}
 {{ range $books }}
   {{ if eq .Params.language $slug }}
@@ -34,7 +34,7 @@
   {{ end }}
 {{ end }}
 
-{{ $courses    := where .Site.RegularPages "Section" "courses" }}
+{{ $courses    := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "courses") }}
 {{ $langCourses := slice }}
 {{ range $courses }}
   {{ if eq .Params.language $slug }}
@@ -42,7 +42,7 @@
   {{ end }}
 {{ end }}
 
-{{ $paths    := where .Site.RegularPages "Section" "paths" }}
+{{ $paths    := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "paths") }}
 {{ $langPaths := slice }}
 {{ range $paths }}
   {{ if eq .Params.language $slug }}
@@ -138,7 +138,7 @@
       {{ if $langStacks }}
       <h2>// stacks</h2>
       <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-        {{ range $langStacks }}
+        {{ range (sort (sort $langStacks "name" "asc") "rank" "desc") }}
         <a href="{{ printf "/stacks/%s/" .slug | relURL }}" class="card" style="text-decoration:none;padding:0.6rem 1rem;display:inline-flex;align-items:center;gap:0.5rem">
           {{ if .color }}<span style="width:8px;height:8px;border-radius:50%;background:{{ .color }};flex-shrink:0"></span>{{ end }}
           <span style="font-weight:600;font-size:0.875rem">{{ .name }}</span>

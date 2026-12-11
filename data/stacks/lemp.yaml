@@ -1,0 +1,33 @@
+name: LEMP Stack
+slug: lemp
+rank: 58
+description: "The classic Linux, Nginx, MySQL, and PHP stack that still runs a large part of the web, from WordPress to Laravel."
+long_description: |
+  LEMP swaps Apache for Nginx in the old LAMP recipe. Nginx serves static files and passes PHP requests to PHP-FPM, with MySQL or MariaDB for data. It runs well on a small server and is the setup behind countless WordPress and Laravel sites.
+
+  Add Redis for caching and sessions, Let's Encrypt for TLS, and Docker if you want reproducible environments. For managed convenience, platforms like Laravel Forge automate the server setup.
+
+  - **Linux** server
+  - **Nginx** with PHP-FPM
+  - **MySQL or MariaDB**
+  - **PHP** with Laravel or WordPress
+  - **Redis** for caching
+
+color: "#c678dd"
+tools:
+  - nginx
+  - mysql
+  - mariadb
+  - redis
+  - docker
+  - lets-encrypt
+related_stacks:
+  - laravel
+language: php
+frameworks: [laravel, symfony]
+
+tags:
+  - php
+  - linux
+  - nginx
+  - mysql

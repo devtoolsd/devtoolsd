@@ -1,8 +1,9 @@
 ---
 name: NumPy
 slug: numpy
+rank: 93
 language: python
-description: Fundamental array computing library for Python — the backbone of the entire scientific Python ecosystem.
+description: Fundamental array computing library for Python, the backbone of the entire scientific Python ecosystem.
 logo: https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg
 website: https://numpy.org
 github: numpy/numpy
@@ -15,8 +16,8 @@ tags: [scientific-computing, arrays, math, python, data-science, linear-algebra]
 related_frameworks: [pandas, scipy, pytorch]
 features:
   - "N-dimensional arrays (`ndarray`) as the universal data container"
-  - "Vectorised operations — replace loops with fast C/Fortran kernels"
-  - "Broadcasting — operate on arrays of different shapes without loops"
+  - "Vectorised operations: replace loops with fast C/Fortran kernels"
+  - "Broadcasting: operate on arrays of different shapes without loops"
   - "Linear algebra: `np.linalg` for matrix operations, eigenvalues, solvers"
   - "Random number generation with seeded reproducibility"
   - "Fast Fourier transforms via `np.fft`"
@@ -27,7 +28,7 @@ install:
   conda: "conda install numpy"
 ---
 
-NumPy provides multi-dimensional arrays and a library of mathematical operations that run in optimised C and Fortran code. It is the common data exchange format of the scientific Python stack — Pandas, SciPy, scikit-learn, PyTorch, and TensorFlow all interoperate with NumPy arrays. Vectorised operations over arrays replace explicit Python loops, giving 10–100× speedups for numerical work.
+NumPy provides multi-dimensional arrays and a library of mathematical operations that run in optimised C and Fortran code. It is the common data exchange format of the scientific Python stack, Pandas, SciPy, scikit-learn, PyTorch, and TensorFlow all interoperate with NumPy arrays. Vectorised operations over arrays replace explicit Python loops, giving 10-100× speedups for numerical work.
 
 ## Quick start
 

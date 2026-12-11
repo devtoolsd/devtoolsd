@@ -1,8 +1,9 @@
 ---
 name: Spring Boot
 slug: spring-boot
+rank: 95
 language: java
-description: Opinionated Spring framework for production-ready Java microservices — auto-configuration, embedded servers, and a vast ecosystem.
+description: Opinionated Spring framework for production-ready Java microservices, auto-configuration, embedded servers, and a vast ecosystem.
 logo: https://upload.wikimedia.org/wikipedia/commons/7/79/Spring_Boot.svg
 website: https://spring.io/projects/spring-boot
 github: spring-projects/spring-boot
@@ -14,8 +15,8 @@ tool_type: web
 tags: [backend, java, microservices, enterprise, rest, dependency-injection]
 related_frameworks: [quarkus, micronaut, vert-x]
 features:
-  - "Auto-configuration — Spring beans wired automatically based on classpath"
-  - "Embedded Tomcat, Jetty, or Undertow — no WAR deployment required"
+  - "Auto-configuration: Spring beans wired automatically based on classpath"
+  - "Embedded Tomcat, Jetty, or Undertow: no WAR deployment required"
   - "Spring Data JPA for repository-pattern database access"
   - "Spring Security for authentication, authorization, and OAuth2"
   - "Actuator for health checks, metrics, and observability endpoints"
@@ -27,7 +28,7 @@ install:
   gradle: "gradle init (then add Spring Boot plugin)"
 ---
 
-Spring Boot makes production-grade Spring applications by providing opinionated auto-configuration and embedded Tomcat/Jetty/Undertow servers. It is the dominant Java backend framework — used at Netflix, Airbnb, and virtually every enterprise Java shop. The Spring ecosystem covers security, data access (JPA, Redis, MongoDB), messaging (Kafka, RabbitMQ), batch processing, and cloud-native patterns. The easiest way to start a new project is [start.spring.io](https://start.spring.io).
+Spring Boot makes production-grade Spring applications by providing opinionated auto-configuration and embedded Tomcat/Jetty/Undertow servers. It is the dominant Java backend framework, used at Netflix, Airbnb, and virtually every enterprise Java shop. The Spring ecosystem covers security, data access (JPA, Redis, MongoDB), messaging (Kafka, RabbitMQ), batch processing, and cloud-native patterns. The easiest way to start a new project is [start.spring.io](https://start.spring.io).
 
 ## Quick start
 
@@ -84,4 +85,4 @@ public class PostController {
 
 ## When to use
 
-Spring Boot is the standard choice for Java backend services in enterprise environments — REST APIs, microservices, batch jobs, and event-driven systems. Its maturity, vast ecosystem, and enterprise adoption mean abundant tooling, documentation, and hiring talent. For lower memory footprint and faster startup in containerised environments, consider Quarkus or Micronaut. For Kotlin-first development, Ktor is worth evaluating.
+Spring Boot is the standard choice for Java backend services in enterprise environments, REST APIs, microservices, batch jobs, and event-driven systems. Its maturity, vast ecosystem, and enterprise adoption mean abundant tooling, documentation, and hiring talent. For lower memory footprint and faster startup in containerised environments, consider Quarkus or Micronaut. For Kotlin-first development, Ktor is worth evaluating.

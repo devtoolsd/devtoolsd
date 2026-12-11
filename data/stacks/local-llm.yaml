@@ -1,0 +1,38 @@
+name: Local LLM Stack
+slug: local-llm
+rank: 72
+description: "Run open-weight models on your own hardware with Ollama or llama.cpp, a chat front end, and an OpenAI-compatible API for your tools."
+long_description: |
+  Running models locally gives you privacy, offline use, and no per-token bill. Ollama or LM Studio make it simple on a laptop, llama.cpp sits underneath when you want control over quantization, and vLLM serves the same models on a GPU server for many users.
+
+  Open WebUI provides a ChatGPT-style interface, and because every engine exposes an OpenAI-compatible endpoint, coding agents and libraries can point at your machine instead of a cloud API. Pick a model size your memory can hold: Qwen, Gemma, and gpt-oss all have versions for different hardware.
+
+  - **Runtime**: Ollama, LM Studio, or llama.cpp
+  - **Serving at scale**: vLLM
+  - **Interface**: Open WebUI
+  - **Models**: Qwen, Gemma, gpt-oss, and others
+  - **Retrieval**: Chroma or pgvector
+
+color: "#98c379"
+tools:
+  - ollama
+  - llama-cpp
+  - lm-studio
+  - vllm
+  - open-webui
+  - qwen
+  - gemma
+  - gpt-oss
+  - chroma
+  - hugging-face
+related_stacks:
+  - ai-agents
+  - ai-coding-setup
+language: python
+frameworks: [transformers, langchain]
+
+tags:
+  - ai
+  - local
+  - privacy
+  - open-weights

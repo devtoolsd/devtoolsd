@@ -1,8 +1,9 @@
 ---
 name: Next.js
 slug: nextjs
+rank: 97
 language: javascript
-description: React framework with file-based routing, SSR, SSG, and API routes — the standard for production React apps.
+description: React framework with file-based routing, SSR, SSG, and API routes, the standard for production React apps.
 logo: https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg
 website: https://nextjs.org
 github: vercel/next.js
@@ -14,8 +15,8 @@ tool_type: web
 tags: [react, ssr, ssg, full-stack, vercel, routing]
 related_frameworks: [react, remix, nuxt]
 features:
-  - "File-based routing — create a file in `app/` and it becomes a route"
-  - "Server Components by default — zero client JS unless you opt in"
+  - "File-based routing: create a file in `app/` and it becomes a route"
+  - "Server Components by default: zero client JS unless you opt in"
   - "Static generation (SSG), server-side rendering (SSR), and ISR in one framework"
   - "Built-in API routes for backend logic alongside your UI"
   - "Image, Font, and Script components with automatic optimizations"
@@ -28,7 +29,7 @@ install:
   pnpm: "pnpm create next-app my-app"
 ---
 
-Next.js adds server-side rendering, static generation, file-based routing, and API routes on top of React. With the App Router (introduced in v13), every component is a React Server Component by default — HTML is generated on the server and only interactive islands ship JavaScript to the browser. It's the default choice for production React applications and is maintained by Vercel with active community contributions.
+Next.js adds server-side rendering, static generation, file-based routing, and API routes on top of React. With the App Router (introduced in v13), every component is a React Server Component by default, HTML is generated on the server and only interactive islands ship JavaScript to the browser. It's the default choice for production React applications and is maintained by Vercel with active community contributions.
 
 ## Quick start
 
@@ -39,7 +40,7 @@ npm run dev
 ```
 
 ```tsx
-// app/page.tsx — Server Component (no 'use client')
+// app/page.tsx - Server Component (no 'use client')
 export default async function HomePage() {
   const posts = await fetch('https://api.example.com/posts').then(r => r.json())
 
@@ -55,12 +56,12 @@ export default async function HomePage() {
   )
 }
 
-// app/posts/[slug]/page.tsx — dynamic route
+// app/posts/[slug]/page.tsx - dynamic route
 export default function PostPage({ params }: { params: { slug: string } }) {
   return <h1>Post: {params.slug}</h1>
 }
 
-// app/api/hello/route.ts — API route
+// app/api/hello/route.ts - API route
 export async function GET() {
   return Response.json({ message: 'Hello from Next.js API' })
 }

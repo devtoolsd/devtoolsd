@@ -1,0 +1,35 @@
+name: Python Data Science
+slug: python-data-science
+rank: 70
+description: "A practical analysis and modeling kit: Jupyter, Pandas or Polars, DuckDB, scikit-learn, PyTorch, and tools for tracking experiments and data quality."
+long_description: |
+  Most analysis starts in a Jupyter notebook with Pandas or the faster Polars, and DuckDB lets you run SQL over files without setting up a server. Scikit-learn covers classic models, and PyTorch takes over for deep learning.
+
+  What separates a notebook from a reliable project is discipline. Manage environments with uv, lint with Ruff, version data with DVC, track experiments in Weights and Biases, and validate inputs with Great Expectations. Metabase can share results with colleagues who do not write code.
+
+  - **Exploration**: Jupyter, Pandas, Polars, DuckDB
+  - **Modeling**: scikit-learn and PyTorch
+  - **Environments**: uv and Ruff
+  - **Reproducibility**: DVC and Weights and Biases
+  - **Data quality**: Great Expectations
+color: "#98c379"
+tools:
+  - jupyter
+  - duckdb
+  - uv
+  - ruff
+  - dvc
+  - weights-and-biases
+  - great-expectations
+  - metabase
+related_stacks:
+  - data-engineering
+  - local-llm
+language: python
+frameworks: [pandas, polars, scikit-learn, pytorch]
+
+tags:
+  - python
+  - data-science
+  - machine-learning
+  - analytics

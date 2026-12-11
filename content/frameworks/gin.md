@@ -1,8 +1,9 @@
 ---
 name: Gin
 slug: gin
+rank: 78
 language: go
-description: Fast, lightweight HTTP web framework for Go — radix tree router, middleware support, and idiomatic Go API.
+description: Fast, lightweight HTTP web framework for Go, radix tree router, middleware support, and idiomatic Go API.
 logo: https://upload.wikimedia.org/wikipedia/commons/b/b1/Gin_Logo.svg
 website: https://gin-gonic.com
 github: gin-gonic/gin
@@ -14,12 +15,12 @@ tool_type: web
 tags: [backend, go, api, rest, router, middleware, performance]
 related_frameworks: [echo, fiber, chi]
 features:
-  - "Radix tree router — ~40× faster than standard `net/http` ServeMux"
-  - "Middleware groups — apply auth, logging, rate limiting to route groups"
+  - "Radix tree router: ~40× faster than standard `net/http` ServeMux"
+  - "Middleware groups: apply auth, logging, rate limiting to route groups"
   - "Automatic JSON, XML, and form binding with struct tags"
   - "Built-in validation via `binding` struct tags (uses go-playground/validator)"
-  - "Rendering helpers — JSON, XML, HTML, YAML, protobuf"
-  - "Crash recovery middleware — panics become 500 responses"
+  - "Rendering helpers: JSON, XML, HTML, YAML, protobuf"
+  - "Crash recovery middleware: panics become 500 responses"
   - "Named URL parameters and wildcard routes"
   - "Test mode and testable `gin.Engine` instances"
 install:

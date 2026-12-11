@@ -1,8 +1,9 @@
 ---
 name: SwiftUI
 slug: swiftui
+rank: 83
 language: swift
-description: Apple's declarative UI framework — build native apps for iOS, macOS, watchOS, and tvOS with a single Swift codebase.
+description: Apple's declarative UI framework, build native apps for iOS, macOS, watchOS, and tvOS with a single Swift codebase.
 website: https://developer.apple.com/xcode/swiftui/
 year: 2019
 pricing: free
@@ -12,13 +13,13 @@ tool_type: mobile
 tags: [ios, macos, mobile, apple, ui, declarative, cross-platform]
 related_frameworks: [uikit, jetpack-compose]
 features:
-  - "Declarative syntax — describe the UI as a function of state"
+  - "Declarative syntax: describe the UI as a function of state"
   - "Runs across iOS, macOS, watchOS, tvOS, and visionOS"
   - "`@State`, `@Binding`, `@ObservedObject`, `@EnvironmentObject` for reactivity"
   - "Animations and transitions with minimal code"
-  - "Swift Concurrency integration — `async/await` in `task` modifiers"
+  - "Swift Concurrency integration: `async/await` in `task` modifiers"
   - "Previews in Xcode for instant visual feedback"
-  - "Navigation APIs — `NavigationStack`, `NavigationSplitView`"
+  - "Navigation APIs: `NavigationStack`, `NavigationSplitView`"
   - "SwiftData for persistence (Swift-native Core Data replacement)"
 install:
   xcode: "Create a new Xcode project and select SwiftUI as the interface"
@@ -87,4 +88,4 @@ struct PostDetailView: View {
 
 ## When to use
 
-SwiftUI is the right choice for any new Apple platform app — Apple is investing heavily in SwiftUI-only APIs. For iOS 16+ targets, SwiftUI is mature enough for production. For apps that need fine-grained control over performance, custom animations, or complex collections, UIKit interoperability via `UIViewRepresentable` fills the gaps. For cross-platform mobile (iOS + Android), Flutter or React Native avoid platform-specific code. SwiftUI and Jetpack Compose are converging on similar declarative models, making skills transferable between Apple and Android development.
+SwiftUI is the right choice for any new Apple platform app, Apple is investing heavily in SwiftUI-only APIs. For iOS 16+ targets, SwiftUI is mature enough for production. For apps that need fine-grained control over performance, custom animations, or complex collections, UIKit interoperability via `UIViewRepresentable` fills the gaps. For cross-platform mobile (iOS + Android), Flutter or React Native avoid platform-specific code. SwiftUI and Jetpack Compose are converging on similar declarative models, making skills transferable between Apple and Android development.

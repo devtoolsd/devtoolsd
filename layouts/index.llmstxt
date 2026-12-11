@@ -16,21 +16,21 @@ License: MIT
 - [Courses]({{ .Site.BaseURL }}courses/) — Online courses and training
 - [Resources]({{ .Site.BaseURL }}resources/) — Guides, cheatsheets, newsletters, podcasts
 
-## Tools ({{ len (where .Site.RegularPages "Section" "tools") }} entries)
+## Tools ({{ len (partial "sort-by-rank.html" (where .Site.RegularPages "Section" "tools")) }} entries)
 
-{{ range where .Site.RegularPages "Section" "tools" | first 50 -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "tools") | first 50 -}}
 - [{{ .Params.name }}]({{ .Permalink }}){{ with .Params.description }} — {{ . }}{{ end }}
 {{ end }}
 
-## Languages ({{ len (where .Site.RegularPages "Section" "languages") }} entries)
+## Languages ({{ len (partial "sort-by-rank.html" (where .Site.RegularPages "Section" "languages")) }} entries)
 
-{{ range where .Site.RegularPages "Section" "languages" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "languages") -}}
 - [{{ .Params.name }}]({{ .Permalink }}){{ with .Params.description }} — {{ . }}{{ end }}
 {{ end }}
 
-## Frameworks ({{ len (where .Site.RegularPages "Section" "frameworks") }} entries)
+## Frameworks ({{ len (partial "sort-by-rank.html" (where .Site.RegularPages "Section" "frameworks")) }} entries)
 
-{{ range where .Site.RegularPages "Section" "frameworks" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "frameworks") -}}
 - [{{ .Params.name }}]({{ .Permalink }}){{ with .Params.description }} — {{ . }}{{ end }}
 {{ end }}
 

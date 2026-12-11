@@ -1,5 +1,6 @@
 name: Laravel Stack
 slug: laravel
+rank: 80
 description: PHP web application stack with Laravel, MySQL or PostgreSQL, Redis for caching, and Vue.js or Inertia.js on the frontend.
 long_description: |
   The Laravel stack is the dominant PHP web framework ecosystem. Laravel provides elegant routing, ORM (Eloquent), authentication, queues, and more out of the box. It pairs naturally with:
@@ -12,17 +13,15 @@ long_description: |
   The Laravel ecosystem also includes Livewire (real-time components in PHP), Laravel Sail (Docker dev env), and Laravel Vapor (serverless deployment on AWS).
 color: "#FF2D20"
 tools:
-  - laravel
-  - php
   - mysql
   - postgresql
   - redis
-  - vuejs
+  - nginx
 related_stacks:
   - lemp
-  - django
+  - rails
 language: php
-frameworks: [laravel]
+frameworks: [laravel, livewire, inertia, vue]
 
 tags:
   - php

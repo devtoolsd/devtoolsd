@@ -1,0 +1,44 @@
+name: AI-Assisted Development Setup
+slug: ai-coding-setup
+rank: 88
+description: "A practical setup for coding with AI agents: a terminal harness, an AI-aware editor, MCP servers, project instructions, and CI checks that keep the output honest."
+long_description: |
+  Most people who get good results from coding agents end up with a similar shape. A terminal harness such as Claude Code, Codex CLI, or OpenCode does the heavy lifting, an editor such as Cursor, Zed, or VS Code handles reading and review, and a few MCP servers connect the agent to GitHub, a browser, and up-to-date documentation.
+
+  The unglamorous parts matter most. An AGENTS.md file tells every agent how to build and test your project, fast search tools like ripgrep make exploration cheap, and CI plus an automated reviewer catch what slips through. Agents write plausible code quickly, so your tests and review habits decide whether that speed helps or hurts.
+
+  - **Harness**: Claude Code, Codex CLI, or OpenCode for terminal work
+  - **Editor**: Cursor, Zed, or VS Code for reading and reviewing diffs
+  - **MCP servers**: GitHub, Playwright, and Context7 for tools and docs
+  - **AGENTS.md** for build, test, and style instructions
+  - **CI and review**: GitHub Actions plus an AI reviewer like CodeRabbit
+
+color: "#c678dd"
+tools:
+  - claude-code
+  - codex-cli
+  - opencode
+  - cursor
+  - zed
+  - visual-studio-code
+  - model-context-protocol
+  - agents-md
+  - github-mcp-server
+  - playwright-mcp
+  - context7
+  - github-cli
+  - github-actions
+  - coderabbit
+  - ripgrep
+  - tmux
+related_stacks:
+  - ai-agents
+  - local-llm
+language: typescript
+frameworks: []
+
+tags:
+  - ai
+  - agents
+  - workflow
+  - developer-experience

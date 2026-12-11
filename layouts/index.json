@@ -1,10 +1,13 @@
 [
-{{ $sections := slice "tools" "languages" "frameworks" "books" "courses" "resources" "stacks" "paths" "newsletters" -}}
+{{ $sections := slice "tools" "languages" "frameworks" "books" "courses" "resources" "stacks" "paths" "newsletters" "libraries" -}}
 {{ $items := slice -}}
 {{ range .Site.RegularPages -}}
   {{ if in $sections .Section -}}
     {{ $p := .Params -}}
+    {{ $rank := $p.rank | default 0 -}}
+    {{ if eq .Section "stacks" }}{{ with index hugo.Data.stacks .File.BaseFileName }}{{ $rank = .rank | default 0 }}{{ end }}{{ end -}}
     {{ $item := dict
+      "rank"        $rank
       "type"        .Section
       "name"        ($p.name        | default .Title)
       "slug"        ($p.slug        | default .File.BaseFileName)

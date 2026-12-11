@@ -1,0 +1,31 @@
+name: Cloudflare Edge Stack
+slug: cloudflare-edge
+rank: 66
+description: "Applications that run at the edge using Cloudflare Workers, Hono, D1 or KV for data, and R2 for storage."
+long_description: |
+  Cloudflare Workers run your code close to users with very fast cold starts, and Hono gives you a familiar routing API that works on Workers and other runtimes. D1 provides SQLite at the edge, KV handles simple lookups, and R2 stores objects without egress fees.
+
+  A React or Svelte front end built with Vite can be served alongside the API, and Drizzle works with D1. Runtime limits and the lack of full Node APIs are the trade-offs, which is why this stack suits small and medium apps well.
+
+  - **Workers and Hono** for compute
+  - **D1, KV, and R2** for data
+  - **Drizzle** for queries
+  - **Vite and React** for the front end
+
+color: "#d19a66"
+tools:
+  - cloudflare
+  - sqlite
+  - vite
+  - pnpm
+related_stacks:
+  - jamstack
+  - t3
+language: typescript
+frameworks: [hono, react, drizzle-orm]
+
+tags:
+  - edge
+  - serverless
+  - typescript
+  - cloudflare

@@ -1,8 +1,9 @@
 ---
 name: Cypress
 slug: cypress
+rank: 84
 language: javascript
-description: End-to-end and component testing framework for web apps — runs in-browser with real-time reloading and a time-travel debugger.
+description: End-to-end and component testing framework for web apps, runs in-browser with real-time reloading and a time-travel debugger.
 logo: https://asset.brandfetch.io/idIq_kJ0rb/idv3zwmSiY.jpeg
 website: https://cypress.io
 github: cypress-io/cypress
@@ -14,9 +15,9 @@ tool_type: testing
 tags: [testing, e2e, browser, component-testing, javascript, debug, time-travel]
 related_frameworks: [playwright, jest]
 features:
-  - "Runs inside the browser — no WebDriver, no network proxy overhead"
-  - "Time-travel debugger — hover over test steps to see screenshots"
-  - "Automatic waiting — no explicit `wait` calls needed"
+  - "Runs inside the browser: no WebDriver, no network proxy overhead"
+  - "Time-travel debugger: hover over test steps to see screenshots"
+  - "Automatic waiting: no explicit `wait` calls needed"
   - "Real-time reload during test development"
   - "Component testing for React, Vue, Svelte, and Angular in isolation"
   - "Network request interception via `cy.intercept()`"
@@ -28,7 +29,7 @@ install:
   pnpm: "pnpm add -D cypress"
 ---
 
-Cypress runs directly inside the browser alongside the application under test — no WebDriver, no network latency. Its time-travel debugger lets you hover over each test step and see what the browser looked like at that moment. Cypress Component Testing extends it to isolated component-level testing without a full browser environment. The developer experience (fast feedback, descriptive errors, automatic waits) set a new standard for frontend testing tools.
+Cypress runs directly inside the browser alongside the application under test, no WebDriver, no network latency. Its time-travel debugger lets you hover over each test step and see what the browser looked like at that moment. Cypress Component Testing extends it to isolated component-level testing without a full browser environment. The developer experience (fast feedback, descriptive errors, automatic waits) set a new standard for frontend testing tools.
 
 ## Quick start
 

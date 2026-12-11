@@ -1,0 +1,37 @@
+name: Go Microservices
+slug: go-microservices
+rank: 62
+description: "Small Go services behind a router like Chi or Gin, with Postgres, NATS messaging, Temporal workflows, and Prometheus and Grafana for visibility."
+long_description: |
+  Go suits services that need fast startup, small containers, and simple concurrency. A router such as Chi or Gin handles HTTP, Postgres stores state, and NATS carries events between services without the weight of a larger broker.
+
+  When a process spans many steps and must survive failures, Temporal keeps its state and retries. Instrument everything with OpenTelemetry, scrape metrics with Prometheus, and look at them in Grafana. Resist splitting into services too early, since a well-structured monolith is easier to run.
+
+  - **HTTP**: Chi, Gin, or Echo
+  - **Data**: PostgreSQL and Redis
+  - **Messaging**: NATS
+  - **Workflows**: Temporal
+  - **Metrics**: Prometheus, Grafana, OpenTelemetry
+color: "#56b6c2"
+tools:
+  - docker
+  - postgresql
+  - redis
+  - nats
+  - temporal
+  - prometheus
+  - grafana
+  - opentelemetry
+  - github-actions
+related_stacks:
+  - kubernetes-platform
+  - observability
+  - rust-axum
+language: go
+frameworks: [gin, chi, echo]
+
+tags:
+  - go
+  - microservices
+  - backend
+  - cloud-native

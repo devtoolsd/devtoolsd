@@ -1,8 +1,9 @@
 ---
 name: pytest
 slug: pytest
+rank: 88
 language: python
-description: The standard Python testing framework — simple assert statements, powerful fixtures, and a vast plugin ecosystem.
+description: The standard Python testing framework, simple assert statements, powerful fixtures, and a vast plugin ecosystem.
 website: https://pytest.org
 github: pytest-dev/pytest
 year: 2004
@@ -13,7 +14,7 @@ tool_type: testing
 tags: [testing, python, unit-testing, fixtures, plugins, parametrize]
 related_frameworks: [unittest]
 features:
-  - "Plain `assert` statements — no verbose `self.assertEqual()` required"
+  - "Plain `assert` statements: no verbose `self.assertEqual()` required"
   - "Automatic test discovery in `test_*.py` files"
   - "Fixtures with dependency injection and scope (function/class/session)"
   - "`@pytest.mark.parametrize` for data-driven tests"
@@ -25,7 +26,7 @@ install:
   pip: "pip install pytest"
 ---
 
-pytest replaces Python's verbose `unittest` with plain assert statements, automatic test discovery, and a fixture system that handles setup/teardown with dependency injection. Over 1,000 plugins extend it with coverage, parallel execution, Django integration, snapshot testing, and more. It is the de facto standard for Python testing across all domains — web, CLI, data science, and libraries.
+pytest replaces Python's verbose `unittest` with plain assert statements, automatic test discovery, and a fixture system that handles setup/teardown with dependency injection. Over 1,000 plugins extend it with coverage, parallel execution, Django integration, snapshot testing, and more. It is the de facto standard for Python testing across all domains, web, CLI, data science, and libraries.
 
 ## Quick start
 
@@ -94,4 +95,4 @@ pytest -x                 # stop on first failure
 
 ## When to use
 
-pytest is the standard Python testing framework and should be the default for any Python project. Its fixture system is the most powerful and ergonomic of any language's testing framework. Use pytest-asyncio for testing async code, pytest-django for Django, pytest-cov for coverage, and pytest-xdist for parallel test execution. Migrating from `unittest` is straightforward — pytest runs `unittest.TestCase` tests natively.
+pytest is the standard Python testing framework and should be the default for any Python project. Its fixture system is the most powerful and ergonomic of any language's testing framework. Use pytest-asyncio for testing async code, pytest-django for Django, pytest-cov for coverage, and pytest-xdist for parallel test execution. Migrating from `unittest` is straightforward, pytest runs `unittest.TestCase` tests natively.

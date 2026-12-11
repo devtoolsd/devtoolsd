@@ -1,8 +1,9 @@
 ---
 name: Play Framework
 slug: play
+rank: 50
 language: scala
-description: Reactive web framework for Scala and Java — stateless, asynchronous, and built on Akka for high-throughput services.
+description: Reactive web framework for Scala and Java, stateless, asynchronous, and built on Akka for high-throughput services.
 logo: https://upload.wikimedia.org/wikipedia/commons/6/61/Playframework_logo.svg
 website: https://playframework.com
 github: playframework/playframework
@@ -14,11 +15,11 @@ tool_type: web
 tags: [backend, scala, java, reactive, async, rest, akka]
 related_frameworks: [spring-boot, akka, vert-x]
 features:
-  - "Reactive, non-blocking I/O throughout — no thread blocking by default"
-  - "Hot reload in development — change code, refresh the browser"
-  - "Type-safe routing — routes are checked at compile time"
-  - "Twirl template engine — type-safe HTML templates in Scala"
-  - "Built on Akka — actor model for concurrent, distributed systems"
+  - "Reactive, non-blocking I/O throughout: no thread blocking by default"
+  - "Hot reload in development: change code, refresh the browser"
+  - "Type-safe routing: routes are checked at compile time"
+  - "Twirl template engine: type-safe HTML templates in Scala"
+  - "Built on Akka: actor model for concurrent, distributed systems"
   - "Play WS for async HTTP client calls"
   - "Slick or Anorm for database access"
   - "Supports both Scala and Java APIs"
@@ -26,7 +27,7 @@ install:
   sbt: "sbt new playframework/play-scala-seed.g8"
 ---
 
-Play was one of the first JVM frameworks to embrace reactive, non-blocking I/O throughout — no thread blocking, no synchronous calls. Its hot-reload, type-safe routing, and Twirl templates made Scala web development productive. Used at LinkedIn, Walmart, and many data-heavy applications requiring high concurrent throughput. Play 3 is built on Pekko (the Apache fork of Akka).
+Play was one of the first JVM frameworks to embrace reactive, non-blocking I/O throughout, no thread blocking, no synchronous calls. Its hot-reload, type-safe routing, and Twirl templates made Scala web development productive. Used at LinkedIn, Walmart, and many data-heavy applications requiring high concurrent throughput. Play 3 is built on Pekko (the Apache fork of Akka).
 
 ## Quick start
 

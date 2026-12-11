@@ -1,8 +1,9 @@
 ---
 name: Angular
 slug: angular
+rank: 90
 language: typescript
-description: Full-featured TypeScript framework from Google — opinionated, batteries-included, built for large-scale enterprise SPAs.
+description: Full-featured TypeScript framework from Google, opinionated, batteries-included, built for large-scale enterprise SPAs.
 logo: https://upload.wikimedia.org/wikipedia/commons/c/cf/Angular_full_color_logo.svg
 website: https://angular.dev
 github: angular/angular
@@ -14,10 +15,10 @@ tool_type: web
 tags: [frontend, spa, typescript, enterprise, google, components]
 related_frameworks: [react, vue, svelte]
 features:
-  - "Built-in dependency injection — services are injected, not imported"
-  - "TypeScript-first — strict typing enforced across the entire framework"
+  - "Built-in dependency injection: services are injected, not imported"
+  - "TypeScript-first: strict typing enforced across the entire framework"
   - "Angular CLI for generating components, services, guards, and pipes"
-  - "RxJS-based reactivity — Observables for async data streams"
+  - "RxJS-based reactivity: Observables for async data streams"
   - "Reactive Forms and Template-Driven Forms with validation"
   - "Angular Router with lazy loading, guards, and resolvers"
   - "HttpClient with interceptors for auth headers and error handling"
@@ -27,7 +28,7 @@ install:
   npx: "npx @angular/cli new my-app"
 ---
 
-Angular provides a complete, opinionated solution — dependency injection, reactive forms, routing, and HTTP all built in and maintained by Google. Its strict TypeScript integration and CLI-driven development make it the dominant choice for large enterprise teams building complex SPAs. Unlike React and Vue, Angular is a full framework — you don't assemble it from libraries; everything follows Angular's conventions. Angular 17+ introduces Signals for simpler reactivity and standalone components that no longer require NgModules.
+Angular provides a complete, opinionated solution, dependency injection, reactive forms, routing, and HTTP all built in and maintained by Google. Its strict TypeScript integration and CLI-driven development make it the dominant choice for large enterprise teams building complex SPAs. Unlike React and Vue, Angular is a full framework, you don't assemble it from libraries; everything follows Angular's conventions. Angular 17+ introduces Signals for simpler reactivity and standalone components that no longer require NgModules.
 
 ## Quick start
 

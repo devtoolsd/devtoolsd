@@ -1,8 +1,9 @@
 ---
 name: Hono
 slug: hono
+rank: 72
 language: typescript
-description: Ultrafast web framework for the edge — runs on Cloudflare Workers, Deno, Bun, Node.js, and AWS Lambda with zero dependencies.
+description: Ultrafast web framework for the edge, runs on Cloudflare Workers, Deno, Bun, Node.js, and AWS Lambda with zero dependencies.
 logo: https://hono.dev/images/logo.svg
 website: https://hono.dev
 github: honojs/hono
@@ -15,19 +16,19 @@ tags: [backend, edge, cloudflare, deno, bun, api, rest, typescript]
 related_frameworks: [fastify, express, itty-router]
 features:
   - "Runs on Cloudflare Workers, Deno Deploy, Bun, Node.js, and AWS Lambda"
-  - "Trie-based router — one of the fastest route matchers available"
-  - "Zero external dependencies — works in any JS runtime"
-  - "Hono RPC — auto-generated type-safe client from your server routes"
+  - "Trie-based router: one of the fastest route matchers available"
+  - "Zero external dependencies: works in any JS runtime"
+  - "Hono RPC: auto-generated type-safe client from your server routes"
   - "Built-in middleware: Bearer auth, CORS, logger, cache, compress"
   - "JSX support for server-side HTML rendering without React"
   - "TypeScript-first with fully typed request/response objects"
-  - "Tiny bundle size — ideal for edge cold-start latency"
+  - "Tiny bundle size: ideal for edge cold-start latency"
 install:
   npm: "npm create hono@latest my-app"
   bun: "bun create hono my-app"
 ---
 
-Hono is designed for the modern edge runtime landscape — the same code runs on Cloudflare Workers, Deno Deploy, Bun, and Node.js. Its trie-based router is among the fastest available, and full TypeScript support with RPC-style client generation makes end-to-end type safety straightforward. Its minimal footprint and zero dependencies make it particularly suited for Cloudflare Workers where cold starts are sensitive to bundle size.
+Hono is designed for the modern edge runtime landscape, the same code runs on Cloudflare Workers, Deno Deploy, Bun, and Node.js. Its trie-based router is among the fastest available, and full TypeScript support with RPC-style client generation makes end-to-end type safety straightforward. Its minimal footprint and zero dependencies make it particularly suited for Cloudflare Workers where cold starts are sensitive to bundle size.
 
 ## Quick start
 

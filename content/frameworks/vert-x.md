@@ -1,8 +1,9 @@
 ---
 name: Vert.x
 slug: vert-x
+rank: 42
 language: java
-description: Reactive toolkit for building event-driven applications on the JVM — polyglot, non-blocking, and massively scalable.
+description: Reactive toolkit for building event-driven applications on the JVM, polyglot, non-blocking, and massively scalable.
 logo: https://upload.wikimedia.org/wikipedia/commons/c/c4/Vert.x_Logo.svg
 website: https://vertx.io
 github: eclipse-vertx/vert.x
@@ -14,20 +15,20 @@ tool_type: web
 tags: [backend, java, reactive, event-driven, non-blocking, polyglot, microservices]
 related_frameworks: [spring-boot, quarkus, micronaut]
 features:
-  - "Non-blocking event loop — single thread handles thousands of concurrent connections"
-  - "Polyglot — write Verticles in Java, Kotlin, Groovy, JavaScript, Scala, or Ruby"
-  - "Event bus — lightweight messaging across Verticles and cluster nodes"
-  - "Reactive streams — backpressure-aware I/O via RxJava or Mutiny"
-  - "Vert.x Web — routing, body parsing, static files, sessions, and auth handlers"
-  - "Vert.x SQL Client — reactive, non-blocking drivers for PostgreSQL, MySQL, MSSQL"
-  - "Clustering via Hazelcast or Infinispan — distributed event bus across JVM nodes"
+  - "Non-blocking event loop: single thread handles thousands of concurrent connections"
+  - "Polyglot: write Verticles in Java, Kotlin, Groovy, JavaScript, Scala, or Ruby"
+  - "Event bus: lightweight messaging across Verticles and cluster nodes"
+  - "Reactive streams: backpressure-aware I/O via RxJava or Mutiny"
+  - "Vert.x Web: routing, body parsing, static files, sessions, and auth handlers"
+  - "Vert.x SQL Client: reactive, non-blocking drivers for PostgreSQL, MySQL, MSSQL"
+  - "Clustering via Hazelcast or Infinispan: distributed event bus across JVM nodes"
   - "Native image support with GraalVM for sub-10ms startup times"
 install:
   gradle: "implementation 'io.vertx:vertx-web:4.5.10'"
   maven: "<artifactId>vertx-web</artifactId><version>4.5.10</version>"
 ---
 
-Vert.x is built on a non-blocking event loop model — a single thread handles thousands of concurrent connections without thread-per-request overhead. It is polyglot by design: Verticles (the unit of deployment) can be written in Java, Kotlin, Groovy, JavaScript, Scala, or Ruby and communicate over a shared event bus. Unlike Spring Boot's thread-per-request model, Vert.x never blocks the event loop, making it one of the highest-throughput JVM frameworks. Used at Red Hat, Hulu, and in high-frequency financial systems where latency and memory efficiency are critical.
+Vert.x is built on a non-blocking event loop model, a single thread handles thousands of concurrent connections without thread-per-request overhead. It is polyglot by design: Verticles (the unit of deployment) can be written in Java, Kotlin, Groovy, JavaScript, Scala, or Ruby and communicate over a shared event bus. Unlike Spring Boot's thread-per-request model, Vert.x never blocks the event loop, making it one of the highest-throughput JVM frameworks. Used at Red Hat, Hulu, and in high-frequency financial systems where latency and memory efficiency are critical.
 
 ## Quick start
 
@@ -81,4 +82,4 @@ fun main() {
 
 ## When to use
 
-Vert.x is the right choice for JVM services that need maximum throughput and minimum latency — websocket servers, real-time APIs, and event-driven microservices where thread-per-request overhead is unacceptable. Its polyglot event bus makes it a strong fit for teams that mix JVM languages. For teams that prefer convention over configuration and a larger ecosystem of starters, Spring Boot or Quarkus are easier to onboard. For Kubernetes-native JVM microservices, Quarkus and Micronaut offer more integrated cloud tooling, while Vert.x shines when raw reactive performance is the priority.
+Vert.x is the right choice for JVM services that need maximum throughput and minimum latency, websocket servers, real-time APIs, and event-driven microservices where thread-per-request overhead is unacceptable. Its polyglot event bus makes it a strong fit for teams that mix JVM languages. For teams that prefer convention over configuration and a larger ecosystem of starters, Spring Boot or Quarkus are easier to onboard. For Kubernetes-native JVM microservices, Quarkus and Micronaut offer more integrated cloud tooling, while Vert.x shines when raw reactive performance is the priority.

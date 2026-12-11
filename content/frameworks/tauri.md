@@ -1,8 +1,9 @@
 ---
 name: Tauri
 slug: tauri
+rank: 76
 language: rust
-description: Build tiny, fast desktop apps with a Rust core and any web frontend — 10x smaller bundles than Electron with lower memory usage.
+description: Build tiny, fast desktop apps with a Rust core and any web frontend, 10x smaller bundles than Electron with lower memory usage.
 logo: https://tauri.app/meta/tauri_logo_light.svg
 website: https://tauri.app
 github: tauri-apps/tauri
@@ -14,13 +15,13 @@ tool_type: desktop
 tags: [desktop, cross-platform, rust, webview, performance, security, lightweight]
 related_frameworks: [electron]
 features:
-  - "Uses the OS WebView — no bundled Chromium, app sizes under 10MB"
-  - "Rust backend — system APIs, file access, and native OS integration"
-  - "Works with any web frontend — React, Vue, Svelte, Solid, vanilla JS"
-  - "Tauri 2 — mobile support for iOS and Android"
-  - "IPC via Tauri commands — call Rust functions from JavaScript"
+  - "Uses the OS WebView: no bundled Chromium, app sizes under 10MB"
+  - "Rust backend: system APIs, file access, and native OS integration"
+  - "Works with any web frontend: React, Vue, Svelte, Solid, vanilla JS"
+  - "Tauri 2: mobile support for iOS and Android"
+  - "IPC via Tauri commands: call Rust functions from JavaScript"
   - "System tray, notifications, file dialogs, shell commands"
-  - "App security model — explicit permission list for each Tauri API"
+  - "App security model: explicit permission list for each Tauri API"
   - "Auto-updater via Tauri's built-in update mechanism"
 install:
   npm: "npm create tauri-app@latest my-app"
@@ -63,7 +64,7 @@ fn main() {
 ```
 
 ```typescript
-// Frontend — call Rust functions from JavaScript
+// Frontend - call Rust functions from JavaScript
 import { invoke } from '@tauri-apps/api/core'
 
 const greeting = await invoke<string>('greet', { name: 'World' })

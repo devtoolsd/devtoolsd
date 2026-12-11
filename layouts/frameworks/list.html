@@ -1,6 +1,5 @@
 {{ define "main" }}
-{{ $frameworks := where .Site.RegularPages "Section" "frameworks" }}
-{{ $frameworks  = sort $frameworks "Params.name" "asc" }}
+{{ $frameworks := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "frameworks") }}
 
 {{/* Collect unique filter values */}}
 {{ $allLangs  := slice }}

@@ -1,8 +1,9 @@
 ---
 name: Starlette
 slug: starlette
+rank: 56
 language: python
-description: Lightweight ASGI framework and toolkit — the foundation that FastAPI and other async Python frameworks are built on.
+description: Lightweight ASGI framework and toolkit, the foundation that FastAPI and other async Python frameworks are built on.
 website: https://starlette.io
 github: encode/starlette
 year: 2018
@@ -13,19 +14,19 @@ tool_type: web
 tags: [backend, async, asgi, python, websockets, api, lightweight]
 related_frameworks: [fastapi, flask, django]
 features:
-  - "ASGI-native — runs on Uvicorn, Hypercorn, or Daphne"
+  - "ASGI-native: runs on Uvicorn, Hypercorn, or Daphne"
   - "WebSocket support built in"
   - "Background tasks without a separate queue"
   - "Streaming responses and server-sent events"
   - "Static file serving and templating (Jinja2)"
   - "Session and cookie middleware"
   - "Test client for synchronous and async tests"
-  - "Mount sub-applications — FastAPI is a Starlette subclass"
+  - "Mount sub-applications: FastAPI is a Starlette subclass"
 install:
   pip: "pip install starlette uvicorn"
 ---
 
-Starlette provides the async primitives — request/response handling, routing, middleware, WebSockets, background tasks — that FastAPI and other frameworks build on. Used directly, it is a production-ready micro-framework for high-performance async Python services with no overhead beyond what you need.
+Starlette provides the async primitives, request/response handling, routing, middleware, WebSockets, background tasks, that FastAPI and other frameworks build on. Used directly, it is a production-ready micro-framework for high-performance async Python services with no overhead beyond what you need.
 
 ## Quick start
 
@@ -74,4 +75,4 @@ uvicorn app:app --reload
 
 ## When to use
 
-Use Starlette directly when you want a lightweight async Python framework without FastAPI's Pydantic dependency and automatic docs. It's ideal for services where you need WebSockets, streaming, or background tasks but don't need API documentation. FastAPI is a superset of Starlette — if you use FastAPI, you're using Starlette's routing, middleware, and test client. For most new projects, FastAPI provides better developer ergonomics; Starlette suits projects that want more control over their stack.
+Use Starlette directly when you want a lightweight async Python framework without FastAPI's Pydantic dependency and automatic docs. It's ideal for services where you need WebSockets, streaming, or background tasks but don't need API documentation. FastAPI is a superset of Starlette, if you use FastAPI, you're using Starlette's routing, middleware, and test client. For most new projects, FastAPI provides better developer ergonomics; Starlette suits projects that want more control over their stack.

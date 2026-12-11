@@ -1,0 +1,33 @@
+name: Astro Content Site
+slug: astro-content-site
+rank: 58
+description: "A fast static-first site for blogs, docs, and marketing pages: Astro, Tailwind, a content workflow in Markdown, and simple edge hosting."
+long_description: |
+  Astro renders pages to static HTML and ships JavaScript only for the interactive islands you ask for, which makes it a strong fit for content-heavy sites. Content collections give Markdown and MDX typed frontmatter, so a broken field fails the build instead of production.
+
+  Tailwind handles styling, and you can bring React, Svelte, or Vue components when a page needs interactivity. Host on Cloudflare or Netlify, measure traffic with a privacy-friendly tool like Plausible, and keep the setup boring so writers can focus on writing.
+
+  - **Framework**: Astro with content collections
+  - **Styling**: Tailwind CSS
+  - **Hosting**: Cloudflare or Netlify
+  - **Analytics**: Plausible
+  - **Tooling**: pnpm and Biome
+color: "#e5c07b"
+tools:
+  - pnpm
+  - biome
+  - cloudflare
+  - netlify
+  - vercel
+  - plausible
+related_stacks:
+  - jamstack
+  - cloudflare-edge
+language: typescript
+frameworks: [astro, tailwindcss]
+
+tags:
+  - astro
+  - static-site
+  - content
+  - blog

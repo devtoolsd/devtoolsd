@@ -1,8 +1,9 @@
 ---
 name: SvelteKit
 slug: sveltekit
+rank: 80
 language: javascript
-description: Full-stack Svelte framework with SSR, file-based routing, and edge-ready deployment — the official way to build Svelte apps.
+description: Full-stack Svelte framework with SSR, file-based routing, and edge-ready deployment, the official way to build Svelte apps.
 logo: https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg
 website: https://kit.svelte.dev
 github: sveltejs/kit
@@ -14,9 +15,9 @@ tool_type: web
 tags: [fullstack, ssr, routing, svelte, edge, deployment]
 related_frameworks: [svelte, nextjs, nuxt, remix]
 features:
-  - "File-based routing — `src/routes/blog/[slug]/+page.svelte` is `/blog/:slug`"
+  - "File-based routing: `src/routes/blog/[slug]/+page.svelte` is `/blog/:slug`"
   - "`load()` functions for server-side and client-side data fetching"
-  - "Form Actions — handle form submissions server-side with progressive enhancement"
+  - "Form Actions: handle form submissions server-side with progressive enhancement"
   - "Adapters for Vercel, Netlify, Cloudflare Workers, Node.js, and static sites"
   - "Server routes via `+server.ts` for API endpoints alongside pages"
   - "Layout files and error boundaries built into the routing system"
@@ -27,7 +28,7 @@ install:
   pnpm: "pnpm create svelte my-app"
 ---
 
-SvelteKit is to Svelte what Next.js is to React — a full-stack framework with file-based routing, server-side rendering, form actions, and adapters for every major deployment target. Its `+page.server.ts` convention cleanly separates server and client code while keeping them co-located by route. The adapter system means the same codebase deploys to Node.js, Vercel Edge, Cloudflare Workers, or a static CDN.
+SvelteKit is to Svelte what Next.js is to React, a full-stack framework with file-based routing, server-side rendering, form actions, and adapters for every major deployment target. Its `+page.server.ts` convention cleanly separates server and client code while keeping them co-located by route. The adapter system means the same codebase deploys to Node.js, Vercel Edge, Cloudflare Workers, or a static CDN.
 
 ## Quick start
 
@@ -76,4 +77,4 @@ export const load: PageServerLoad = async ({ params }) => {
 
 ## When to use
 
-SvelteKit is the right choice for any Svelte application that needs server rendering, routing, or API endpoints — which is most production apps. Use bare Svelte only for isolated widgets or when embedding into an existing non-Svelte site. For teams comfortable with React, Next.js offers a larger ecosystem. SvelteKit's edge-deployment story via Cloudflare Workers adapter is particularly strong for globally distributed apps.
+SvelteKit is the right choice for any Svelte application that needs server rendering, routing, or API endpoints, which is most production apps. Use bare Svelte only for isolated widgets or when embedding into an existing non-Svelte site. For teams comfortable with React, Next.js offers a larger ecosystem. SvelteKit's edge-deployment story via Cloudflare Workers adapter is particularly strong for globally distributed apps.

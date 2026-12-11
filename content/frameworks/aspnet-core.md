@@ -1,8 +1,9 @@
 ---
 name: ASP.NET Core
 slug: aspnet-core
+rank: 90
 language: csharp
-description: Cross-platform, high-performance web framework from Microsoft — REST APIs, MVC, Razor Pages, and real-time with SignalR.
+description: Cross-platform, high-performance web framework from Microsoft, REST APIs, MVC, Razor Pages, and real-time with SignalR.
 logo: https://upload.wikimedia.org/wikipedia/commons/e/ee/.NET_Core_Logo.svg
 website: https://dotnet.microsoft.com/apps/aspnet
 github: dotnet/aspnetcore
@@ -14,19 +15,19 @@ tool_type: web
 tags: [backend, csharp, dotnet, api, rest, mvc, microsoft, cross-platform]
 related_frameworks: [blazor]
 features:
-  - "Minimal APIs — Express-style route handlers for lightweight services"
+  - "Minimal APIs: Express-style route handlers for lightweight services"
   - "MVC and Razor Pages for full-stack web applications"
   - "Built-in dependency injection container"
   - "Entity Framework Core for ORM and migrations"
   - "SignalR for real-time WebSocket and SSE communication"
-  - "Middleware pipeline — add auth, CORS, compression via `app.Use*()`"
+  - "Middleware pipeline: add auth, CORS, compression via `app.Use*()`"
   - "Consistently among the fastest frameworks in TechEmpower benchmarks"
   - "Native AOT compilation for minimal startup time in containers"
 install:
   dotnet: "dotnet new webapi -n MyApi && cd MyApi && dotnet run"
 ---
 
-ASP.NET Core is Microsoft's ground-up rewrite of ASP.NET — cross-platform, cloud-ready, and consistently among the fastest web frameworks in TechEmpower benchmarks. Minimal APIs (introduced in .NET 6) allow Express-style route handlers alongside the full MVC pattern. SignalR provides real-time WebSocket communication, and the built-in DI container wires everything together.
+ASP.NET Core is Microsoft's ground-up rewrite of ASP.NET, cross-platform, cloud-ready, and consistently among the fastest web frameworks in TechEmpower benchmarks. Minimal APIs (introduced in .NET 6) allow Express-style route handlers alongside the full MVC pattern. SignalR provides real-time WebSocket communication, and the built-in DI container wires everything together.
 
 ## Quick start
 
@@ -37,7 +38,7 @@ dotnet run
 ```
 
 ```csharp
-// Program.cs — Minimal API
+// Program.cs - Minimal API
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();

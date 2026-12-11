@@ -1,8 +1,9 @@
 ---
 name: Micronaut
 slug: micronaut
+rank: 55
 language: java
-description: JVM microservices framework with compile-time dependency injection — no reflection, fast startup, and low memory.
+description: JVM microservices framework with compile-time dependency injection, no reflection, fast startup, and low memory.
 logo: https://upload.wikimedia.org/wikipedia/commons/3/3a/Micronaut_Framework_Logo.png
 website: https://micronaut.io
 github: micronaut-projects/micronaut-core
@@ -14,10 +15,10 @@ tool_type: web
 tags: [backend, java, microservices, cloud-native, kotlin, groovy, fast-startup]
 related_frameworks: [spring-boot, quarkus, vert-x]
 features:
-  - "Compile-time DI — no runtime reflection, fast startup and low memory"
+  - "Compile-time DI: no runtime reflection, fast startup and low memory"
   - "GraalVM native image support out of the box"
-  - "Cloud-native — Kubernetes health checks, distributed config, service discovery"
-  - "Micronaut Data — type-safe JPA and SQL queries generated at compile time"
+  - "Cloud-native: Kubernetes health checks, distributed config, service discovery"
+  - "Micronaut Data: type-safe JPA and SQL queries generated at compile time"
   - "HTTP client with Kotlin coroutines and RxJava support"
   - "Supports Java, Kotlin, and Groovy in the same project"
   - "Serverless support for AWS Lambda, Azure Functions, GCP"
@@ -27,7 +28,7 @@ install:
   homebrew: "brew install micronaut && mn create-app my-app"
 ---
 
-Micronaut processes annotations at compile time rather than runtime reflection, eliminating Spring's slow startup and high memory usage. It supports Java, Kotlin, and Groovy and provides first-class support for GraalVM native images, serverless functions, and service discovery. Its compile-time approach means startup in milliseconds — ideal for Lambda functions and containerised microservices.
+Micronaut processes annotations at compile time rather than runtime reflection, eliminating Spring's slow startup and high memory usage. It supports Java, Kotlin, and Groovy and provides first-class support for GraalVM native images, serverless functions, and service discovery. Its compile-time approach means startup in milliseconds, ideal for Lambda functions and containerised microservices.
 
 ## Quick start
 

@@ -1,8 +1,9 @@
 ---
 name: Blazor
 slug: blazor
+rank: 66
 language: csharp
-description: C# UI framework for the web — run .NET code in the browser via WebAssembly or server-side with SignalR.
+description: C# UI framework for the web, run .NET code in the browser via WebAssembly or server-side with SignalR.
 website: https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor
 github: dotnet/aspnetcore
 year: 2018
@@ -13,11 +14,11 @@ tool_type: web
 tags: [frontend, csharp, dotnet, wasm, webassembly, spa, server-side]
 related_frameworks: [aspnet-core]
 features:
-  - "Write interactive web UIs entirely in C# — no JavaScript required"
-  - "Blazor WebAssembly — .NET code runs client-side in the browser sandbox"
-  - "Blazor Server — UI logic runs on the server, synced via SignalR"
-  - "Blazor Auto — switches between Server and WASM for best of both"
-  - "Component model similar to React — parameters, event callbacks, lifecycle"
+  - "Write interactive web UIs entirely in C#: no JavaScript required"
+  - "Blazor WebAssembly: .NET code runs client-side in the browser sandbox"
+  - "Blazor Server: UI logic runs on the server, synced via SignalR"
+  - "Blazor Auto: switches between Server and WASM for best of both"
+  - "Component model similar to React: parameters, event callbacks, lifecycle"
   - "CSS isolation and scoped styles per component"
   - "Reuse .NET libraries and NuGet packages on the frontend"
   - "JavaScript interop for calling JS when needed"

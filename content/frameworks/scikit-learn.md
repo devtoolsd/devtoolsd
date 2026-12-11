@@ -1,8 +1,9 @@
 ---
 name: scikit-learn
 slug: scikit-learn
+rank: 90
 language: python
-description: The standard Python machine learning library — consistent API for classification, regression, clustering, and preprocessing.
+description: The standard Python machine learning library, consistent API for classification, regression, clustering, and preprocessing.
 logo: https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg
 website: https://scikit-learn.org
 github: scikit-learn/scikit-learn
@@ -27,7 +28,7 @@ install:
   conda: "conda install scikit-learn"
 ---
 
-Scikit-learn provides a consistent `fit/transform/predict` API across dozens of classical ML algorithms — SVMs, decision trees, random forests, gradient boosting, k-means, and more. It integrates seamlessly with NumPy and Pandas and is the starting point for most data science ML workflows before graduating to deep learning. Its Pipeline API chains preprocessing and modeling into reproducible, cross-validation-friendly workflows.
+Scikit-learn provides a consistent `fit/transform/predict` API across dozens of classical ML algorithms, SVMs, decision trees, random forests, gradient boosting, k-means, and more. It integrates seamlessly with NumPy and Pandas and is the starting point for most data science ML workflows before graduating to deep learning. Its Pipeline API chains preprocessing and modeling into reproducible, cross-validation-friendly workflows.
 
 ## Quick start
 
@@ -82,4 +83,4 @@ print("Best params:", search.best_params_)
 
 ## When to use
 
-scikit-learn is the first stop for any Python ML project using classical algorithms — tabular data, feature engineering, and model evaluation. Its Pipeline API is excellent for production code that needs reproducible preprocessing. For deep learning and neural networks, PyTorch or TensorFlow/Keras are required. For large tabular datasets, XGBoost and LightGBM complement scikit-learn's API and often outperform its gradient boosting implementation.
+scikit-learn is the first stop for any Python ML project using classical algorithms, tabular data, feature engineering, and model evaluation. Its Pipeline API is excellent for production code that needs reproducible preprocessing. For deep learning and neural networks, PyTorch or TensorFlow/Keras are required. For large tabular datasets, XGBoost and LightGBM complement scikit-learn's API and often outperform its gradient boosting implementation.

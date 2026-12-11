@@ -1,0 +1,34 @@
+name: .NET Web Stack
+slug: dotnet-web
+rank: 62
+description: "Modern .NET for web backends: ASP.NET Core, Entity Framework Core, PostgreSQL, containers, and OpenTelemetry-based observability."
+long_description: |
+  ASP.NET Core offers minimal APIs, controllers, and Blazor for UI, all running fast on Linux containers. Entity Framework Core handles data access with migrations, and PostgreSQL is a common choice outside the Microsoft ecosystem.
+
+  Package the service in Docker, run builds in GitHub Actions, and send traces and metrics through OpenTelemetry to Grafana. Add Redis for caching and Sentry for error tracking when traffic justifies them. Dapper remains an option for hot paths where you want to write SQL yourself.
+
+  - **Web**: ASP.NET Core minimal APIs or Blazor
+  - **Data**: Entity Framework Core with PostgreSQL
+  - **Cache**: Redis
+  - **Delivery**: Docker and GitHub Actions
+  - **Observability**: OpenTelemetry and Grafana
+color: "#c678dd"
+tools:
+  - docker
+  - github-actions
+  - postgresql
+  - redis
+  - sentry
+  - opentelemetry
+  - grafana
+related_stacks:
+  - observability
+  - spring-boot
+language: csharp
+frameworks: [aspnet-core, entity-framework-core, blazor]
+
+tags:
+  - dotnet
+  - csharp
+  - backend
+  - enterprise

@@ -1,0 +1,33 @@
+name: T3 Stack
+slug: t3
+rank: 82
+description: "Opinionated full-stack TypeScript: Next.js, tRPC, Tailwind, and a typed ORM, designed so types flow from the database to the browser."
+long_description: |
+  The T3 Stack grew out of the idea that a TypeScript monorepo can share types end to end. Next.js provides routing and rendering, tRPC exposes server functions to the client without an API schema, Tailwind handles styling, and Prisma or Drizzle gives typed database access.
+
+  It is a good fit for small teams building web products, and its pieces are replaceable. Add Zod for validation, Vitest for tests, and deploy to Vercel or a container. The main cost is coupling: your API is for your own front end, so public or mobile clients need a second interface.
+
+  - **Next.js** for routing and rendering
+  - **tRPC and Zod** for typed APIs
+  - **Prisma or Drizzle** for the database
+  - **Tailwind and shadcn/ui** for styling
+  - **Vercel** or containers for hosting
+
+color: "#61afef"
+tools:
+  - vercel
+  - postgresql
+  - pnpm
+  - vite
+related_stacks:
+  - nextjs
+  - mern
+  - jamstack
+language: typescript
+frameworks: [nextjs, react, tailwindcss, prisma, drizzle-orm, shadcn-ui, vitest]
+
+tags:
+  - typescript
+  - full-stack
+  - react
+  - type-safe

@@ -3,16 +3,16 @@ title: How to Contribute
 description: Contribute developer tools, books, courses, and resources to the open-source DevTools Directory via GitHub Pull Requests.
 ---
 
-This directory is **100% open source** — all data is YAML files in the GitHub repository. No login needed. Contributions happen via Pull Requests.
+This directory is **100% open source**, all data is YAML files in the GitHub repository. No login needed. Contributions happen via Pull Requests.
 
 > **Quick version:** Fork the repo → create a YAML file in the right `data/` directory → open a PR. Done.
 
 ## What you can add
 
-- **Tools** — Dev tools, IDEs, frameworks, CLIs, databases, DevOps tools, etc.
-- **Books** — Books about software development, architecture, career growth, etc.
-- **Courses** — Online courses, tutorials, and learning programs
-- **Resources** — Guides, cheatsheets, podcasts, newsletters, reference sites
+- **Tools**: Dev tools, IDEs, frameworks, CLIs, databases, DevOps tools, etc.
+- **Books**: Books about software development, architecture, career growth, etc.
+- **Courses**: Online courses, tutorials, and learning programs
+- **Resources**: Guides, cheatsheets, podcasts, newsletters, reference sites
 
 ---
 
@@ -138,10 +138,10 @@ tags:
 
 ## Guidelines
 
-- **One item per PR** — makes reviewing faster
-- **Accurate descriptions** — copy from the official site if unsure
-- **No spam** — personal projects are welcome but must be genuinely useful
-- **Logo URLs** must be `https://` — Wikipedia Commons and official CDNs are preferred
+- **One item per PR**: makes reviewing faster
+- **Accurate descriptions**: copy from the official site if unsure
+- **No spam**: personal projects are welcome but must be genuinely useful
+- **Logo URLs** must be `https://`: Wikipedia Commons and official CDNs are preferred
 - **Slugs** must be lowercase, hyphenated, URL-safe, and match the filename
 
 ## Fixing existing data

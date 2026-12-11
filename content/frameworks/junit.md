@@ -1,8 +1,9 @@
 ---
 name: JUnit
 slug: junit
+rank: 80
 language: java
-description: The standard unit testing framework for Java — annotations, assertions, parameterised tests, and a rich extension model.
+description: The standard unit testing framework for Java, annotations, assertions, parameterised tests, and a rich extension model.
 website: https://junit.org/junit5/
 github: junit-team/junit5
 year: 1997
@@ -15,9 +16,9 @@ related_frameworks: [mockito, testng]
 features:
   - "`@Test`, `@BeforeEach`, `@AfterEach`, `@BeforeAll`, `@AfterAll` lifecycle hooks"
   - "`@ParameterizedTest` with `@ValueSource`, `@CsvSource`, `@MethodSource`"
-  - "Extension model via `@ExtendWith` — Spring, Mockito, Testcontainers all use this"
+  - "Extension model via `@ExtendWith`: Spring, Mockito, Testcontainers all use this"
   - "Nested test classes with `@Nested` for grouped test suites"
-  - "Conditional test execution — `@DisabledOnOs`, `@EnabledIfSystemProperty`"
+  - "Conditional test execution: `@DisabledOnOs`, `@EnabledIfSystemProperty`"
   - "Dynamic tests via `DynamicTest.dynamicTest()`"
   - "AssertJ, Hamcrest, and Truth assertion libraries integrate seamlessly"
   - "Maven Surefire and Gradle Test tasks run JUnit 5 natively"
@@ -26,7 +27,7 @@ install:
   gradle: "testImplementation(\"org.junit.jupiter:junit-jupiter\")"
 ---
 
-JUnit 5 (Jupiter) redesigned the framework around Java 8 features — lambdas, extensions, and nested test classes. Its `@Test`, `@BeforeEach`, `@ParameterizedTest`, and `@ExtendWith` annotations form the foundation of Java testing. Mockito, Spring Boot Test, and virtually every Java testing tool integrates with JUnit.
+JUnit 5 (Jupiter) redesigned the framework around Java 8 features, lambdas, extensions, and nested test classes. Its `@Test`, `@BeforeEach`, `@ParameterizedTest`, and `@ExtendWith` annotations form the foundation of Java testing. Mockito, Spring Boot Test, and virtually every Java testing tool integrates with JUnit.
 
 ## Quick start
 

@@ -1,8 +1,9 @@
 ---
 name: Tailwind CSS
 slug: tailwindcss
+rank: 96
 language: javascript
-description: Utility-first CSS framework — compose designs directly in markup with small, single-purpose classes.
+description: Utility-first CSS framework, compose designs directly in markup with small, single-purpose classes.
 logo: https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg
 website: https://tailwindcss.com
 github: tailwindlabs/tailwindcss
@@ -14,20 +15,20 @@ tool_type: web
 tags: [css, frontend, utility-first, styling, ui, design-system]
 related_frameworks: [bootstrap]
 features:
-  - "Utility-first — no custom CSS needed, compose from single-purpose classes"
-  - "Design tokens — colors, spacing, typography from a consistent scale"
-  - "Responsive variants — `md:flex`, `lg:grid`, `xl:hidden`"
-  - "Dark mode — `dark:bg-gray-800` with `class` or `media` strategy"
-  - "Arbitrary values — `w-[37px]`, `text-[#1da1f2]` for one-off values"
-  - "JIT engine purges unused classes — tiny CSS in production"
-  - "Tailwind v4 rewritten in Rust — instant builds via Lightning CSS"
+  - "Utility-first: no custom CSS needed, compose from single-purpose classes"
+  - "Design tokens: colors, spacing, typography from a consistent scale"
+  - "Responsive variants: `md:flex`, `lg:grid`, `xl:hidden`"
+  - "Dark mode: `dark:bg-gray-800` with `class` or `media` strategy"
+  - "Arbitrary values: `w-[37px]`, `text-[#1da1f2]` for one-off values"
+  - "JIT engine purges unused classes: tiny CSS in production"
+  - "Tailwind v4 rewritten in Rust: instant builds via Lightning CSS"
   - "shadcn/ui, Headless UI, and Radix UI complement it with accessible components"
 install:
   npm: "npm install tailwindcss @tailwindcss/vite"
   cdn: '<script src="https://cdn.tailwindcss.com"></script>'
 ---
 
-Tailwind replaces hand-written CSS with composable utility classes — `flex`, `pt-4`, `text-center`, `bg-blue-500` — applied directly in HTML. Its JIT engine removes unused classes in production, often resulting in smaller stylesheets than traditional approaches. Tailwind v4 rewrites the engine in Rust for near-instant builds and integrates directly with Vite via a plugin.
+Tailwind replaces hand-written CSS with composable utility classes, `flex`, `pt-4`, `text-center`, `bg-blue-500`, applied directly in HTML. Its JIT engine removes unused classes in production, often resulting in smaller stylesheets than traditional approaches. Tailwind v4 rewrites the engine in Rust for near-instant builds and integrates directly with Vite via a plugin.
 
 ## Quick start
 

@@ -1,0 +1,34 @@
+name: API Development Toolkit
+slug: api-development-toolkit
+rank: 52
+description: "Tools for designing, calling, testing, and load testing HTTP APIs: Bruno, Hoppscotch, HTTPie, Postman, k6, Locust, and OWASP ZAP."
+long_description: |
+  An API goes through several stages: exploring endpoints, writing repeatable requests, testing behavior, and checking how it holds up under load. Bruno and Hoppscotch store requests as plain files or in the browser, HTTPie and curl are quick for one-offs, and Postman and Insomnia offer richer collaboration features.
+
+  For automation, k6 and Locust generate load from scripts, Gatling and JMeter serve teams that need their reporting, and OWASP ZAP probes for common vulnerabilities. Keep requests in version control next to the code so the collection never drifts from the API.
+
+  - **Exploration**: Bruno, Hoppscotch, HTTPie, curl
+  - **Collaboration**: Postman and Insomnia
+  - **Load testing**: k6, Locust, Gatling, JMeter
+  - **Security**: OWASP ZAP
+color: "#e5c07b"
+tools:
+  - bruno
+  - hoppscotch
+  - httpie
+  - curl
+  - postman
+  - insomnia
+  - k6
+  - locust
+  - gatling
+  - jmeter
+  - owasp-zap
+related_stacks:
+  - observability
+
+tags:
+  - api
+  - testing
+  - rest
+  - load-testing

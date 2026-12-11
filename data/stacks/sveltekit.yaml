@@ -1,0 +1,36 @@
+name: SvelteKit Stack
+slug: sveltekit
+rank: 64
+description: "A compact full-stack web setup: SvelteKit for routing and rendering, Tailwind for styling, Drizzle for the database, and Vite tooling with fast tests."
+long_description: |
+  SvelteKit combines routing, server rendering, and form actions in one framework, and Svelte's compiler keeps client bundles small. Pair it with Tailwind for styling and Drizzle ORM for typed access to Postgres or SQLite, and you can build a complete product with very little glue code.
+
+  Vite provides the dev server and build, Vitest covers unit tests, and Biome handles linting and formatting in one fast tool. Deploy to Vercel or Cloudflare with an adapter, and add Sentry once real users arrive. The ecosystem is smaller than React's, so check that the libraries you need exist before committing.
+
+  - **Framework**: SvelteKit with Svelte 5
+  - **Styling**: Tailwind CSS
+  - **Data**: Drizzle ORM with Postgres or SQLite
+  - **Quality**: Vitest, Playwright, Biome
+  - **Hosting**: Vercel or Cloudflare adapters
+color: "#d19a66"
+tools:
+  - vite
+  - biome
+  - pnpm
+  - vercel
+  - cloudflare
+  - postgresql
+  - sentry
+  - supabase
+related_stacks:
+  - nextjs
+  - jamstack
+  - t3
+language: typescript
+frameworks: [sveltekit, svelte, tailwindcss, drizzle-orm, vitest, playwright]
+
+tags:
+  - svelte
+  - typescript
+  - fullstack
+  - web

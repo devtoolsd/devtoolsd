@@ -12,12 +12,14 @@ Every content type corresponds to an abstract in `data/abstracts/`. The director
 ---
 name: Docker
 slug: docker
+rank: 50                  # 1-100, higher = more important; lists sort by it
 description: Platform for building and running containerised applications.
 website: https://docker.com
 github: moby/moby
 logo: https://...
-tool_type: devops          # editor | framework | library | cli | devops | database |
-                           # testing | api | monitoring | platform | design | other
+tool_type: devops          # editor | ai | cli | devops | cloud | database | testing | api |
+                           # monitoring | security | build | runtime | messaging | platform |
+                           # design | productivity | framework | library | other
 pricing: freemium          # free | freemium | paid
 open_source: true
 license: Apache-2.0
@@ -40,6 +42,7 @@ featured: false
 ---
 name: Python
 slug: python
+rank: 50                  # 1-100, higher = more important; lists sort by it
 description: Readable, batteries-included language for web, data, and automation.
 website: https://python.org
 github: python/cpython
@@ -65,6 +68,7 @@ Language hub pages auto-aggregate all frameworks, tools, books, courses, stacks,
 ---
 name: Django
 slug: django
+rank: 50                  # 1-100, higher = more important; lists sort by it
 language: python           # required — links to /languages/python/
 description: Batteries-included Python web framework.
 website: https://djangoproject.com
@@ -90,6 +94,7 @@ related_frameworks: [flask, fastapi]
 ---
 name: Django Stack
 slug: django-stack
+rank: 50                  # 1-100, higher = more important; lists sort by it
 description: Python web stack with Django, PostgreSQL, and Redis.
 color: "#092E20"
 language: python
@@ -115,6 +120,7 @@ related_stacks: [laravel, rails]
 ---
 name: Learn Python Web Dev
 slug: learn-python-web
+rank: 50                  # 1-100, higher = more important; lists sort by it
 description: From Python basics to a production Django app.
 language: python
 level: beginner            # beginner | intermediate | advanced
@@ -143,6 +149,7 @@ steps:
 ---
 name: The Pragmatic Programmer
 slug: pragmatic-programmer
+rank: 50                  # 1-100, higher = more important; lists sort by it
 description: Timeless advice on software craftsmanship.
 website: https://pragprog.com/titles/tpp20/
 author: David Thomas, Andrew Hunt
@@ -163,6 +170,7 @@ tags: [software-engineering, best-practices]
 ---
 name: CS50
 slug: cs50
+rank: 50                  # 1-100, higher = more important; lists sort by it
 description: Harvard's introduction to computer science.
 website: https://cs50.harvard.edu
 provider: edX
@@ -183,6 +191,7 @@ tags: [beginner, computer-science]
 ---
 name: The Twelve-Factor App
 slug: twelve-factor-app
+rank: 50                  # 1-100, higher = more important; lists sort by it
 description: Methodology for building scalable, maintainable SaaS apps.
 website: https://12factor.net
 tool_type: guide           # guide | website | cheatsheet | newsletter | podcast | video | repo
@@ -203,6 +212,7 @@ Tags are optional — free-form strings work everywhere. Create a file only when
 ---
 name: web
 slug: web
+rank: 50                  # 1-100, higher = more important; lists sort by it
 description: Web development tools, frameworks, and resources.
 color: "#61afef"           # optional accent color
 logo: https://...          # optional

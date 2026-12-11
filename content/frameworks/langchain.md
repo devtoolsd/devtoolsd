@@ -1,8 +1,9 @@
 ---
 name: LangChain
 slug: langchain
+rank: 86
 language: python
-description: Framework for building LLM-powered applications — chains, agents, retrieval-augmented generation, and tool use.
+description: Framework for building LLM-powered applications, chains, agents, retrieval-augmented generation, and tool use.
 logo: https://langchain.com/static/images/branding/langchain-logo-full-dark.svg
 website: https://langchain.com
 github: langchain-ai/langchain
@@ -10,23 +11,23 @@ year: 2022
 pricing: free
 open_source: true
 license: MIT
-tool_type: data
+tool_type: ai
 tags: [ai, llm, rag, agents, tools, python, generative-ai]
-related_frameworks: [langraph, llama-index]
+related_frameworks: [langgraph, llama-index]
 features:
   - "Prompt templates with variable substitution and few-shot examples"
   - "LCEL (LangChain Expression Language) for composing chains with `|` operator"
   - "Retrieval-augmented generation (RAG) pipeline components"
-  - "Agent framework — LLM decides which tool to call next"
+  - "Agent framework: LLM decides which tool to call next"
   - "Integrations: OpenAI, Anthropic, Ollama, Cohere, 50+ LLM providers"
   - "Vector store integrations: Chroma, Pinecone, pgvector, Weaviate"
-  - "Memory — conversation history, summary, entity tracking"
+  - "Memory: conversation history, summary, entity tracking"
   - "LangSmith for tracing, debugging, and evaluating chains"
 install:
   pip: "pip install langchain langchain-openai"
 ---
 
-LangChain provides composable building blocks for LLM applications — prompt templates, retrieval pipelines, tool-calling agents, and memory. Its integration library connects to OpenAI, Anthropic, local models, vector databases, and dozens of data sources. LangGraph extends it with stateful, graph-based agent orchestration for more complex multi-step AI workflows.
+LangChain provides composable building blocks for LLM applications, prompt templates, retrieval pipelines, tool-calling agents, and memory. Its integration library connects to OpenAI, Anthropic, local models, vector databases, and dozens of data sources. LangGraph extends it with stateful, graph-based agent orchestration for more complex multi-step AI workflows.
 
 ## Quick start
 

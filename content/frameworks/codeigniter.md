@@ -1,8 +1,9 @@
 ---
 name: CodeIgniter
 slug: codeigniter
+rank: 48
 language: php
-description: Lightweight PHP framework with a small footprint — fast to set up, minimal configuration, popular for hosting-constrained environments.
+description: Lightweight PHP framework with a small footprint, fast to set up, minimal configuration, popular for hosting-constrained environments.
 logo: https://upload.wikimedia.org/wikipedia/commons/3/34/Codeigniter.svg
 website: https://codeigniter.com
 github: codeigniter4/CodeIgniter4
@@ -14,19 +15,19 @@ tool_type: web
 tags: [backend, php, lightweight, mvc, api, shared-hosting]
 related_frameworks: [laravel, symfony, slim]
 features:
-  - "Tiny footprint — no Composer required for basic usage"
+  - "Tiny footprint: no Composer required for basic usage"
   - "MVC architecture with simple controller-model-view separation"
   - "Query Builder for safe, chainable database access"
   - "Form validation with built-in rules"
   - "RESTful API support with optional authentication filters"
   - "Session handling with database, file, and Redis drivers"
   - "Works on shared hosting without shell access"
-  - "Minimal configuration — drop into a PHP host and run"
+  - "Minimal configuration: drop into a PHP host and run"
 install:
   composer: "composer create-project codeigniter4/appstarter my-app"
 ---
 
-CodeIgniter was designed for shared hosting environments where installing packages is difficult — its small footprint and minimal dependencies make it easy to drop into any PHP host. CodeIgniter 4 is a modern rewrite with namespaces, type hints, and an async-ready foundation while retaining the lightweight philosophy that made version 3 popular.
+CodeIgniter was designed for shared hosting environments where installing packages is difficult, its small footprint and minimal dependencies make it easy to drop into any PHP host. CodeIgniter 4 is a modern rewrite with namespaces, type hints, and an async-ready foundation while retaining the lightweight philosophy that made version 3 popular.
 
 ## Quick start
 

@@ -1,6 +1,7 @@
 ---
 name: Laravel
 slug: laravel
+rank: 91
 language: php
 description: Elegant PHP web framework with expressive syntax, an ORM, queue system, and rich ecosystem.
 logo: https://upload.wikimedia.org/wikipedia/commons/9/9a/Laravel.svg
@@ -14,7 +15,7 @@ tool_type: web
 tags: [web, php, orm, eloquent, artisan, mvc, backend]
 related_frameworks: [symfony, codeigniter]
 features:
-  - "Eloquent ORM — ActiveRecord-style models with fluent query builder"
+  - "Eloquent ORM: ActiveRecord-style models with fluent query builder"
   - "Artisan CLI for generating models, controllers, migrations, and more"
   - "Blade templating engine with components and directives"
   - "Laravel Sanctum and Passport for API token and OAuth authentication"
@@ -27,7 +28,7 @@ install:
   laravel: "laravel new my-app"
 ---
 
-Laravel brings developer-friendly conventions to PHP with Eloquent ORM, Blade templating, Artisan CLI, and a massive ecosystem of first-party packages. It's the most popular PHP framework and regularly tops developer satisfaction surveys. Laravel's expressive syntax — fluent query builder, route closures, collection helpers — makes PHP development feel modern. The ecosystem includes Forge (server provisioning), Vapor (serverless), Livewire (reactive UI), and Inertia.js (Vue/React SPA adapter).
+Laravel brings developer-friendly conventions to PHP with Eloquent ORM, Blade templating, Artisan CLI, and a massive ecosystem of first-party packages. It's the most popular PHP framework and regularly tops developer satisfaction surveys. Laravel's expressive syntax, fluent query builder, route closures, collection helpers, makes PHP development feel modern. The ecosystem includes Forge (server provisioning), Vapor (serverless), Livewire (reactive UI), and Inertia.js (Vue/React SPA adapter).
 
 ## Quick start
 
@@ -85,4 +86,4 @@ Route::post('/posts', function (Request $request) {
 
 ## When to use
 
-Laravel is the best choice for PHP applications — whether full-stack web apps, REST APIs, or admin panels. Its Eloquent ORM and Artisan CLI keep PHP productive and expressive. If you need an ultra-lightweight PHP API, Slim or Lumen are options. If your team uses Vue, Inertia.js bridges Laravel and Vue seamlessly without a separate API layer.
+Laravel is the best choice for PHP applications, whether full-stack web apps, REST APIs, or admin panels. Its Eloquent ORM and Artisan CLI keep PHP productive and expressive. If you need an ultra-lightweight PHP API, Slim or Lumen are options. If your team uses Vue, Inertia.js bridges Laravel and Vue seamlessly without a separate API layer.

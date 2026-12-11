@@ -1,0 +1,32 @@
+name: Ruby on Rails Stack
+slug: rails
+rank: 76
+description: "Convention-driven web development with Rails, PostgreSQL, Hotwire for interactivity, and Tailwind for styling."
+long_description: |
+  Rails remains one of the fastest ways to build a complete web product. Conventions decide the structure, Active Record handles the database, and Hotwire adds interactive behavior by sending HTML over the wire instead of building a separate front end.
+
+  Recent versions lean toward simple deployment, with SQLite-backed caching and job queues available for small apps and PostgreSQL with Redis for larger ones. Use Minitest or RSpec for tests, and Kamal or a PaaS to deploy.
+
+  - **Rails** with Hotwire
+  - **PostgreSQL or SQLite**
+  - **Redis and Sidekiq** for background jobs
+  - **Tailwind** for styling
+  - **RSpec or Minitest** for tests
+
+color: "#e06c75"
+tools:
+  - postgresql
+  - sqlite
+  - redis
+  - docker
+related_stacks:
+  - django
+  - laravel
+language: ruby
+frameworks: [rails, rspec, minitest, tailwindcss]
+
+tags:
+  - ruby
+  - full-stack
+  - hotwire
+  - mvc

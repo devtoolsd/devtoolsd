@@ -1,8 +1,9 @@
 ---
 name: Phoenix
 slug: phoenix
+rank: 76
 language: elixir
-description: Productive Elixir web framework — real-time channels, LiveView, and Rails-like conventions on the fault-tolerant BEAM VM.
+description: Productive Elixir web framework, real-time channels, LiveView, and Rails-like conventions on the fault-tolerant BEAM VM.
 logo: https://upload.wikimedia.org/wikipedia/commons/a/a8/Phoenix_framework_logo.svg
 website: https://phoenixframework.org
 github: phoenixframework/phoenix
@@ -14,11 +15,11 @@ tool_type: web
 tags: [backend, elixir, real-time, channels, liveview, websocket, beam]
 related_frameworks: [rails, django]
 features:
-  - "Phoenix Channels — WebSocket connections via the BEAM's concurrency model"
-  - "Phoenix LiveView — interactive server-rendered UI without JavaScript"
-  - "Ecto ORM — composable, explicit query building with changesets"
+  - "Phoenix Channels: WebSocket connections via the BEAM's concurrency model"
+  - "Phoenix LiveView: interactive server-rendered UI without JavaScript"
+  - "Ecto ORM: composable, explicit query building with changesets"
   - "Millions of concurrent connections on a single server"
-  - "Hot code reloading — update production code with zero downtime"
+  - "Hot code reloading: update production code with zero downtime"
   - "PubSub system built on the BEAM's message passing"
   - "Telemetry and built-in metrics for observability"
   - "Generators for contexts, schemas, and LiveView components"
@@ -26,7 +27,7 @@ install:
   mix: "mix archive.install hex phx_new && mix phx.new my_app"
 ---
 
-Phoenix combines Rails-like productivity with the BEAM VM's concurrency model. Phoenix Channels (WebSockets) handle millions of connections on a single server. Phoenix LiveView enables rich, interactive server-rendered UIs without writing JavaScript — state lives on the server and diffs are pushed to the browser. The BEAM's fault-tolerant process model means Phoenix apps recover from errors without bringing down the whole server.
+Phoenix combines Rails-like productivity with the BEAM VM's concurrency model. Phoenix Channels (WebSockets) handle millions of connections on a single server. Phoenix LiveView enables rich, interactive server-rendered UIs without writing JavaScript, state lives on the server and diffs are pushed to the browser. The BEAM's fault-tolerant process model means Phoenix apps recover from errors without bringing down the whole server.
 
 ## Quick start
 
@@ -65,7 +66,7 @@ end
 ```
 
 ```elixir
-# LiveView example — live counter without JavaScript
+# LiveView example - live counter without JavaScript
 defmodule MyAppWeb.CounterLive do
   use MyAppWeb, :live_view
 

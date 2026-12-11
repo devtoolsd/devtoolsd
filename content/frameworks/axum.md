@@ -1,8 +1,9 @@
 ---
 name: Axum
 slug: axum
+rank: 74
 language: rust
-description: Ergonomic Rust web framework from the Tokio team — macro-free routing, extractors, and seamless Tower middleware compatibility.
+description: Ergonomic Rust web framework from the Tokio team, macro-free routing, extractors, and seamless Tower middleware compatibility.
 website: https://docs.rs/axum
 github: tokio-rs/axum
 year: 2021
@@ -13,10 +14,10 @@ tool_type: web
 tags: [backend, rust, async, tokio, tower, api, rest, ergonomic]
 related_frameworks: [actix-web, rocket]
 features:
-  - "Macro-free routing — no derive macros or codegen, just Rust functions"
-  - "Full Tower middleware compatibility — tower-http for logging, CORS, auth"
-  - "Type-safe extractors via `FromRequest` trait — extend with your own"
-  - "State sharing via `State<T>` extractor — thread-safe and clone-friendly"
+  - "Macro-free routing: no derive macros or codegen, just Rust functions"
+  - "Full Tower middleware compatibility: tower-http for logging, CORS, auth"
+  - "Type-safe extractors via `FromRequest` trait: extend with your own"
+  - "State sharing via `State<T>` extractor: thread-safe and clone-friendly"
   - "WebSocket upgrade handling"
   - "SSE (Server-Sent Events) support"
   - "Nesting and merging routers for modular applications"
@@ -25,7 +26,7 @@ install:
   cargo: "cargo add axum tokio --features tokio/full"
 ---
 
-Axum is built on Tokio and the Tower ecosystem — any Tower middleware (rate limiting, tracing, auth) works out of the box. Its macro-free routing and type-safe extractors provide an ergonomic API without code generation. Axum has rapidly become the preferred Rust web framework for new projects, especially those already using Tokio for async I/O.
+Axum is built on Tokio and the Tower ecosystem, any Tower middleware (rate limiting, tracing, auth) works out of the box. Its macro-free routing and type-safe extractors provide an ergonomic API without code generation. Axum has rapidly become the preferred Rust web framework for new projects, especially those already using Tokio for async I/O.
 
 ## Quick start
 

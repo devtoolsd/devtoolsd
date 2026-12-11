@@ -1,8 +1,9 @@
 ---
 name: Jest
 slug: jest
+rank: 85
 language: javascript
-description: Delightful JavaScript testing framework from Meta — zero config, snapshot testing, mocking, and code coverage built in.
+description: Delightful JavaScript testing framework from Meta, zero config, snapshot testing, mocking, and code coverage built in.
 logo: https://upload.wikimedia.org/wikipedia/commons/b/b0/NewJestLogo.png
 website: https://jestjs.io
 github: jestjs/jest
@@ -14,9 +15,9 @@ tool_type: testing
 tags: [testing, unit-testing, javascript, typescript, mocking, snapshots, meta]
 related_frameworks: [vitest, mocha, cypress]
 features:
-  - "Zero configuration — works out of the box with React, Node.js, TypeScript"
-  - "Built-in mocking — `jest.fn()`, `jest.spyOn()`, auto-mock modules"
-  - "Snapshot testing — assert that UI components don't change unexpectedly"
+  - "Zero configuration: works out of the box with React, Node.js, TypeScript"
+  - "Built-in mocking: `jest.fn()`, `jest.spyOn()`, auto-mock modules"
+  - "Snapshot testing: assert that UI components don't change unexpectedly"
   - "Parallel test execution across worker threads"
   - "Built-in code coverage via V8 or Istanbul"
   - "Watch mode with smart test selection based on changed files"
@@ -28,7 +29,7 @@ install:
   pnpm: "pnpm add -D jest"
 ---
 
-Jest is the dominant JavaScript testing framework — it runs tests in parallel in isolated environments, provides snapshot testing for UI components, and has a built-in mocking library. Its zero-configuration setup works with React, Vue, Node.js, and TypeScript out of the box. Vitest is a modern alternative that reuses Vite's build pipeline for faster runs in Vite-based projects.
+Jest is the dominant JavaScript testing framework, it runs tests in parallel in isolated environments, provides snapshot testing for UI components, and has a built-in mocking library. Its zero-configuration setup works with React, Vue, Node.js, and TypeScript out of the box. Vitest is a modern alternative that reuses Vite's build pipeline for faster runs in Vite-based projects.
 
 ## Quick start
 

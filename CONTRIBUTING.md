@@ -35,13 +35,15 @@ File: `content/tools/your-tool-slug.md`
 ---
 name: Tool Name
 slug: your-tool-slug
+rank: 50          # 1-100, higher = more important (see "Ranking")
 website: https://example.com
 description: One sentence describing what this tool does.
 long_description: |
   Optional extended description. Markdown supported.
 
-tool_type: editor        # editor | framework | library | cli | devops | database |
-                    # testing | api | monitoring | platform | design | other
+tool_type: editor        # editor | ai | cli | devops | cloud | database | testing | api |
+                    # monitoring | security | build | runtime | messaging | platform |
+                    # design | productivity | framework | library | other
 pricing: free       # free | freemium | paid
 open_source: true
 license: MIT
@@ -94,6 +96,7 @@ File: `content/books/your-book-slug.md`
 ---
 name: Book Title
 slug: your-book-slug
+rank: 50          # 1-100, higher = more important (see "Ranking")
 website: https://example.com/buy
 author: Author Name
 year: 2023
@@ -119,6 +122,7 @@ File: `content/courses/your-course-slug.md`
 ---
 name: Course Title
 slug: your-course-slug
+rank: 50          # 1-100, higher = more important (see "Ranking")
 website: https://example.com/course
 provider: Coursera
 author: Instructor Name
@@ -140,6 +144,7 @@ File: `content/resources/your-resource-slug.md`
 ---
 name: Resource Name
 slug: your-resource-slug
+rank: 50          # 1-100, higher = more important (see "Ranking")
 website: https://example.com
 tool_type: guide       # guide | website | cheatsheet | newsletter | podcast | video | repo
 description: What this resource is about.
@@ -161,12 +166,13 @@ File: `data/stacks/your-stack-slug.yaml`
 ```yaml
 name: Stack Name
 slug: your-stack-slug
+rank: 50          # 1-100, higher = more important (see "Ranking")
 description: One sentence overview.
 long_description: |
   Extended Markdown description.
 color: "#c678dd"    # accent color for this stack (One Dark Pro hex)
 language: javascript  # dominant language slug
-frameworks:           # framework slugs used in this stack
+frameworks:           # framework slugs used in this stack (shown on framework pages)
   - react
   - express
 tools:
@@ -190,6 +196,7 @@ File: `content/languages/your-language-slug.md`
 ---
 name: Python
 slug: python
+rank: 50          # 1-100, higher = more important (see "Ranking")
 description: One sentence pitch.
 logo: /img/logos/languages/python.svg    # or https:// URL
 website: https://python.org
@@ -215,6 +222,7 @@ File: `content/frameworks/your-framework-slug.md`
 ---
 name: Django
 slug: django
+rank: 50          # 1-100, higher = more important (see "Ranking")
 language: python       # parent language slug → links to /languages/python/
 description: One sentence pitch.
 logo: /img/logos/frameworks/django.svg   # or https:// URL
@@ -224,7 +232,7 @@ year: 2005
 pricing: free          # free | freemium | paid
 open_source: true
 license: BSD-3-Clause
-tool_type: web         # web | mobile | desktop | data | testing | other
+tool_type: web         # web | mobile | desktop | data | testing | ai | game | other
 tags: [web, orm, mvc, python]
 related_frameworks: [flask, fastapi]   # sibling framework slugs
 ---
@@ -242,6 +250,7 @@ File: `content/paths/your-path-slug.md`
 ---
 name: Learn Python Web Dev
 slug: learn-python-web
+rank: 50          # 1-100, higher = more important (see "Ranking")
 description: One sentence summary.
 language: python       # language slug
 level: beginner        # beginner | intermediate | advanced
@@ -283,9 +292,49 @@ Your Markdown content here.
 
 ---
 
+## Categories
+
+Tools use a controlled set of `categories` so the filter sidebar stays useful. Pick one to three from this list. If nothing fits, open an issue before inventing a new one.
+
+```
+agent-tools, ai-app-builders, ai-code-review, ai-coding-agents, ai-ides, ai-models, ai-standards, analytics, api-tools, backend-as-a-service, build-tools, ci-cd, cli-utilities, cloud-platforms, cms, code-quality, containers, data-engineering, data-science, database-tools, databases, debugging, design, dev-environments, diagramming, documentation, editors-ides, feature-flags, infrastructure-as-code, kubernetes, llm-observability, llm-platforms, llm-runtimes, mcp, message-queues, ml-frameworks, mobile, monitoring, networking, notebooks, paas-hosting, package-managers, productivity, project-management, search-engines, security, shells, terminals, testing, vector-databases, version-control, web-frameworks, workflow-automation
+```
+
+---
+
+## Validating your change
+
+Run the validator before opening a PR. It needs PyYAML (`pip install pyyaml`).
+
+```bash
+python3 scripts/validate-content.py
+```
+
+It checks that `slug` matches the filename, `rank` is 1-100, required fields exist, cross references resolve, and bodies have at least two paragraphs of prose with no em dashes.
+
+---
+
+## Ranking
+
+Every item has a `rank` from 1 to 100. Lists and detail pages sort by rank, highest first, and fall back to A-Z when two items share a rank.
+
+| Rank   | Meaning                                                               | Examples                          |
+|--------|-----------------------------------------------------------------------|-----------------------------------|
+| 90-100 | Industry default. Most working developers have used or will use it.   | Git, VS Code, Python, PostgreSQL  |
+| 75-89  | Widely adopted, a safe first choice in its category.                  | Terraform, Vitest, Gin            |
+| 55-74  | Solid and well known, but a narrower audience or one of several peers.| Zellij, Meilisearch               |
+| 35-54  | Niche but healthy, or a strong newcomer still earning its place.      | Odin, Nushell                     |
+| 15-34  | Specialist, legacy, or experimental.                                  | Smalltalk, Forth                  |
+| 1-14   | Historical curiosity, abandoned, or barely used.                      | Simula                            |
+
+How to pick a number: look at adoption (surveys, GitHub stars, package downloads), how active the project is, and how much a typical developer would miss it. Do not rank by how much you personally like it. A maintainer can adjust ranks in a PR, and a short reason in the PR description helps.
+
+---
+
 ## Guidelines
 
-- **One item per PR** — easier to review
+- **One item per PR** — easier to review (batches of related items are fine for maintainers)
+- **Write the body in your own words.** At least two short paragraphs: what it is and what it is like to use, then when to pick it and when not to. Skip marketing language
 - **Accurate descriptions** — copy from official site if unsure
 - **Logos**: upload SVG/PNG to `static/img/logos/{section}/{slug}.svg` and set `logo: /img/logos/tools/slug.svg`; an external `https://` URL is accepted as fallback
 - **Slugs** must be lowercase, hyphenated, URL-safe, and match the filename

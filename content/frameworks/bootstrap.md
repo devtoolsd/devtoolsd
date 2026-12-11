@@ -1,8 +1,9 @@
 ---
 name: Bootstrap
 slug: bootstrap
+rank: 90
 language: javascript
-description: Responsive CSS component framework — grid system, pre-built components, and the web's most widely used frontend toolkit.
+description: Responsive CSS component framework, grid system, pre-built components, and the web's most widely used frontend toolkit.
 logo: https://upload.wikimedia.org/wikipedia/commons/b/b2/Bootstrap_logo.svg
 website: https://getbootstrap.com
 github: twbs/bootstrap
@@ -17,11 +18,11 @@ features:
   - "12-column responsive grid with flexbox and CSS Grid utilities"
   - "Pre-built components: navbar, modal, carousel, tabs, toast, offcanvas"
   - "Form controls and validation styles out of the box"
-  - "Customisable via Sass variables — change colors, spacing, and breakpoints"
+  - "Customisable via Sass variables: change colors, spacing, and breakpoints"
   - "Dark mode support via `data-bs-theme` attribute (Bootstrap 5.3+)"
-  - "Bootstrap Icons — 2000+ open-source SVG icons"
+  - "Bootstrap Icons: 2000+ open-source SVG icons"
   - "JavaScript plugins (dropdowns, modals, tooltips) with no jQuery required"
-  - "CDN and npm distribution — works with or without a build tool"
+  - "CDN and npm distribution: works with or without a build tool"
 install:
   npm: "npm install bootstrap"
   cdn: '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5/dist/css/bootstrap.min.css">'

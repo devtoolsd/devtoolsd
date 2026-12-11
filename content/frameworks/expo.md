@@ -1,8 +1,9 @@
 ---
 name: Expo
 slug: expo
+rank: 80
 language: typescript
-description: React Native framework and platform — managed workflow, EAS Build, and over-the-air updates for cross-platform mobile apps.
+description: React Native framework and platform, managed workflow, EAS Build, and over-the-air updates for cross-platform mobile apps.
 logo: https://expo.dev/static/images/blog/expo-logo.png
 website: https://expo.dev
 github: expo/expo
@@ -14,12 +15,12 @@ tool_type: mobile
 tags: [mobile, ios, android, react-native, ota, cross-platform, typescript]
 related_frameworks: [react-native, flutter]
 features:
-  - "Managed SDK — camera, notifications, maps, sensors with no native setup"
-  - "Expo Router — file-based navigation for React Native apps"
-  - "EAS Build — cloud builds for iOS and Android without a Mac"
+  - "Managed SDK: camera, notifications, maps, sensors with no native setup"
+  - "Expo Router: file-based navigation for React Native apps"
+  - "EAS Build: cloud builds for iOS and Android without a Mac"
   - "Over-the-air updates via EAS Update (ship JS changes without App Store review)"
-  - "Expo Go — scan a QR code to preview your app instantly on device"
-  - "Universal apps — web and native from one codebase via `expo-router`"
+  - "Expo Go: scan a QR code to preview your app instantly on device"
+  - "Universal apps: web and native from one codebase via `expo-router`"
   - "TypeScript-first with auto-generated types for native modules"
   - "Works with React Native bare workflow for full native control"
 install:
@@ -27,7 +28,7 @@ install:
   yarn: "yarn create expo-app my-app"
 ---
 
-Expo wraps React Native with a managed SDK of pre-built native modules (camera, notifications, maps), a hosted build service (EAS Build), and over-the-air JavaScript updates. The Expo Router provides file-based navigation that mirrors Next.js conventions. For most React Native projects, Expo is the recommended starting point — you can always eject to the bare workflow if you need custom native code.
+Expo wraps React Native with a managed SDK of pre-built native modules (camera, notifications, maps), a hosted build service (EAS Build), and over-the-air JavaScript updates. The Expo Router provides file-based navigation that mirrors Next.js conventions. For most React Native projects, Expo is the recommended starting point, you can always eject to the bare workflow if you need custom native code.
 
 ## Quick start
 
@@ -39,7 +40,7 @@ npx expo start
 ```
 
 ```tsx
-// app/(tabs)/index.tsx — Expo Router file-based route
+// app/(tabs)/index.tsx - Expo Router file-based route
 import { StyleSheet, Text, View, TouchableOpacity } from 'react-native'
 import { Link } from 'expo-router'
 import { useState } from 'react'

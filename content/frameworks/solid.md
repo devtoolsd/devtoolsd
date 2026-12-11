@@ -1,8 +1,9 @@
 ---
 name: Solid
 slug: solid
+rank: 66
 language: javascript
-description: Fine-grained reactive UI library — no virtual DOM, JSX compiled to real DOM operations, with React-like ergonomics.
+description: Fine-grained reactive UI library, no virtual DOM, JSX compiled to real DOM operations, with React-like ergonomics.
 website: https://solidjs.com
 github: solidjs/solid
 year: 2018
@@ -13,20 +14,20 @@ tool_type: web
 tags: [frontend, reactive, jsx, performance, spa, ui, fine-grained]
 related_frameworks: [react, svelte, vue, qwik]
 features:
-  - "No virtual DOM — JSX compiles to direct DOM operations"
-  - "Fine-grained reactivity — only the affected DOM nodes update"
-  - "Signals as primitives — `createSignal`, `createEffect`, `createMemo`"
+  - "No virtual DOM: JSX compiles to direct DOM operations"
+  - "Fine-grained reactivity: only the affected DOM nodes update"
+  - "Signals as primitives: `createSignal`, `createEffect`, `createMemo`"
   - "Consistent JSX that mirrors React conventions"
-  - "Components are just functions — no re-render lifecycle, run once"
+  - "Components are just functions: no re-render lifecycle, run once"
   - "Built-in control flow: `<Show>`, `<For>`, `<Switch>`, `<Suspense>`"
-  - "Stores for complex state — `createStore` with nested reactivity"
-  - "SolidStart — full-stack meta-framework with SSR and file-based routing"
+  - "Stores for complex state: `createStore` with nested reactivity"
+  - "SolidStart: full-stack meta-framework with SSR and file-based routing"
 install:
   npm: "npm create solid@latest my-app"
   pnpm: "pnpm create solid my-app"
 ---
 
-Solid's reactive primitives — signals, effects, and memos — update only the exact DOM nodes that change, with no diffing overhead. It uses JSX like React but compiles it to direct DOM operations. Components run once (not on every render), making mental models simpler once you understand signals. Solid consistently ranks as one of the fastest UI frameworks while providing a familiar development model for React developers.
+Solid's reactive primitives, signals, effects, and memos, update only the exact DOM nodes that change, with no diffing overhead. It uses JSX like React but compiles it to direct DOM operations. Components run once (not on every render), making mental models simpler once you understand signals. Solid consistently ranks as one of the fastest UI frameworks while providing a familiar development model for React developers.
 
 ## Quick start
 

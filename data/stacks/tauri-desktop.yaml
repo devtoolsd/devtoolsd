@@ -1,0 +1,32 @@
+name: Tauri Desktop Apps
+slug: tauri-desktop
+rank: 48
+description: "Small, fast desktop apps with web UIs: Tauri's Rust core, a Vite frontend, SQLite storage, and GitHub Actions builds for every platform."
+long_description: |
+  Tauri wraps your web frontend in the system's own web view and pairs it with a Rust backend, so installers are small compared with Electron. The frontend can be React, Svelte, or Solid built with Vite, while Rust handles files, system calls, and heavy work.
+
+  SQLite is a natural store for local-first apps, and GitHub Actions can build and sign releases for Windows, macOS, and Linux. Test on every target, because system web views differ in behavior, which is the main trade-off against Electron's bundled Chromium.
+
+  - **Shell**: Tauri with a Rust backend
+  - **Frontend**: React, Svelte, or Solid with Vite
+  - **Storage**: SQLite
+  - **Releases**: GitHub Actions
+  - **Alternative**: Electron for a bundled Chromium
+color: "#56b6c2"
+tools:
+  - vite
+  - sqlite
+  - github-actions
+  - sentry
+  - pnpm
+related_stacks:
+  - react-native
+  - flutter
+language: rust
+frameworks: [tauri, react, svelte, solid, electron]
+
+tags:
+  - desktop
+  - rust
+  - tauri
+  - cross-platform

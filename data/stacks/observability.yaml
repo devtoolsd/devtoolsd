@@ -1,0 +1,35 @@
+name: Open Observability Stack
+slug: observability
+rank: 70
+description: "Open-source monitoring with OpenTelemetry, Prometheus, Grafana, Loki, and Jaeger, plus Sentry for application errors."
+long_description: |
+  Instrument your code once with OpenTelemetry and send the data wherever you like. Prometheus stores metrics, Loki holds logs, Jaeger or Tempo traces requests, and Grafana puts the three signals on one set of dashboards.
+
+  Add Sentry for exceptions and Vector to route logs and metrics. This assembly avoids vendor lock-in and per-host pricing, in return for the work of running it. Hosted options like Grafana Cloud or SigNoz reduce that burden.
+
+  - **OpenTelemetry** for instrumentation
+  - **Prometheus** for metrics
+  - **Loki** for logs
+  - **Jaeger** for traces
+  - **Grafana** for dashboards and alerts
+  - **Sentry** for errors
+
+color: "#56b6c2"
+tools:
+  - opentelemetry
+  - prometheus
+  - grafana
+  - grafana-loki
+  - jaeger
+  - sentry
+  - vector
+related_stacks:
+  - kubernetes-platform
+language: go
+frameworks: []
+
+tags:
+  - observability
+  - monitoring
+  - tracing
+  - logs

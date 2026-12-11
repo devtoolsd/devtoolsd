@@ -48,13 +48,19 @@ A child field with the same `name` as a parent field overrides it — used to ma
 |---|---|---|
 | `string` | plain text | `format: url \| slug \| color` |
 | `boolean` | true / false | — |
-| `number` | integer or float | — |
+| `number` | integer or float | `rank` is a number from 1 to 100 |
 | `date` | ISO date | — |
 | `enum` | one value from a list | `values: [a, b, c]` |
 | `ref` | single slug → another Data item | `target: abstract-slug` |
 | `list-ref` | array of slugs | `target:`, `free_form: true` |
 
 `free_form: true` on `list-ref` means plain strings are also valid — the value doesn't need a matching content file.
+
+---
+
+## Rank
+
+Every data item carries `rank`, an integer from 1 (least important) to 100 (most important). Layouts sort every list with `partials/sort-by-rank.html`: rank descending, then name A-Z. Items without a rank sort last, so the validator in `scripts/validate-content.py` treats a missing rank as an error.
 
 ---
 

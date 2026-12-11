@@ -1,6 +1,5 @@
 {{ define "main" }}
-{{ $books := where .Site.RegularPages "Section" "books" }}
-{{ $books  = sort $books "Params.name" "asc" }}
+{{ $books := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "books") }}
 
 {{/* Collect filter values */}}
 {{ $allTags   := slice }}

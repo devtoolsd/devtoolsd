@@ -1,8 +1,9 @@
 ---
 name: SQLAlchemy
 slug: sqlalchemy
+rank: 76
 language: python
-description: Python SQL toolkit and ORM — both low-level SQL expression language and high-level ORM, the standard for Python database access.
+description: Python SQL toolkit and ORM, both low-level SQL expression language and high-level ORM, the standard for Python database access.
 website: https://sqlalchemy.org
 github: sqlalchemy/sqlalchemy
 year: 2006
@@ -13,9 +14,9 @@ tool_type: data
 tags: [orm, database, sql, python, postgresql, mysql, sqlite, backend]
 related_frameworks: [django, fastapi, flask]
 features:
-  - "ORM layer — map Python classes to tables with relationships and lazy loading"
-  - "Core SQL expression language — write type-safe SQL without an ORM"
-  - "Unit of Work pattern — batch changes and flush as a single transaction"
+  - "ORM layer: map Python classes to tables with relationships and lazy loading"
+  - "Core SQL expression language: write type-safe SQL without an ORM"
+  - "Unit of Work pattern: batch changes and flush as a single transaction"
   - "Alembic for schema migrations (the standard SQLAlchemy migration tool)"
   - "Connection pooling with configurable pool size and recycling"
   - "Supports PostgreSQL, MySQL, SQLite, Oracle, SQL Server, and more"
@@ -25,7 +26,7 @@ install:
   pip: "pip install sqlalchemy psycopg2-binary"
 ---
 
-SQLAlchemy provides two distinct APIs — the Core SQL expression language for precise SQL control, and the ORM for mapping Python classes to tables. Its unit-of-work pattern, lazy loading, and connection pooling make it robust for complex applications. FastAPI and Flask both use SQLAlchemy as the recommended ORM. Alembic is its companion tool for database migrations.
+SQLAlchemy provides two distinct APIs, the Core SQL expression language for precise SQL control, and the ORM for mapping Python classes to tables. Its unit-of-work pattern, lazy loading, and connection pooling make it robust for complex applications. FastAPI and Flask both use SQLAlchemy as the recommended ORM. Alembic is its companion tool for database migrations.
 
 ## Quick start
 
@@ -34,7 +35,7 @@ pip install sqlalchemy psycopg2-binary alembic
 ```
 
 ```python
-# models.py — SQLAlchemy ORM
+# models.py - SQLAlchemy ORM
 from sqlalchemy import create_engine, Column, Integer, String, Text, DateTime, ForeignKey
 from sqlalchemy.orm import DeclarativeBase, relationship, Session
 from datetime import datetime

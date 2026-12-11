@@ -1,8 +1,9 @@
 ---
 name: Flask
 slug: flask
+rank: 88
 language: python
-description: Lightweight Python web micro-framework — minimal core, WSGI-based, and highly extensible via blueprints and extensions.
+description: Lightweight Python web micro-framework, minimal core, WSGI-based, and highly extensible via blueprints and extensions.
 logo: https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg
 website: https://flask.palletsprojects.com
 github: pallets/flask
@@ -14,18 +15,18 @@ tool_type: web
 tags: [backend, web, api, rest, python, micro, wsgi]
 related_frameworks: [django, fastapi, starlette]
 features:
-  - "Minimal core — routing, request/response, and Jinja2 templates"
+  - "Minimal core: routing, request/response, and Jinja2 templates"
   - "Blueprints for modular application structure"
-  - "Large extension ecosystem — Flask-SQLAlchemy, Flask-Login, Flask-Migrate"
+  - "Large extension ecosystem: Flask-SQLAlchemy, Flask-Login, Flask-Migrate"
   - "Development server with debugger and auto-reloader"
-  - "Context locals — `request`, `g`, `session` available without threading boilerplate"
-  - "WSGI-based — deploy on Gunicorn, uWSGI, or any WSGI server"
-  - "Easy to add just the parts you need — no ORM or auth forced on you"
+  - "Context locals: `request`, `g`, `session` available without threading boilerplate"
+  - "WSGI-based: deploy on Gunicorn, uWSGI, or any WSGI server"
+  - "Easy to add just the parts you need: no ORM or auth forced on you"
 install:
   pip: "pip install flask"
 ---
 
-Flask gives you routing, templates, and a request context — nothing more. Everything else (ORM, auth, migrations) comes from the large ecosystem of Flask extensions. Its simplicity makes it the go-to for small APIs, microservices, internal tools, and projects where Django's batteries are overhead. Flask has no required project layout, so it's quick to prototype and easy to structure exactly as your project demands.
+Flask gives you routing, templates, and a request context, nothing more. Everything else (ORM, auth, migrations) comes from the large ecosystem of Flask extensions. Its simplicity makes it the go-to for small APIs, microservices, internal tools, and projects where Django's batteries are overhead. Flask has no required project layout, so it's quick to prototype and easy to structure exactly as your project demands.
 
 ## Quick start
 
@@ -72,4 +73,4 @@ flask run --debug
 
 ## When to use
 
-Flask is the best choice for small-to-medium Python APIs, internal tools, and projects where you want to pick your own ORM and auth strategy. Its lack of opinions is a feature — not a limitation — when the project's needs are clearly defined. For larger applications with complex data models, Django's batteries save significant time. For high-throughput async APIs, FastAPI offers better performance and automatic docs.
+Flask is the best choice for small-to-medium Python APIs, internal tools, and projects where you want to pick your own ORM and auth strategy. Its lack of opinions is a feature, not a limitation, when the project's needs are clearly defined. For larger applications with complex data models, Django's batteries save significant time. For high-throughput async APIs, FastAPI offers better performance and automatic docs.

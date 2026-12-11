@@ -1,8 +1,9 @@
 ---
 name: Koa
 slug: koa
+rank: 52
 language: javascript
-description: Next-generation Node.js web framework from the Express team — async/await middleware pipeline, minimal core.
+description: Next-generation Node.js web framework from the Express team, async/await middleware pipeline, minimal core.
 website: https://koajs.com
 github: koajs/koa
 year: 2013
@@ -13,12 +14,12 @@ tool_type: web
 tags: [backend, nodejs, api, middleware, async, minimal]
 related_frameworks: [express, fastify, hono]
 features:
-  - "Async middleware cascade — `await next()` replaces callback chains"
-  - "Upstream/downstream middleware flow — execute code after `next()`"
+  - "Async middleware cascade: `await next()` replaces callback chains"
+  - "Upstream/downstream middleware flow: execute code after `next()`"
   - "`ctx` context object combining `req` and `res` into one clean API"
-  - "No bundled routing — bring your own (koa-router, @koa/router)"
+  - "No bundled routing: bring your own (koa-router, @koa/router)"
   - "Error handling via try/catch anywhere in the middleware chain"
-  - "Lightweight core — less than 600 lines of source"
+  - "Lightweight core: less than 600 lines of source"
   - "Streaming support and native HTTP/2 compatibility"
   - "Large ecosystem of Koa-compatible middleware"
 install:
@@ -27,7 +28,7 @@ install:
   pnpm: "pnpm add koa"
 ---
 
-Koa was built by the Express team to address its callback-based design — its async middleware cascade uses `async/await` natively and avoids callback hell. The "onion model" means middleware executes code before and after `await next()`, making it easy to implement request logging, error handling, and response transformation cleanly. With no bundled routing or templates, Koa is a thin foundation that teams assemble with their own middleware stack.
+Koa was built by the Express team to address its callback-based design, its async middleware cascade uses `async/await` natively and avoids callback hell. The "onion model" means middleware executes code before and after `await next()`, making it easy to implement request logging, error handling, and response transformation cleanly. With no bundled routing or templates, Koa is a thin foundation that teams assemble with their own middleware stack.
 
 ## Quick start
 

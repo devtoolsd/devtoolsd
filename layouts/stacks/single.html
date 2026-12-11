@@ -5,15 +5,14 @@
 
 {{ $color := $stack.color | default "var(--accent)" }}
 
-{{/* Resolve tool content pages */}}
-{{ $allToolPages := where .Site.RegularPages "Section" "tools" }}
+{{/* Resolve tool content pages, highest rank first */}}
 {{ $stackToolPages := slice }}
-{{ range $allToolPages }}
-  {{ $toolSlug := .File.BaseFileName }}
-  {{ range $stack.tools }}
-    {{ if eq . $toolSlug }}{{ $stackToolPages = $stackToolPages | append $ }}{{ end }}
+{{ range $stack.tools }}
+  {{ with $.Site.GetPage (printf "/tools/%s" .) }}
+    {{ $stackToolPages = $stackToolPages | append . }}
   {{ end }}
 {{ end }}
+{{ $stackToolPages = partial "sort-by-rank.html" $stackToolPages }}
 
 {{/* Resolve related stacks */}}
 {{ $allStacks := slice }}
@@ -106,7 +105,7 @@
       {{ if $relatedStacks }}
       <h2 class="detail-section-title">// related stacks</h2>
       <div class="stacks-grid" style="margin-bottom:2.5rem">
-        {{ range $relatedStacks }}
+        {{ range (sort (sort $relatedStacks "name" "asc") "rank" "desc") }}
         {{ $rc := .color | default "var(--accent)" }}
         {{ $rlp := $.Site.GetPage (printf "/languages/%s/" .language) }}
         <div class="stack-card" style="--stack-color:{{ $rc }}">
@@ -164,10 +163,7 @@
         <div class="sidebar-card__title">// tools ({{ len $stack.tools }})</div>
         {{ range $stack.tools }}
         {{ $toolSlug := . }}
-        {{ $toolPage := "" }}
-        {{ range $allToolPages }}
-          {{ if eq .File.BaseFileName $toolSlug }}{{ $toolPage = . }}{{ end }}
-        {{ end }}
+        {{ $toolPage := $.Site.GetPage (printf "/tools/%s" $toolSlug) }}
         <div class="stack-sidebar-tool">
           {{ if $toolPage }}
             {{ if $toolPage.Params.logo }}
@@ -198,7 +194,7 @@
       {{ if $relatedStacks }}
       <div class="sidebar-card">
         <div class="sidebar-card__title">// related stacks</div>
-        {{ range $relatedStacks }}
+        {{ range (sort (sort $relatedStacks "name" "asc") "rank" "desc") }}
         <div class="meta-row">
           <span style="width:8px;height:8px;border-radius:50%;background:{{ .color | default "var(--accent)" }};flex-shrink:0;display:inline-block"></span>
           <a href="{{ printf "/stacks/%s/" .slug | relURL }}" style="color:var(--fg-muted);font-size:0.85rem;font-family:var(--font-mono)">{{ .name }}</a>

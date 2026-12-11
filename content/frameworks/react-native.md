@@ -1,8 +1,9 @@
 ---
 name: React Native
 slug: react-native
+rank: 91
 language: javascript
-description: Build native iOS and Android apps using React — bridge to native components, shared logic with web React codebases.
+description: Build native iOS and Android apps using React, bridge to native components, shared logic with web React codebases.
 logo: https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg
 website: https://reactnative.dev
 github: facebook/react-native
@@ -14,12 +15,12 @@ tool_type: mobile
 tags: [mobile, ios, android, cross-platform, react, javascript, meta]
 related_frameworks: [flutter, expo, ionic]
 features:
-  - "True native UI components — renders real iOS and Android views, not a WebView"
+  - "True native UI components: renders real iOS and Android views, not a WebView"
   - "Shared JavaScript business logic between iOS and Android"
   - "Reuse React component patterns and hooks from web development"
-  - "New Architecture — JSI and Fabric eliminate the JS bridge for low-latency native calls"
+  - "New Architecture: JSI and Fabric eliminate the JS bridge for low-latency native calls"
   - "Over-the-air updates with Expo EAS Update (no App Store submission)"
-  - "Access to device APIs — camera, GPS, notifications via community libraries"
+  - "Access to device APIs: camera, GPS, notifications via community libraries"
   - "Fast Refresh for instant feedback during development"
   - "Expo managed and bare workflows for flexible project setup"
 install:
@@ -27,7 +28,7 @@ install:
   yarn: "yarn create expo-app my-app"
 ---
 
-React Native renders genuine native UI components — not a WebView — using React's component model and JavaScript business logic. The New Architecture (JSI, Fabric, TurboModules) eliminated the JavaScript bridge, delivering significantly lower latency for native module calls. Used at Meta, Microsoft, Shopify, and thousands of apps in production. Expo is the recommended way to start new React Native projects — it provides a curated SDK, EAS Build for cloud builds, and OTA updates.
+React Native renders genuine native UI components, not a WebView, using React's component model and JavaScript business logic. The New Architecture (JSI, Fabric, TurboModules) eliminated the JavaScript bridge, delivering significantly lower latency for native module calls. Used at Meta, Microsoft, Shopify, and thousands of apps in production. Expo is the recommended way to start new React Native projects, it provides a curated SDK, EAS Build for cloud builds, and OTA updates.
 
 ## Quick start
 

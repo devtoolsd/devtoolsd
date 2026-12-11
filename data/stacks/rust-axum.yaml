@@ -1,0 +1,30 @@
+name: Rust Web Stack
+slug: rust-axum
+rank: 62
+description: "Fast, safe web services in Rust with Axum, Tokio, SQLx, and PostgreSQL, deployed as small container images."
+long_description: |
+  Axum is a web framework built on Tokio and Hyper, with routing, extractors, and middleware that integrate with the wider Tower ecosystem. SQLx checks SQL queries at compile time, and Serde handles JSON.
+
+  The result is a service that uses little memory and starts quickly, packaged in a tiny container. The price is compile times and a steeper learning curve. It suits performance-sensitive APIs and teams that already like Rust.
+
+  - **Axum** on Tokio and Hyper
+  - **SQLx** with PostgreSQL
+  - **Serde** for JSON
+  - **tracing** for observability
+  - **Docker** with static binaries
+
+color: "#d19a66"
+tools:
+  - postgresql
+  - docker
+  - cargo
+related_stacks:
+  - cloudflare-edge
+language: rust
+frameworks: [axum, actix-web]
+
+tags:
+  - rust
+  - api
+  - performance
+  - async

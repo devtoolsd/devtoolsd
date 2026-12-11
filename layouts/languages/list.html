@@ -1,6 +1,5 @@
 {{ define "main" }}
-{{ $langs := where .Site.RegularPages "Section" "languages" }}
-{{ $langs = sort $langs "Params.name" "asc" }}
+{{ $langs := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "languages") }}
 
 {{/* Collect unique filter values */}}
 {{ $allTyping      := slice }}

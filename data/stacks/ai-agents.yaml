@@ -1,0 +1,40 @@
+name: AI Agent Stack
+slug: ai-agents
+rank: 86
+description: "Building agents and LLM features: a model API, an agent framework, MCP tools, a vector store, and the tracing and evaluation that make them dependable."
+long_description: |
+  An agent application has a few moving parts. A frontier model provides the reasoning, an agent framework such as LangGraph, the OpenAI Agents SDK, or the Claude Agent SDK runs the loop, and MCP servers expose tools and data. Retrieval adds your own documents, often through pgvector or Qdrant.
+
+  What separates demos from products is everything around the model. Tracing with Langfuse shows what the agent actually did, evaluations with Promptfoo catch regressions when you change a prompt, and sandboxes such as E2B contain code the agent writes. Start with the simplest design that works and add structure only when measurements justify it.
+
+  - **Models**: Claude, GPT, or open weights behind a gateway like LiteLLM
+  - **Agent framework**: LangGraph, OpenAI Agents SDK, Claude Agent SDK, or Pydantic AI
+  - **Tools**: MCP servers for systems and data
+  - **Retrieval**: pgvector or Qdrant
+  - **Quality**: Langfuse tracing and Promptfoo evals
+  - **Safety**: E2B sandboxes for generated code
+
+color: "#e06c75"
+tools:
+  - claude
+  - openai-models
+  - litellm
+  - model-context-protocol
+  - pgvector
+  - langfuse
+  - promptfoo
+  - e2b
+  - temporal
+related_stacks:
+  - local-llm
+  - fastapi
+  - ai-coding-setup
+language: python
+frameworks: [langgraph, openai-agents-sdk, claude-agent-sdk, pydantic-ai, fastapi]
+
+tags:
+  - ai
+  - llm
+  - agents
+  - rag
+  - python

@@ -1,8 +1,9 @@
 ---
 name: Slim
 slug: slim
+rank: 40
 language: php
-description: Micro-framework for PHP APIs and web apps — PSR-7 middleware stack, fast routing, and minimal overhead.
+description: Micro-framework for PHP APIs and web apps, PSR-7 middleware stack, fast routing, and minimal overhead.
 website: https://slimframework.com
 github: slimphp/Slim
 year: 2011
@@ -13,11 +14,11 @@ tool_type: web
 tags: [backend, php, micro, api, rest, psr-7, middleware]
 related_frameworks: [laravel, symfony, lumen]
 features:
-  - "PSR-7 HTTP messages and PSR-15 middleware — interoperable with any PSR-compatible library"
+  - "PSR-7 HTTP messages and PSR-15 middleware: interoperable with any PSR-compatible library"
   - "Fast router with URL parameters, route groups, and named routes"
   - "PSR-11 dependency injection container"
   - "Error handling and 404/405 responses"
-  - "Middleware stack — add logging, auth, CORS, rate limiting"
+  - "Middleware stack: add logging, auth, CORS, rate limiting"
   - "Twig, Smarty, or plain PHP templates"
   - "Works on PHP 7.4+ with minimal configuration"
   - "Ideal for microservices and serverless PHP (AWS Lambda, GCP)"
@@ -25,7 +26,7 @@ install:
   composer: "composer require slim/slim slim/psr7"
 ---
 
-Slim follows PHP-FIG standards (PSR-7, PSR-15) for its HTTP message and middleware interfaces. Its tiny core — router, DI container, error handling — is ideal for PHP microservices and REST APIs where Laravel or Symfony would be overkill.
+Slim follows PHP-FIG standards (PSR-7, PSR-15) for its HTTP message and middleware interfaces. Its tiny core, router, DI container, error handling, is ideal for PHP microservices and REST APIs where Laravel or Symfony would be overkill.
 
 ## Quick start
 

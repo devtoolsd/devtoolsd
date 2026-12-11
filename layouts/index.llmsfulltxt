@@ -8,7 +8,7 @@
 
 ## TOOLS
 
-{{ range where .Site.RegularPages "Section" "tools" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "tools") -}}
 ### {{ .Params.name }}
 - URL: {{ .Permalink }}
 {{ with .Params.website }}- Website: {{ . }}{{ end }}
@@ -28,7 +28,7 @@
 
 ## LANGUAGES
 
-{{ range where .Site.RegularPages "Section" "languages" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "languages") -}}
 ### {{ .Params.name }}
 - URL: {{ .Permalink }}
 {{ with .Params.description }}- Description: {{ . }}{{ end }}
@@ -42,7 +42,7 @@
 
 ## FRAMEWORKS
 
-{{ range where .Site.RegularPages "Section" "frameworks" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "frameworks") -}}
 ### {{ .Params.name }}
 - URL: {{ .Permalink }}
 {{ with .Params.website }}- Website: {{ . }}{{ end }}
@@ -59,7 +59,7 @@
 
 ## STACKS
 
-{{ range where .Site.RegularPages "Section" "stacks" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "stacks") -}}
 ### {{ .Params.name }}
 - URL: {{ .Permalink }}
 {{ with .Params.description }}- Description: {{ . }}{{ end }}
@@ -72,7 +72,7 @@
 
 ## BOOKS
 
-{{ range where .Site.RegularPages "Section" "books" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "books") -}}
 ### {{ .Params.name }}
 - URL: {{ .Permalink }}
 {{ with .Params.website }}- Website: {{ . }}{{ end }}
@@ -88,7 +88,7 @@
 
 ## COURSES
 
-{{ range where .Site.RegularPages "Section" "courses" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "courses") -}}
 ### {{ .Params.name }}
 - URL: {{ .Permalink }}
 {{ with .Params.website }}- Website: {{ . }}{{ end }}
@@ -103,7 +103,7 @@
 
 ## RESOURCES
 
-{{ range where .Site.RegularPages "Section" "resources" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "resources") -}}
 ### {{ .Params.name }}
 - URL: {{ .Permalink }}
 {{ with .Params.website }}- Website: {{ . }}{{ end }}
@@ -117,7 +117,7 @@
 
 ## LEARNING PATHS
 
-{{ range where .Site.RegularPages "Section" "paths" -}}
+{{ range partial "sort-by-rank.html" (where .Site.RegularPages "Section" "paths") -}}
 ### {{ .Params.name }}
 - URL: {{ .Permalink }}
 {{ with .Params.description }}- Description: {{ . }}{{ end }}

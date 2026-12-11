@@ -1,8 +1,9 @@
 ---
 name: Fastify
 slug: fastify
+rank: 72
 language: javascript
-description: High-performance Node.js web framework — schema-based validation, plugin architecture, and up to 2x the throughput of Express.
+description: High-performance Node.js web framework, schema-based validation, plugin architecture, and up to 2x the throughput of Express.
 logo: https://upload.wikimedia.org/wikipedia/commons/a/ab/Fastify_logo.svg
 website: https://fastify.dev
 github: fastify/fastify
@@ -14,13 +15,13 @@ tool_type: web
 tags: [backend, nodejs, api, rest, performance, schema, plugins]
 related_frameworks: [express, koa, nestjs, hono]
 features:
-  - "JSON Schema validation for inputs and outputs — faster serialization than JSON.stringify"
+  - "JSON Schema validation for inputs and outputs: faster serialization than JSON.stringify"
   - "Plugin architecture with dependency injection and encapsulation"
   - "Up to 2× the throughput of Express at comparable configurations"
   - "Full TypeScript support with auto-generated types from schemas"
   - "Built-in OpenAPI/Swagger plugin (`@fastify/swagger`)"
-  - "Lifecycle hooks — `onRequest`, `preHandler`, `onSend`, and more"
-  - "Async/await native — no callback pyramid of doom"
+  - "Lifecycle hooks: `onRequest`, `preHandler`, `onSend`, and more"
+  - "Async/await native: no callback pyramid of doom"
   - "Drop-in compatibility with many Express middleware via `@fastify/express`"
 install:
   npm: "npm install fastify"

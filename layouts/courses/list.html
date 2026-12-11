@@ -1,6 +1,5 @@
 {{ define "main" }}
-{{ $courses := where .Site.RegularPages "Section" "courses" }}
-{{ $courses  = sort $courses "Params.name" "asc" }}
+{{ $courses := partial "sort-by-rank.html" (where .Site.RegularPages "Section" "courses") }}
 
 {{/* Collect filter values */}}
 {{ $allLevels  := slice "beginner" "intermediate" "advanced" }}

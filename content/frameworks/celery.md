@@ -1,8 +1,9 @@
 ---
 name: Celery
 slug: celery
+rank: 62
 language: python
-description: Distributed task queue for Python — async background jobs, scheduled tasks, and workflows with Redis or RabbitMQ.
+description: Distributed task queue for Python, async background jobs, scheduled tasks, and workflows with Redis or RabbitMQ.
 website: https://docs.celeryq.dev
 github: celery/celery
 year: 2009
@@ -14,18 +15,18 @@ tags: [background-tasks, async, queue, redis, rabbitmq, python, distributed, sch
 related_frameworks: [django, flask, fastapi]
 features:
   - "Distribute work across multiple worker processes and machines"
-  - "Broker support — Redis, RabbitMQ, AWS SQS, and more"
+  - "Broker support: Redis, RabbitMQ, AWS SQS, and more"
   - "Celery Beat for cron-style scheduled periodic tasks"
   - "Task retries with exponential backoff on failure"
   - "Task chaining, groups, and chords for complex workflows"
-  - "Result backend — store task results in Redis, database, or file"
+  - "Result backend: store task results in Redis, database, or file"
   - "Rate limiting per task type"
   - "Native Django, Flask, and FastAPI integrations"
 install:
   pip: "pip install celery redis"
 ---
 
-Celery offloads time-consuming or periodic work — email sending, image processing, ML inference, third-party API calls — to a pool of worker processes. Tasks are defined as plain Python functions decorated with `@app.task` and triggered synchronously or scheduled via Celery Beat. It integrates natively with Django, Flask, and FastAPI and supports Redis, RabbitMQ, and AWS SQS as brokers.
+Celery offloads time-consuming or periodic work, email sending, image processing, ML inference, third-party API calls, to a pool of worker processes. Tasks are defined as plain Python functions decorated with `@app.task` and triggered synchronously or scheduled via Celery Beat. It integrates natively with Django, Flask, and FastAPI and supports Redis, RabbitMQ, and AWS SQS as brokers.
 
 ## Quick start
 

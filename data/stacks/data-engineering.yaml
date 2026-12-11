@@ -1,0 +1,33 @@
+name: Modern Data Stack
+slug: data-engineering
+rank: 68
+description: "Analytics pipelines with Airbyte for ingestion, dbt for transformation, Airflow or Dagster for orchestration, and DuckDB or ClickHouse for queries."
+long_description: |
+  The modern data stack separates ingestion, storage, transformation, and presentation. Airbyte moves data from sources into a warehouse, dbt turns raw tables into tested models, and an orchestrator such as Airflow or Dagster schedules the work.
+
+  For storage and queries, DuckDB is a great start on a single machine, ClickHouse handles large event data, and Postgres serves smaller needs. Superset or Metabase give analysts dashboards. Polars and Spark cover heavier processing.
+
+  - **Ingestion**: Airbyte
+  - **Transformation**: dbt
+  - **Orchestration**: Airflow or Dagster
+  - **Storage and queries**: DuckDB, ClickHouse, PostgreSQL
+  - **BI**: Superset or Metabase
+
+color: "#e5c07b"
+tools:
+  - airbyte
+  - duckdb
+  - clickhouse
+  - postgresql
+  - apache-superset
+  - metabase
+related_stacks:
+  - ai-agents
+language: python
+frameworks: [dbt, airflow, dagster, polars, apache-spark]
+
+tags:
+  - data
+  - analytics
+  - etl
+  - sql
