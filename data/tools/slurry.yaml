@@ -1,0 +1,30 @@
+name: Slurry
+slug: slurry
+website: https://slurry.io
+description: Simulated vendor APIs that share one made-up company, for testing AI agents and integrations before they touch real systems.
+long_description: |
+  Slurry hosts stateful simulations of vendor APIs such as Stripe, HubSpot, Jira, Salesforce and Gmail.
+  They share the same made-up people and companies. You can make calls fail on purpose, then check a run
+  against the request log and the records it left. It works over HTTP and MCP.
+  Paid service with a 7-day trial; a card is required.
+
+resource_type: testing
+pricing: paid
+open_source: false
+
+docs_url: https://slurry.io/docs
+
+categories:
+  - testing
+
+tags:
+  - api-simulation
+  - ai-agents
+  - mcp
+  - test-data
+
+platforms:
+  - web
+
+featured: false
+company: Slurry
