@@ -8,7 +8,6 @@ tool_type: testing
 pricing: freemium
 open_source: false
 logo: https://mergelock.darkvectorcognition.ai/icon.png?v=2
-docs_url: https://darkvectorcognition.ai/docs/buying/
 categories: [testing, code-quality]
 tags: [code-review, pull-requests, github, ci, testing]
 platforms: [web]
@@ -20,4 +19,4 @@ features:
 
 A pull request can pass all its tests because the change also removed the assertion that would have caught the bug. MergeLock checks the diff for changes like that and reports the result on the GitHub pull request.
 
-Use it when changes to tests and CI configuration travel with the code they check. You can make the result a required check on a protected branch. You still need to run the tests and review whether they cover the right behavior.
+Use it when changes to tests and CI configuration travel with the code they check. It cannot tell you whether your tests cover the right behavior. The GitHub App is free on public repositories. Starter includes 25 lifetime private checks on one repository. Paid plans are available for larger private workloads.
